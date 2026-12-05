@@ -1,0 +1,33 @@
+lists:
+  - name: hex-sixteen
+    length: 0x10
+    rules:
+      - "domain:hex.example"
+  - name: decimal-twelve
+    length: 12
+    rules:
+      - "domain:hex.example"
+  - name: nan-first
+    length: NaN
+    rules:
+      - "domain:nan.example"
+  - name: finite-second
+    length: 1
+    rules:
+      - "domain:nan.example"
+  - name: negative-infinity
+    length: -Inf
+    rules:
+      - "domain:negative.example"
+  - name: negative-finite
+    length: -2147483647
+    rules:
+      - "domain:negative.example"
+  - name: positive-infinity
+    length: Inf
+    rules:
+      - "domain:positive.example"
+  - name: category-ads-all
+    length: 1
+    rules:
+      - "domain:tagged.example"

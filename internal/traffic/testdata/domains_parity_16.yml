@@ -1,0 +1,13 @@
+lists:
+  - name: trailing-app   
+    length: 1
+    rules:
+      - "domain:trailing.example"
+  - name: "quoted-app"   
+    length: 1
+    rules:
+      - "domain:quoted.example"
+  - name: category-ads-all   
+    length: 1
+    rules:
+      - "domain:tagged.example"

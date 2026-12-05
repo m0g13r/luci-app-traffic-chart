@@ -1,0 +1,155 @@
+lists:
+  - name: "google"
+    length: 6
+    rules:
+      - "domain:5vlf5r.net"
+      - "keyword:6xj.co.uk @ads"
+      - "domain:6xj.co.uk @ads"
+      - "keyword:i.a489.co.uk"
+      - "domain:bad-.com"
+      - "domain:h9xc.tgs86.co.uk"
+  - name: github
+    length: 6
+    rules:
+      - "domain:a14.1u3.gmjk.com @cn @ads"
+      - "domain:5v8j1.8deor.e.com"
+      - "keyword:ks.co.uk @ads"
+      - "domain:ei.2iiaa.org"
+      - "regexp:^a\\\\b\\.c$"
+      - "full:5vlf5r.net"
+  - name: 'facebook'
+    length: 2
+    rules:
+      - "domain:bad-.com"
+      - "domain:nlmyt.com"
+  - name: category-porn
+    length: 0
+    rules:
+  - name: 'category-ads-all'
+    length: 5
+    rules:
+      - "full:s54.hbits.vs7b3.co.uk @cn @ads"
+      - "domain:0bu.5sj.io @cn @ads"
+      - "full:5vlf5r.net"
+      - "domain:bv.com"
+      - "domain:7k.x4.f0k.net @cn @ads"
+  - name: 'category-games'
+    length: 4
+    rules:
+      - "keyword:0t9rb.k2.lolc4.org"
+      - "full:4.p.com @ads"
+      - "domain:bv.com"
+      - "full:0bu.5sj.io @ads"
+  - name: tld-cn
+    length: 7
+    rules:
+      - "domain:7k.x4.f0k.net @cn @ads"
+      - "full:-bad.com @cn @ads"
+      - "domain:0jdc5v.i.org"
+      - "full:t4u.44.org"
+      - "domain:nlmyt.com @cn @ads"
+      - "domain:UPPER.Case.Org"
+      - "full:iat2o.hit4f.co.uk"
+  - name: geolocation-!cn
+    length: 4
+    rules:
+      - "keyword:.lead.com"
+      - "domain:lz.g.c.org"
+      - "domain:bwz.com @cn @ads"
+      - "full:u.co.uk"
+  - name: geolocation-cn
+    length: 7
+    rules:
+      - "full:nlmyt.com"
+      - "domain:pc4cwx.db3.io"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+      - "full:Example.COM @cn @ads"
+      - "keyword:8ftutl.j.co.uk"
+      - "full:pan0r.org"
+      - "keyword:4m.c03wy.net @ads"
+  - name: cn
+    length: 9
+    rules:
+      - "domain:a..b.com @ads"
+      - "keyword:Example.COM @cn @ads"
+      - "regexp:^x\\w+\\.(com|net)$ @cn @ads"
+      - "regexp:^\"quoted\".com$"
+      - "full:lz.g.c.org @cn @ads"
+      - "domain:.lead.com"
+      - "domain:5v8j1.8deor.e.com"
+      - "domain:8ftutl.j.co.uk"
+      - "keyword:pkcmb.fz.co.uk"
+  - name: "!cn"
+    length: 1
+    rules:
+      - "domain:8ftutl.j.co.uk"
+  - name: amazon-web
+    length: 7
+    rules:
+      - "keyword:8ftutl.j.co.uk"
+      - "domain:cfh63p.34ug.b8ydj.io @cn @ads"
+      - "full:pc4cwx.db3.io"
+      - "regexp:^x\\w+\\.(com|net)$"
+      - "regexp:^.+\\.foo\\d+\\.com$ @cn @ads"
+      - "domain:4j9q.r.org"
+      - "domain:1.2.3.4"
+  - name: 'my_app'
+    length: 1500000
+    rules:
+      - "domain:icaq93.g8ma11.net @cn @ads"
+      - "domain:0t9rb.k2.lolc4.org"
+      - "domain:xya2.l.mhp3w.net @cn @ads"
+  - name: 'Mixed-Case'
+    length: 6
+    rules:
+      - "domain:1ra3d.0kcc.7-wge.org @ads"
+      - "keyword:i.a489.co.uk"
+      - "full:4y4zms.eta1.s4tjk.io"
+      - "keyword:bv.com"
+      - "full:ks.co.uk"
+      - "domain:1ez5dh.o.net @cn @ads"
+  - name: microsoft
+    length: 6
+    rules:
+      - "domain:qe.pqs7i.x3.io @cn @ads"
+      - "domain:bv.com"
+      - "domain:-bad.com"
+      - "keyword:q3gxs.1.com"
+      - "domain:iat2o.hit4f.co.uk @ads"
+      - "domain:UPPER.Case.Org"
+  - name: "category-cdn"
+    length: 1
+    rules:
+      - "domain:bv.com"
+  - name: "netflix"
+    length: 24973
+    rules:
+      - "full:qe.pqs7i.x3.io"
+      - "regexp:^\"quoted\".com$"
+      - "domain:0jdc5v.i.org"
+      - "domain:wi0.8x3.ky.net"
+      - "domain:i.com @ads"
+      - "regexp:^.+\\.foo\\d+\\.com$ @ads"
+      - "keyword:iat2o.hit4f.co.uk @ads"
+      - "domain:u4rs.zjhy.net @cn @ads"
+      - "domain:5vlf5r.net"
+  - name: "apple"
+    length: 1500000
+    rules:
+      - "domain:-bad.com"
+      - "domain:gk1x.d0.j3k.net @ads"
+      - "domain:h9xc.tgs86.co.uk"
+      - "full:9qur.io"
+      - "full:8ftutl.j.co.uk @cn @ads"
+      - "domain:1ez5dh.o.net @ads"
+      - "domain:xya2.l.mhp3w.net @cn @ads"
+      - "full:t4u.44.org"
+      - "full:2.org"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+      - "domain:1.2.3.4 @ads"
+  - name: apple-ads
+    length: 1500000
+    rules:
+      - "domain:zm8of.gf8.en.net"
+      - "domain:6xj.co.uk"
+      - "domain:lz.g.c.org"

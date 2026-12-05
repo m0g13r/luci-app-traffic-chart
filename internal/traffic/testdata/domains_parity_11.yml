@@ -1,0 +1,6 @@
+lists:
+  - name: category-cr
+    length: 1
+    rules:
+      - "domain:shared.example"
+      - "regexp:^cr$"

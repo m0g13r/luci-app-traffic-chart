@@ -1,0 +1,9 @@
+  - name: alpha-negative-ten
+    length: -10
+      - "domain:shared-negative.example"
+  - name: beta-negative-three
+    length: -3
+      - "domain:shared-negative.example"
+  - name: category-ads-all
+    length: 1
+      - "domain:ads.example"

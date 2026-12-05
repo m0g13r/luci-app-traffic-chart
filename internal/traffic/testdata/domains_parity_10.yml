@@ -1,0 +1,8 @@
+lists:
+  - name: first-app
+    length: 1
+    rules:
+      - "domain:shared.example"
+    - name: category-nested
+      - "domain:nested.example"
+      - "regexp:^nested$"

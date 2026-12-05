@@ -1,0 +1,5 @@
+  - name: category-ads-all
+    length: 1
+    rules:
+      - "regexp:^literal\u002eexample$"
+      - "regexp:^normal\\.example$"

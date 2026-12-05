@@ -1,0 +1,54 @@
+06r52.org	Netflix	
+1.2.3.4	Mixed Case	category-ads-all
+14.co.uk		category-porn
+2hy.2.net	Google	
+3.net		category-cdn
+3t53.0gq4.p25e.net	Google	
+3vxy.4qyrx.org	Google	
+5.3n.qm6th5.io		category-porn
+5xs.lib.6e.org	Mixed Case	category-games
+6mr2.n5s6q.h.com	Facebook	
+7prqs.com	Facebook	
+8ea.epk.2q.io		category-cdn
+8u1u.co.uk	Netflix	
+9.io	Microsoft	
+=3.net	Github	
+=5xs.lib.6e.org		category-ads-all
+=6m.5yp.89u5.net		category-porn
+=8u1u.co.uk		category-porn
+=9c-03r.uexd.8ge1hd.org	Github	
+=ad8.mp8g.co.uk		category-porn
+=bsfrp.6a9.aw.com	Github	
+=ma.org	Microsoft	
+=tz.4wlwp.wv71h.com	Netflix	
+=yyaz-p.esf6-n.net	Google	
+d7.com	Apple Ads	
+dr.org		category-ads-all
+gim.com		category-porn
+hbk.0h7f14.org	Google	
+is.co.uk	Apple Ads	
+kr1dle.v4m9.1j980t.org		category-ads-all
+ma.org	Apple Ads	category-ads-all
+r-2b.io	My_app	
+r:^"quoted".com$		category-porn
+r:^.+\.foo[0-9]+\.com$		category-cdn
+r:^a\\b\.c$		category-porn,category-ads-all,category-cdn
+sh.io	My_app	
+u.co.uk		category-porn
+upper.case.org	Netflix	
+uy6e.xh6vrk.4gwc.net	Microsoft	category-ads-all
+w.x4qwt.net	My_app	
+xn--abc.com	Google	
+yyaz-p.esf6-n.net	Apple	
+~13o.eelx3m.gx4n.co.uk	Facebook	
+~6.org		category-ads-all
+~7jk9rk.e.com	Facebook	
+~8u1u.co.uk	Apple	
+~bsfrp.6a9.aw.com	Netflix	
+~nbgf9.com	Microsoft	
+~o.co.uk		category-cdn
+~rkt.org	Microsoft	
+~t3zz.q.uw.co.uk	Google	
+~tz.4wlwp.wv71h.com	Apple	
+~w.x4qwt.net		category-cdn
+~yyaz-p.esf6-n.net	Microsoft	

@@ -1,0 +1,13 @@
+lists:
+  - name: alpha
+    length: 10 # inline metadata
+    rules:
+      - "domain:shared.example"
+  - name: beta
+    length: 2 # inline metadata
+    rules:
+      - "domain:shared.example"
+  - name: category-zeta
+    length: 1
+    rules:
+      - "domain:shared.example"

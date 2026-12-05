@@ -1,0 +1,166 @@
+lists:
+  - name: "google"
+    length: 1500000
+    rules:
+      - "full:yyaz-p.esf6-n.net @cn @ads"
+      - "domain:xn--abc.com @ads"
+      - "domain:3t53.0gq4.p25e.net"
+      - "domain:3vxy.4qyrx.org"
+      - "keyword:t3zz.q.uw.co.uk"
+      - "domain:2hy.2.net"
+      - "domain:hbk.0h7f14.org @cn @ads"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+  - name: 'github'
+    length: 1500000
+    rules:
+      - "domain:-bad.com"
+      - "keyword:bsfrp.6a9.aw.com @cn @ads"
+      - "full:3.net"
+      - "full:9c-03r.uexd.8ge1hd.org"
+      - "domain:06r52.org"
+      - "full:bsfrp.6a9.aw.com"
+  - name: "facebook"
+    length: 5
+    rules:
+      - "regexp:^x\\w+\\.(com|net)$ @cn @ads"
+      - "domain:7prqs.com"
+      - "domain:6mr2.n5s6q.h.com @cn @ads"
+      - "keyword:13o.eelx3m.gx4n.co.uk"
+      - "keyword:7jk9rk.e.com"
+  - name: "category-porn"
+    length: 5745
+    rules:
+      - "domain:-bad.com @ads"
+      - "regexp:^\"quoted\".com$"
+      - "domain:5.3n.qm6th5.io"
+      - "domain:gim.com @cn @ads"
+      - "full:8u1u.co.uk"
+      - "domain:14.co.uk"
+      - "regexp:^\"quoted\".com$"
+      - "regexp:^a\\\\b\\.c$ @cn @ads"
+      - "domain:u.co.uk"
+      - "domain:u.co.uk"
+      - "full:6m.5yp.89u5.net @ads"
+      - "full:ad8.mp8g.co.uk"
+  - name: "category-ads-all"
+    length: 10
+    rules:
+      - "regexp:^a\\\\b\\.c$"
+      - "domain:uy6e.xh6vrk.4gwc.net @ads"
+      - "domain:1.2.3.4"
+      - "keyword:6.org @cn @ads"
+      - "domain:kr1dle.v4m9.1j980t.org @cn @ads"
+      - "regexp:^a\\\\b\\.c$ @ads"
+      - "domain:ma.org @ads"
+      - "full:5xs.lib.6e.org"
+      - "domain:dr.org"
+  - name: category-games
+    length: 1500000
+    rules:
+      - "domain:5xs.lib.6e.org @cn @ads"
+      - "keyword:.lead.com"
+  - name: "tld-cn"
+    length: 1500000
+    rules:
+      - "domain:ex ample.com @ads"
+      - "domain:06r52.org @ads"
+      - "domain:ma.org"
+      - "keyword:under_score.com @ads"
+      - "domain:6m.5yp.89u5.net"
+      - "full:t.com @ads"
+      - "full:bfr.yz.2ghxl.com @cn @ads"
+      - "keyword:8pd8n8.net @ads"
+  - name: geolocation-!cn
+    length: 31253
+    rules:
+      - "domain:0jdvv.net @ads"
+      - "domain:6.org"
+      - "full:8ea.epk.2q.io @ads"
+      - "regexp:^a\\\\b\\.c$"
+  - name: 'geolocation-cn'
+    length: 2
+    rules:
+      - "domain:under_score.com"
+      - "domain:7jk9rk.e.com"
+  - name: 'cn'
+    length: 1
+    rules:
+      - "keyword:m.net @ads"
+  - name: '!cn'
+    length: 11
+    rules:
+      - "domain:6mr2.n5s6q.h.com @ads"
+      - "domain:gim.com"
+      - "keyword:8ea.epk.2q.io @ads"
+      - "keyword:6m.5yp.89u5.net"
+      - "domain:bad-.com"
+      - "domain:is.co.uk"
+      - "full:kr1dle.v4m9.1j980t.org"
+      - "domain:9po.co.uk"
+      - "full:d7.com @cn @ads"
+      - "domain:sh.io"
+      - "domain:8tdl.3ir4t.net"
+  - name: amazon-web
+    length: 1500000
+    rules:
+  - name: my_app
+    length: 1500000
+    rules:
+      - "domain:w.x4qwt.net @cn @ads"
+      - "domain:1.2.3.4"
+      - "regexp:^x\\w+\\.(com|net)$ @ads"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+      - "domain:yyaz-p.esf6-n.net @cn @ads"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+      - "regexp:^a\\\\b\\.c$ @cn @ads"
+      - "domain:sh.io"
+      - "domain:r-2b.io @ads"
+  - name: Mixed-Case
+    length: 44023
+    rules:
+      - "domain:1.2.3.4"
+      - "domain:5xs.lib.6e.org @ads"
+      - "domain:d7.com"
+  - name: "microsoft"
+    length: 8
+    rules:
+      - "domain:uy6e.xh6vrk.4gwc.net"
+      - "domain:9.io"
+      - "keyword:yyaz-p.esf6-n.net @ads"
+      - "keyword:nbgf9.com"
+      - "domain:.lead.com @cn @ads"
+      - "full:ma.org @cn @ads"
+      - "keyword:rkt.org"
+      - "regexp:^.+\\.foo\\d+\\.com$ @cn @ads"
+  - name: 'category-cdn'
+    length: 7
+    rules:
+      - "domain:8ea.epk.2q.io"
+      - "keyword:o.co.uk @cn @ads"
+      - "domain:8ea.epk.2q.io"
+      - "keyword:w.x4qwt.net"
+      - "regexp:^a\\\\b\\.c$ @cn @ads"
+      - "domain:3.net"
+      - "regexp:^.+\\.foo\\d+\\.com$"
+  - name: "netflix"
+    length: 5
+    rules:
+      - "domain:UPPER.Case.Org"
+      - "keyword:bsfrp.6a9.aw.com"
+      - "domain:06r52.org"
+      - "full:tz.4wlwp.wv71h.com @ads"
+      - "domain:8u1u.co.uk @ads"
+  - name: apple
+    length: 5
+    rules:
+      - "domain:trail.com."
+      - "regexp:^a\\\\b\\.c$"
+      - "domain:yyaz-p.esf6-n.net"
+      - "keyword:8u1u.co.uk"
+      - "keyword:tz.4wlwp.wv71h.com"
+  - name: apple-ads
+    length: 3
+    rules:
+      - "domain:ma.org @cn @ads"
+      - "domain:is.co.uk"
+      - "domain:d7.com @ads"

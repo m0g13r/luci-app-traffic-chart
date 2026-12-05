@@ -1,0 +1,7 @@
+  - name: Browser
+    length: 1
+      - "DOMAIN:MiXeD.Example"
+  - name: category-ads-all
+    length: 1
+      - 'domain:single-quoted.example'
+      - "domain:double-quoted.example"

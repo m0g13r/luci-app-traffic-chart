@@ -1,0 +1,3 @@
+nested.example	First App	
+r:^nested$		category-nested
+shared.example	First App	
