@@ -1,23 +1,57 @@
-# DPI-Erkennungsstatus Go421
+# DPI recognition status Go421
 
-Go421 priorisiert App-Namenerkennung statt vollständiger Sicherheitsanalyse. Im produktiven Capture-Reader ist `dpi_risks` standardmäßig aus; DNS, SNI, QUIC, HTTP/2 und die vorhandenen App-Dissectoren bleiben aktiv. BPF wird vor SO_RCVBUF angehängt; Fallback-Reihenfolge ist bekannter Portfilter, kompakter All-TCP/UDP-Filter, zuletzt IP-only. Router-Live-Abnahme und CPU-A/B-Test sind offen. Go420 und frühere Risiko-Portierungen bleiben historisch enthalten, sind im Standardpfad jedoch nicht aktiv.
+Go421 prioritizes application-name recognition rather than complete security
+analysis. In the production capture reader, `dpi_risks` is disabled by default;
+DNS, SNI, QUIC, HTTP/2 and the existing application dissectors remain active.
+BPF is attached before SO_RCVBUF; the fallback order is known-port filter,
+compact all-TCP/UDP filter, and finally IP-only. Live router acceptance and a
+CPU A/B test remain open. Go420 and earlier risk ports are retained for
+historical reference but are not active in the standard path.
 
+Go420 adds the previously unset nDPI risk flag `NDPI_TLS_ALPN_SNI_MISMATCH`:
+when visible SNI is missing, the first ALPN extension is checked according to
+nDPI's comma-separated 255-byte collection string; a token whose first byte is
+lowercase `h` sets the ALPN/SNI mismatch bit in addition to `TLS_MISSING_SNI`.
+The check matches the current nDPI development heuristic and is case-sensitive.
+`TLS_NOT_CARRYING_HTTPS` distinguishes a missing ALPN extension from an
+existing but empty extension.
 
-Go420 ergänzt die bisher nicht gesetzte nDPI-Risikokennung `NDPI_TLS_ALPN_SNI_MISMATCH`: bei fehlendem sichtbarem SNI wird die erste ALPN-Extension gemäß nDPIs comma-getrennter 255-Byte-Sammelzeichenfolge geprüft; ein Token mit kleinem `h` als erstem Byte setzt zusätzlich zum `TLS_MISSING_SNI`-Bit das ALPN/SNI-Mismatch-Bit. Die Prüfung entspricht der aktuellen nDPI-Dev-Heuristik und ist case-sensitive. `TLS_NOT_CARRYING_HTTPS` unterscheidet eine fehlende ALPN-Extension von einer vorhandenen, leeren Extension. Go419 ergänzt außerdem `NDPI_NON_PQC_FLOW` für TLS 1.3 anhand einer sichtbaren finalen ServerHello-Key-Share-Gruppe; ein ClientHello desselben Flows ist Voraussetzung, die drei RFC-10024-ML-KEM-Hybride werden ausgenommen, und HelloRetryRequest allein beendet die Prüfung nicht. Go418 korrigierte zuvor die Capture-Betriebseinstellung: Die Vollerfassung aller TCP-/UDP-Ports ist nicht mehr standardmäßig aktiv. DNS, TLS/SNI und die vorhandenen BPF-Dienst-Port-Kandidaten bleiben im Standardmodus erhalten. Full-Port-DPI kann über `dpi_capture_all_ports=1` gezielt eingeschaltet werden. Bei bestehenden Installationen bleibt eine bereits gespeicherte UCI-Einstellung bestehen.
+Go419 also adds `NDPI_NON_PQC_FLOW` for TLS 1.3 based on a visible final
+ServerHello key-share group. A ClientHello from the same flow is required;
+the three RFC 10024 ML-KEM hybrids are excluded, and a HelloRetryRequest alone
+does not end the check.
 
-Go417 härtete die Erkennungs- und Testpipeline: leer exportiertes `NATIVE_DPI_ALL_PORTS` wird als fehlender Override behandelt, DNS/TCP-Differentialtests verwenden 40 deterministische Seeds bei gebündeltem BusyBox-Orakel, Domain-Updater-E2E nutzt einen lokalen Fixture-Server, und die Risikobitmap-Prüfung berücksichtigt `NDPI_MAX_RISK` aus nDPI 6.0.
+Go418 previously corrected the capture operating mode: full capture of all
+TCP/UDP ports is no longer enabled by default. DNS, TLS/SNI and the existing
+BPF service-port candidates remain active in standard mode. Full-port DPI can
+be explicitly enabled with `dpi_capture_all_ports=1`. Existing UCI settings
+remain in force on installations that already have a saved value.
 
-Die enthaltenen Erkennungsfunktionen aus den vorherigen Releases bleiben erhalten: Slow-DoS, Discord Call, Free Fire, JSON, MessagePack, Meshtastic, SBE, Iris, NetMotion, Nebula, Yggdrasil sowie TLS-SNI-/ALPN-Regeln für GitHub, YouTube Kids, Proton, AnyDesk und libp2p. Netify-App-IDs, Netify-Protokoll-IDs und nDPI-Detektor-IDs bleiben getrennte Namensräume; nicht verifizierte IDs werden nicht ergänzt.
+Go417 hardened the detection and test pipeline: an empty exported
+`NATIVE_DPI_ALL_PORTS` is treated as a missing override; DNS/TCP differential
+tests use 40 deterministic seeds with the bundled BusyBox oracle; the domain
+updater E2E test uses a local fixture server; and risk-bitmap validation uses
+`NDPI_MAX_RISK` from nDPI 6.0.
 
-## Verifizierte Prüfungen Go420
+Detection features retained from earlier releases include Slow-DoS, Discord
+Call, Free Fire, JSON, MessagePack, Meshtastic, SBE, Iris, NetMotion, Nebula,
+Yggdrasil, and TLS-SNI/ALPN rules for GitHub, YouTube Kids, Proton, AnyDesk
+and libp2p. Netify application IDs, Netify protocol IDs and nDPI detector IDs
+remain separate namespaces; unverified IDs are not added.
 
-- gezielte TLS-Parser-/Risikoregressionen einschließlich ALPN/SNI und bidirektionaler Veröffentlichung: **bestanden**
-- vollständige `go test ./...`: **nicht abgenommen** (Lauf vom Ausführungszeitlimit beendet)
-- `go build ./...`, `go vet ./...`, Compile-only aller Testpakete, statischer ARMv7-Cross-Build, beide OpenWrt-Verifierskripte und SDK-Wrapper-Mocktest: **bestanden**
-- vollständiger OpenWrt-SDK-/IPK-Build: **nicht ausgeführt**
+## Verified Go420 checks
 
-## Noch offen
+- Targeted TLS parser/risk regressions, including ALPN/SNI and bidirectional
+  publication: **passed**.
+- Complete `go test ./...`: **not accepted** (the run was stopped by the
+  execution time limit).
+- `go build ./...`, `go vet ./...`, compile-only for all test packages, static
+  ARMv7 cross-build, both OpenWrt verifier scripts and SDK-wrapper mock test:
+  **passed**.
+- Complete OpenWrt SDK/IPK build: **not performed**.
 
-- kein echter OpenWrt-SDK-/IPK-Build
-- kein privilegierter Live-Capture-/Routertest oder CPU-Vorher-/Nachher-Messlauf
-- kein Test mit einer real installierten Netify-v5-Community-Signaturdatei
+## Still outstanding
+
+- No real OpenWrt SDK/IPK build.
+- No privileged live-capture/router test or before/after CPU measurement.
+- No test with a real installed Netify v5 community signature file.

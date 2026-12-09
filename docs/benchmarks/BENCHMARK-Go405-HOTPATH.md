@@ -1,46 +1,70 @@
-# Go405 – CPU-Hotpath-Benchmarks: erkannte aktive Flows
+# Go405 – CPU hot-path benchmarks: already-classified active flows
 
-Stand: 03.12.2026
+As of: 2026-12-03
 
-## Messmethode
+## Measurement method
 
 - CPU: AMD EPYC 9V74, x86-64
 - Go: `go1.23.2 linux/amd64`
-- drei Wiederholungen pro Benchmark, jeweils `-benchtime=300ms`; Median in der Tabelle
-- pro Test 256 unterschiedliche Flow-Tupel
-- alle Flows sind vor Start des Timers bereits als `HTTPS` klassifiziert und `detectionComplete`
-- DPI-Map-Einträge, Flow-States, directional cache keys und Refresh-Zeitpunkte sind vor dem Timer vorbereitet
-- vier Fälle: TCP/UDP und IPv4/IPv6
-- `-benchmem` misst Heap-Bytes und Heap-Allokationen pro Paket
+- Three repetitions per benchmark, each with `-benchtime=300ms`; the table
+  reports the median.
+- 256 distinct flow tuples per test.
+- All flows are classified as `HTTPS` and marked `detectionComplete` before
+  the timer starts.
+- DPI-map entries, flow states, directional cache keys and refresh timestamps
+  are prepared before timing.
+- Four cases: TCP/UDP and IPv4/IPv6.
+- `-benchmem` measures heap bytes and heap allocations per packet.
 
-Damit wird der steady-state Paketpfad bereits erkannter Verbindungen verglichen. Die Messung enthält weder Socket-/Capture-Kosten noch den kompletten `trafficchartd`-Prozess und ist kein Router-CPU-Benchmark.
+This compares the steady-state packet path for already-recognized connections.
+The measurement includes neither socket/capture costs nor the complete
+`trafficchartd` process, and it is not a router CPU benchmark.
 
-## Ergebnisse – gesamte Hotpath-Änderung
+## Results – complete hot-path change
 
-Baseline ist der vorherige CPU-Hotpath-Kandidat vor den Completed-Flow-Optimierungen. Die aktuelle Version enthält Lazy-SNI-Key-Erzeugung, gecachte DPI-Map-Tupel, begrenzten DPI-Map-Refresh und die binäre Endpoint-Kanonisierung mit `netip.Addr.Compare`.
+The baseline is the previous CPU hot-path candidate before the completed-flow
+optimizations. The current version includes lazy SNI-key creation, cached
+DPI-map tuples, rate-limited DPI-map refresh, and binary endpoint canonicalization
+with `netip.Addr.Compare`.
 
-| Bereits erkannter Flow | Vorher | Aktuell | Laufzeitänderung | Allokationen vorher → aktuell | Bytes vorher → aktuell |
+| Already-classified flow | Before | Current | Runtime change | Allocations before → current | Bytes before → current |
 |---|---:|---:|---:|---:|---:|
-| IPv4 TCP | 658,7 ns | 72,02 ns | −89,1 % | 10 → 0 | 176 B → 0 B |
-| IPv4 UDP | 685,0 ns | 71,06 ns | −89,6 % | 10 → 0 | 176 B → 0 B |
-| IPv6 TCP | 3.313 ns | 77,68 ns | −97,7 % | 50 → 0 | 1.000 B → 0 B |
-| IPv6 UDP | 3.202 ns | 75,95 ns | −97,6 % | 50 → 0 | 1.000 B → 0 B |
+| IPv4 TCP | 658.7 ns | 72.02 ns | −89.1% | 10 → 0 | 176 B → 0 B |
+| IPv4 UDP | 685.0 ns | 71.06 ns | −89.6% | 10 → 0 | 176 B → 0 B |
+| IPv6 TCP | 3,313 ns | 77.68 ns | −97.7% | 50 → 0 | 1,000 B → 0 B |
+| IPv6 UDP | 3,202 ns | 75.95 ns | −97.6% | 50 → 0 | 1,000 B → 0 B |
 
-Die zusätzliche v2-Stufe gegenüber dem unmittelbar vorherigen Follow-up (Median 134,3/136,2/307,1/341,1 ns) reduziert die gemessene Laufzeit um weitere 46,4 % / 47,8 % / 74,7 % / 77,7 %.
+Compared with the immediately preceding follow-up (median 134.3/136.2/307.1/
+341.1 ns), the additional v2 step reduces measured runtime by a further
+46.4% / 47.8% / 74.7% / 77.7%.
 
-Diese Werte beschreiben ausschließlich `nativeDPIReader.processPacket` im Mikrobenchmark. Sie sind **keine** Aussage über die gesamte CPU-Last des R7800.
+These values describe only `nativeDPIReader.processPacket` in a microbenchmark.
+They are **not** a statement about total CPU load on the R7800.
 
-## Was v2 zusätzlich ändert
+## Additional changes in v2
 
-Der bidirektionale Flow-Key und die Richtungsermittlung sortierten Endpunkte zuvor durch formatierte Adress-/Porttexte. Der Code verwendete dafür Stack-Puffer und vermied zwar Heap-Allokationen, formatierte IPv6 aber weiterhin auf jedem Paket. Das CPU-Profil zeigte `net/netip.Addr.appendTo6` als größten Einzelanteil und `compareNativeDPIEndpoints` mit rund 69 % kumulierter Zeit im vorherigen Profil.
+The bidirectional flow key and direction detection previously sorted endpoints
+using formatted address/port strings. The code used stack buffers and avoided
+heap allocations, but still formatted IPv6 addresses for every packet. The CPU
+profile identified `net/netip.Addr.appendTo6` as the largest individual
+contributor and `compareNativeDPIEndpoints` as accounting for around 69% of
+cumulative time in the previous profile.
 
-Jetzt verwendet der rein interne Comparator `netip.Addr.Compare` und numerische Portvergleiche. Er braucht keine Stringformatierung mehr. Die dadurch geänderte 0/1-Reihenfolge ist nur die interne Kanonisierung von bidirektionalen Flow-Keys und Richtungs-Slots; beide Richtungen werden weiterhin erfasst. Externe DPI-/GTP-Tupel werden weiterhin aus den bestehenden Originaladressen und Ports im bisherigen Textformat veröffentlicht.
+The internal comparator now uses `netip.Addr.Compare` and numeric port
+comparisons. It no longer needs string formatting. The resulting 0/1 ordering
+change applies only to internal canonicalization of bidirectional flow keys
+and direction slots; both directions are still collected. External DPI/GTP
+tuples continue to be published in the existing text format using the original
+addresses and ports.
 
-Das aktuelle Profil enthält keinen `Addr.AppendTo`-/`appendTo6`-Hotspot mehr. Der verbleibende Aufwand liegt vor allem in der Flow-State-Map-Suche und im Hashing/Vergleich des Map-Keys.
+The current profile no longer contains an `Addr.AppendTo`/`appendTo6` hotspot.
+The remaining cost is mainly the flow-state map lookup and map-key hashing/
+comparison.
 
-## Reproduzieren
+## Reproduction
 
-Im Verzeichnis `go/` nach dem vorbereiteten Build-Schritt für die gebündelte, checksum-geprüfte libinjection-Abhängigkeit:
+From the `go/` directory, after the preparation step for the bundled,
+checksum-verified libinjection dependency:
 
 ```sh
 go test ./internal/traffic -run '^$' \
@@ -48,21 +72,32 @@ go test ./internal/traffic -run '^$' \
   -benchmem -benchtime=300ms -count=3
 ```
 
-Benchmarkquelle: `internal/traffic/cpu_followup_benchmark_test.go`.
-Rohdaten: `BENCHMARK-RAW-Go405-COMPLETED-FLOWS.txt`.
-CPU-Profil (x86-64-Entwicklungsrechner): `BENCHMARK-PROFILE-Go405-HOTPATH-V2.txt`.
+Benchmark source: `internal/traffic/cpu_followup_benchmark_test.go`.
+Raw data: `BENCHMARK-RAW-Go405-COMPLETED-FLOWS.txt`.
+CPU profile (x86-64 development machine): `BENCHMARK-PROFILE-Go405-HOTPATH-V2.txt`.
 
-## Weitere Änderungen im Paketpfad
+## Additional packet-path changes
 
-1. SNI-TCP-Map-Adressen werden im `detectionComplete`-Pfad nicht mehr pauschal für jedes Payload-Paket formatiert. Der Stream-Schlüssel wird erst berechnet, wenn SMB, HTTP/IPP oder DNS/TCP tatsächlich einen vorhandenen Stream prüfen müssen.
-2. Die `dpi.map`-Directional-Textschlüssel werden nach Klassifizierung im Flow-State gecacht. Das bestehende externe Textformat bleibt unverändert.
-3. Die DPI-Map-Aktualisierung wird pro Flussrichtung auf höchstens einmal in fünf Sekunden begrenzt. Die TTL wird dabei weiterhin aktualisiert; die bestehende Dirty-/Persistenzlogik von `recordWithRisk` bleibt erhalten.
-4. Der interne Flow-Key verwendet `netip.Addr` als Wert statt formatierter Strings. Die kanonische Endpunktreihenfolge erfolgt jetzt mit `Addr.Compare` und numerischen Ports; Textformatierung des Schlüssels entfällt im Paketpfad.
+1. SNI TCP-map addresses are no longer formatted unconditionally for every
+   payload packet on the `detectionComplete` path. The stream key is calculated
+   only when SMB, HTTP/IPP or DNS/TCP actually needs to check an existing stream.
+2. Directional text keys for `dpi.map` are cached in the flow state after
+   classification. The existing external text format remains unchanged.
+3. DPI-map updates are limited to at most once every five seconds per flow
+   direction. The TTL is still refreshed; the existing dirty/persistence logic
+   in `recordWithRisk` is unchanged.
+4. The internal flow key uses `netip.Addr` values instead of formatted strings.
+   Canonical endpoint ordering now uses `Addr.Compare` and numeric ports; key
+   string formatting is removed from the packet path.
 
-## Funktionsumfang und Grenzen
+## Functionality and limitations
 
-- BPF-Filter, Capture-Registrierung, DPI-Erkennungsregeln, Protokollbudgets und die externen `dpi.map`-/`gtp.map`-Formate wurden nicht geändert.
-- Keine zusätzliche Laufzeit-Statistik und kein zusätzliches Capture-Logging.
-- Die Lazy-Stream-Prüfung bleibt für SMB, HTTP/IPP und DNS/TCP aktiv, wenn der jeweilige Parser einen bestehenden Stream benötigt.
-- Der vollständige `go test ./internal/traffic -count=1`-Lauf ist nicht abgeschlossen; ein vollständiger Paketlauf überschritt das Zeitlimit. Er wird nicht als bestanden behauptet.
-- OpenWrt-SDK/IPK-Build und Live-CPU-A/B-Messung am Netgear R7800 sind offen.
+- The BPF filter, capture registration, DPI detection rules, protocol budgets,
+  and external `dpi.map`/`gtp.map` formats were not changed.
+- No additional runtime statistics or capture logging were added.
+- Lazy stream lookup remains enabled for SMB, HTTP/IPP and DNS/TCP when the
+  respective parser needs an existing stream.
+- The complete `go test ./internal/traffic -count=1` run did not finish; a full
+  package run exceeded the time limit. It is not claimed as passed.
+- An OpenWrt SDK/IPK build and a live CPU A/B measurement on the Netgear R7800
+  remain outstanding.

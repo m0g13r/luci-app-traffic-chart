@@ -1,0 +1,3 @@
+Scanned 619 Markdown files.
+Repaired stale moved-document links in 0 files.
+Broken relative Markdown links: 0

@@ -1,12 +1,10 @@
-# Go405 Single-Path – Validierung
+# Go405 single-path – validation
 
-Die Architekturprüfung für den integrierten Single-Path-Stand ist im Dokument
-`ARCHITECTURE-Go405-INTEGRATED-CANDIDATE.md` beschrieben. Der aktuelle
-CPU-Hotpath-Änderungsumfang und die tatsächlich ausgeführten Prüfungen sind in
-`CPU-HOTPATH-OPTIMIZATION.md` und `VALIDATION-Go405-CPU-HOTPATH.md`
-festgehalten.
+The architecture review for the integrated single-path state is described in
+`ARCHITECTURE-Go405-INTEGRATED-CANDIDATE.md`. The current CPU hot-path change
+scope and the checks actually performed are recorded in
+`CPU-HOTPATH-OPTIMIZATION.md` and `VALIDATION-Go405-CPU-HOTPATH.md`.
 
-Der vollständige `internal/traffic`-Testsatz wurde nicht als bestanden gewertet.
-Ein echter Live-Capture-Test auf dem R7800, ein OpenWrt-SDK/IPK-Build und ein
-CPU-A/B-Lauf auf dem R7800 sind nicht erfolgt. Es wird keine prozentuale
-Gesamtsystem-CPU-Reduktion behauptet.
+The complete `internal/traffic` test suite was not counted as passed. No live
+capture test on the R7800, OpenWrt SDK/IPK build or CPU A/B run on the R7800
+was performed. No percentage reduction in whole-system CPU usage is claimed.

@@ -1,23 +1,32 @@
-# Portierungs-Audit Go384
+# Go384 porting audit
 
-## In diesem Quellstand umgesetzt
+## Implemented in this source state
 
-- Linux `PACKET_AUXDATA` erfasst VLAN-TCI und erkennt explizit ungetaggte Pakete.
-- VLAN-Information überlebt IPv4-/IPv6-Reassembly und GTPv1-U-Entkapselung.
-- Ein begrenztes `vlan.map`/`.ver` verbindet beobachtete Paket-Tupel mit Conntrack-Flows.
-- Mehrdeutige Tupel werden nicht mit einer geratenen VLAN-ID exportiert.
-- `Flow.Key()` und Flow-JSON enthalten bekannte `vlan_id`-Werte.
-- Paketversion, Change-Notizen und Paritätsmatrix sind auf Go384 synchronisiert.
+- Linux `PACKET_AUXDATA` captures VLAN TCI and explicitly detects untagged
+  packets.
+- VLAN information survives IPv4/IPv6 reassembly and GTPv1-U decapsulation.
+- A bounded `vlan.map`/`.ver` associates observed packet tuples with conntrack
+  flows.
+- Ambiguous tuples are not exported with a guessed VLAN ID.
+- Known `vlan_id` values are included in `Flow.Key()` and Flow JSON.
+- Package version, change notes and parity matrix are synchronized to Go384.
 
-## Weiterhin offen
+## Still outstanding
 
-- `detection_guessed` und `detection_updated` einschließlich des nDPI-Give-up-/Extra-Packet-Lifecycles.
-- Vollständige nDPI-4.14-/4.6-Protokoll-, Risiko-, Master-Protokoll- und Registry-Parität.
-- Weitere Netify-Capture-Layer-2-Encapsulationspfade (z. B. volle PPPoE/MPLS-/QinQ-Behandlung), Plugin-/Event-Lifecycle und vollständige Interface-Rollen-/MAC-Zuordnung.
-- Vollständige Conntrack-/NAT-/Flow-Rekey-/Expiration-Semantik über die bereits portierten Teilbereiche hinaus.
-- GTPv2 ist in Netify Agent 4.5.13 `src/nd-capture.cpp` selbst als TODO markiert und daher keine 1:1-Portierung eines fertigen Referenzpfads.
-- VLAN-Erfassung auf Nicht-Linux sowie plattformübergreifende Layer-2-Metadaten.
+- `detection_guessed` and `detection_updated`, including the nDPI give-up/
+  extra-packet lifecycle.
+- Full nDPI 4.14/4.6 protocol, risk, master-protocol and registry parity.
+- Additional Netify capture Layer-2 encapsulation paths (for example complete
+  PPPoE/MPLS/QinQ handling), plugin/event lifecycle, and complete interface
+  role/MAC mapping.
+- Complete conntrack/NAT/flow-rekey/expiration semantics beyond the portions
+  already ported.
+- GTPv2 is marked as TODO in Netify Agent 4.5.13 `src/nd-capture.cpp` itself
+  and is therefore not a 1:1 port of a finished reference path.
+- VLAN capture on non-Linux platforms and cross-platform Layer-2 metadata.
 
-## Nicht ausgeführt
+## Not performed
 
-Keine Routerinstallation oder Routertests. Keine Code-Regressionstests, keine Fehlerkorrekturrunde und kein Go-Build. Die Quellformatierung erfolgt mit `gofmt`; die ZIP-Prüfung prüft ausschließlich die Archivlesbarkeit.
+No router installation or router tests. No code regression tests, no correction
+round and no Go build. Source formatting uses `gofmt`; the ZIP check verifies
+only archive readability.

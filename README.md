@@ -1,87 +1,91 @@
 # LuCI Traffic Chart
 
-Traffic Chart ist ein Netzwerk-Traffic-Monitor für **OpenWrt und LuCI**. Das Projekt verbindet eine native Go-Backend-Komponente mit der vorhandenen LuCI-Oberfläche und den OpenWrt-/SQM-Integrationsdateien.
+LuCI Traffic Chart is a network traffic monitor for **OpenWrt and LuCI**. It combines a native Go backend with the LuCI web interface and the required OpenWrt and SQM integration.
 
-Das Backend heißt `trafficchartd`. Es verarbeitet Conntrack-Daten und betreibt den Paket-Capture-Worker; die LuCI-Oberfläche stellt die erfassten Verkehrsdaten, Zuordnungen und Verlaufsansichten dar.
+The `trafficchartd` daemon collects and aggregates connection and packet metadata. The LuCI interface presents traffic statistics, application and host attribution, and historical views.
 
-**Aktueller Paketstand:** `1.2.1-r16`  
-**Go-Backend-Dokumentation:** [`go/README.md`](go/README.md)
+**Current package version:** `1.2.1-r16`
 
-## Funktionen
+- [Documentation index](docs/README.md)
+- [Go backend documentation](go/README.md)
+- [OpenWrt integration](openwrt/README.md)
+- [Runtime dependencies](openwrt/DEPENDENCIES.md)
+- [Supported build targets](openwrt/TARGETS.md)
 
-- **Traffic-Erfassung und -Zuordnung:** Conntrack-basierte Aggregation und ergänzende Paket-Erfassung.
-- **LuCI-Ansichten:** Darstellung der erfassten Verkehrsdaten in der bestehenden JavaScript-/LuCI-Oberfläche.
-- **DNS- und TLS-Zuordnung:** DNS- und SNI-basierte Zuordnung, einschließlich der zugehörigen Backend-Zustände.
-- **Verlauf:** persistierte Traffic-History mit Tages- und Jahresansicht. Die Tages-Retention orientiert sich an lokalen Kalendertagen; zusätzliche Bucket- und Größenlimits begrenzen den Speicherbedarf.
-- **NSS/SQM-Integration:** QoS-Klassifizierung über die Go-Implementierung, nftables-Regeln und die von SQM aufgerufene Plugin-Schnittstelle.
-- **Optionale DNS-Umleitung:** separate nftables-FIB-/REDIRECT-Unterstützung. Sie ist standardmäßig deaktiviert und benötigt zusätzliche, zum laufenden Kernel passende OpenWrt-Kernelmodule.
+## Features
 
-Die Funktionsdetails und aktuellen Grenzen sind in den Abschnitten [OpenWrt-Integration](openwrt/README.md), [Abhängigkeiten](openwrt/DEPENDENCIES.md) und [Zielarchitekturen](openwrt/TARGETS.md) dokumentiert.
+- Conntrack-based traffic accounting with additional packet capture for protocol and host attribution.
+- LuCI views for traffic statistics, applications, devices, hosts, flows, and history.
+- DNS- and TLS/SNI-based metadata enrichment.
+- Persistent traffic history with daily and yearly views. Calendar-based retention is combined with explicit bucket-count and file-size limits.
+- NSS/SQM integration using the Go implementation, nftables rules, and the SQM plugin interface.
+- Optional DNS redirection through a separate package. It is disabled by default and requires kernel modules matching the router's exact kernel build.
 
-## Architektur und Verzeichnisstruktur
+See the [OpenWrt integration guide](openwrt/README.md) for implementation details and limitations.
 
-| Pfad | Inhalt |
+## Repository layout
+
+| Path | Contents |
 |---|---|
-| `go/` | Go-Modul, Daemon `trafficchartd`, Backend, Tests und Go-Buildziele |
-| `openwrt/` | OpenWrt-Init-/procd-Integration, Konfiguration, LuCI-JavaScript, ACLs, Menüdefinitionen und native Paketdefinition |
-| `po/` | Übersetzungsvorlagen und Sprachkataloge für die LuCI-Oberfläche |
-| `build/` | erzeugte Sprachpaket-Artefakte |
-| `traffic-chart_original/` | Original-/Referenzdateien für Vergleiche und Portierungsarbeiten; nicht der Go-Runtime-Pfad |
-| `docs/audit/AUDIT_REPORT.txt` | fortgeschriebener Auditbericht |
-| `docs/` | Entwicklungs-, Abnahme-, Audit-, Installations- und Paritätsdokumentation; Übersicht: [`docs/README.md`](docs/README.md) |
+| `go/` | Go module, `trafficchartd` daemon, backend implementation, tests, and Go build targets |
+| `openwrt/` | OpenWrt init/procd integration, configuration, LuCI JavaScript, ACL/menu definitions, and package recipes |
+| `po/` | Translation templates and language catalogs |
+| `build/` | Generated translation artifacts |
+| `traffic-chart_original/` | Original/reference files retained for comparison and porting work; not used as the Go runtime path |
+| `docs/` | Change logs, acceptance reports, parity matrices, audits, installation notes, benchmarks, and architecture documents |
 
-Die LuCI-Oberfläche bleibt JavaScript. Der native Go-Daemon übernimmt Backend-Aufgaben. Die Dateien `openwrt/trafficchart` und `openwrt/nss-trafficchart.qos` sind dünne Integrationsadapter für procd beziehungsweise die SQM-Plugin-ABI; sie enthalten keine zweite vollständige Shell-Backend-Implementierung.
+The LuCI interface remains JavaScript. The Go daemon provides the native backend. The `openwrt/trafficchart` and `openwrt/nss-trafficchart.qos` files are integration adapters for procd and the SQM plugin ABI; they are not a second full shell-based backend.
 
-## OpenWrt-Voraussetzungen
+## OpenWrt requirements
 
-Das Paket ist für **OpenWrt 24.10 und neuer** ausgelegt. Verwende immer Buildroot, SDK, Packages-Feed, LuCI-Feed, Go-Toolchain und Kernelpakete, die zu derselben OpenWrt-Release-/Firmware-Konfiguration gehören.
+The package targets **OpenWrt 24.10 and later**. Use a Buildroot, SDK, package feed, LuCI feed, Go toolchain, and kernel packages that all belong to the same OpenWrt release and firmware configuration.
 
-Das Hauptpaket deklariert diese direkten Laufzeitabhängigkeiten:
+The main package declares these direct runtime dependencies:
 
 - `luci-base`
 - `sqm-scripts`
 - `nftables`
 - `kmod-nft-core`
-- eine vom aktiven OpenWrt-Go-Feed freigegebene Zielarchitektur
+- A target architecture supported by the active OpenWrt Go feed
 
-`golang/host` ist eine Build-Abhängigkeit und wird nicht auf dem Router benötigt. Weitere Abhängigkeiten werden über die OpenWrt-Feeds transitiv aufgelöst.
+`golang/host` is a build dependency; it is not required on the router. Additional dependencies are resolved through the corresponding OpenWrt feeds.
 
-### Zielarchitekturen
+### Target architectures
 
-Die OpenWrt-24.10-Go-Feedfreigabe in [`openwrt/TARGETS.md`](openwrt/TARGETS.md) umfasst die ARCH-Werte:
+The OpenWrt 24.10 Go-feed list in [openwrt/TARGETS.md](openwrt/TARGETS.md) includes these `ARCH` values:
 
-`aarch64`, `arm`, `i386`, `i686`, `loongarch64`, `mips`, `mips64`, `mips64el`, `mipsel`, `riscv64` und `x86_64`.
+`aarch64`, `arm`, `i386`, `i686`, `loongarch64`, `mips`, `mips64`, `mips64el`, `mipsel`, `riscv64`, and `x86_64`.
 
-Die Paketdefinition übernimmt Architektur- und ABI-Werte aus dem aktiven OpenWrt-Go-Feed. Daraus folgt **keine pauschale Hardware- oder Kernel-Freigabe**: NSS-Offload, Vendor-qdisc, Kernel-ABI und Live-Paketpfade müssen auf dem jeweiligen Target separat geprüft werden.
+This is a toolchain target list, **not a blanket hardware or kernel compatibility statement**. NSS offload, vendor qdiscs, kernel ABI compatibility, and live packet paths must be checked on the actual target device.
 
-### Paketformat
+### Package formats
 
-- OpenWrt 24.10 und ältere opkg-basierte Releases verwenden **IPK**.
-- OpenWrt 25.12 und neuer verwenden **APK**.
+- OpenWrt 24.10 and older opkg-based releases use **IPK** packages.
+- OpenWrt 25.12 and later use **APK** packages.
 
-IPK- und APK-Pakete dürfen nicht vermischt werden. Insbesondere ist ein IPK-Build kein Installationsersatz für einen OpenWrt-25.12+-Router.
+Do not mix IPK and APK packages. An IPK build is not an installation alternative for an OpenWrt 25.12-or-later router.
 
-### Optionale DNS-Umleitung
+### Optional DNS redirection
 
-Das Hauptpaket benötigt `kmod-nft-fib` und `kmod-nft-nat` nicht. Diese werden nur vom zusätzlichen Metapaket `luci-app-traffic-chart-dns-redirect` für die optionale DNS-Redirect-Funktion nachgezogen. `dns_redirect` ist standardmäßig ausgeschaltet. Kernelmodule müssen exakt zum installierten Kernel-Build passen.
+The main package does not require `kmod-nft-fib` or `kmod-nft-nat`. These are pulled in only by the optional `luci-app-traffic-chart-dns-redirect` metapackage. DNS redirection is disabled by default. Any required kernel modules must match the installed kernel build exactly.
 
-## Bauen
+## Build
 
-### Empfohlen: passendes OpenWrt-SDK
+### Recommended: matching OpenWrt SDK
 
-Vom Repository-Hauptverzeichnis aus:
+Run this from the repository root:
 
 ```sh
-./openwrt/build-sdk.sh /pfad/zum/extrahierten-openwrt-sdk
+./openwrt/build-sdk.sh /path/to/extracted-openwrt-sdk
 ```
 
-Der SDK-Wrapper liest die Paketformat-Konfiguration des SDKs und baut Hauptpaket sowie optionale Sprach- und DNS-Redirect-Pakete im passenden Format.
+The SDK wrapper reads the SDK package-format configuration and builds the main package together with the optional language and DNS-redirection packages in the appropriate format.
 
-### In einen OpenWrt-Buildroot einbinden
+### Integrate into an OpenWrt Buildroot
 
-Die Paketdefinition liegt unter `openwrt/package/traffic-chart/`. Verlinke dieses Verzeichnis im Buildroot als `package/traffic-chart` und baue das Paket mit der zugehörigen OpenWrt-Konfiguration und den passenden Feeds.
+The native package recipe is located at `openwrt/package/traffic-chart/`. Link that directory into the Buildroot tree as `package/traffic-chart`, then build it with the matching OpenWrt configuration and feeds.
 
-Die genauen Prüfschritte:
+Useful package checks are:
 
 ```sh
 make -C go verify-openwrt-dependencies
@@ -89,31 +93,23 @@ make -C go verify-openwrt-package
 make -C go verify-layout
 ```
 
-### Go-Backend lokal bauen und prüfen
+### Build and test the Go backend locally
 
 ```sh
 cd go
-
-# Backend bauen
 make build
-
-# Go-Tests und LuCI-JavaScript-Regressionen
 make test
-
-# Statische Analyse
 make vet
-
-# Race-Detector für das Backend
 make race
 ```
 
-`make test` umfasst die Go-Tests, die JavaScript-Regressionen und den Test, dass Build-Aufrufe keine veralteten Binärdateien paketieren. Je nach Host, Tests und benötigten Kernel-/Namespace-Funktionen können zusätzliche Systemvoraussetzungen gelten.
+The `make test` target includes Go tests, JavaScript regression tests, and a check that build invocations do not package stale binaries. Some tests may require additional host capabilities, depending on the test and whether kernel or network-namespace features are involved.
 
-## Installation
+## Install
 
-Installiere das Paketformat, das zu deinem Router passt, und verwende die zugehörigen Paketdateien aus demselben Build.
+Install the package format that matches the router and use package files produced by the same build.
 
-**OpenWrt 25.12 und neuer (APK):**
+**OpenWrt 25.12 and later (APK):**
 
 ```sh
 apk add --allow-untrusted ./luci-app-traffic-chart-*.apk
@@ -125,11 +121,11 @@ apk add --allow-untrusted ./luci-app-traffic-chart-*.apk
 opkg install ./luci-app-traffic-chart_*.ipk
 ```
 
-Die Wildcards nur in einem Verzeichnis verwenden, das die beabsichtigten Traffic-Chart-Paketdateien dieses Builds enthält. Das optionale DNS-Redirect-Metapaket nur zusätzlich installieren, wenn die DNS-Umleitung gewünscht ist und die passenden Kernelmodule verfügbar sind.
+Run the wildcard command only in a directory containing the intended Traffic Chart package files from that build. Install the optional DNS-redirection metapackage only when that feature is required and the matching kernel modules are available.
 
-## Tests und Verifikationsgrenzen
+## Tests and verification limits
 
-Das Repository enthält Go-Unit- und Regressionstests, LuCI-JavaScript-Tests, Paket-/Abhängigkeitsprüfungen, SDK-Orchestrierungs-Mocks und Cross-Compile-Prüfungen. Nützliche Einstiegspunkte sind:
+The repository includes Go unit and regression tests, LuCI JavaScript tests, package/dependency checks, SDK orchestration fixtures, and cross-compilation checks. Useful entry points include:
 
 - `make -C go test`
 - `make -C go vet`
@@ -138,12 +134,18 @@ Das Repository enthält Go-Unit- und Regressionstests, LuCI-JavaScript-Tests, Pa
 - `make -C go test-openwrt-sdk-script`
 - `make -C go test-isolated`
 
-Ein erfolgreicher Mock- oder Cross-Compile-Test ersetzt keinen echten Build mit dem konkreten SDK und keine Live-Prüfung auf dem Zielrouter. Kernel-/nftables-Live-Tests, NSS-Offload und Hardware-Kompatibilität bleiben targetbezogene Release-Prüfungen. Die jeweils bekannten Ergebnisse und offenen Punkte stehen im [Auditbericht](docs/audit/AUDIT_REPORT.txt) und in den zugehörigen Test-/Abnahmedokumenten.
+A mock or cross-compilation test does not replace a real build with the target SDK or a live test on the target router. Kernel/nftables live tests, NSS offload, and hardware compatibility remain target-specific release checks. Current results and outstanding items are recorded in the [audit report](docs/audit/AUDIT_REPORT.txt) and the related documents in the [documentation index](docs/README.md).
 
-## Version und Änderungsdokumentation
+## Version and change history
 
-Die Paketversion steht in [`VERSION`](VERSION) und wird in der OpenWrt-Paketdefinition festgelegt. Der Go-Backend-Stand und die jüngsten History-Änderungen sind in [`go/README.md`](go/README.md) beschrieben. Die fortlaufenden Änderungen stehen unter [`docs/changelog/`](docs/changelog/); Abnahmen und Paritätsnachweise sind im [`Dokumentationsindex`](docs/README.md) verzeichnet.
+The package version is recorded in [VERSION](VERSION) and in the OpenWrt package definition. Go backend notes are maintained in [go/README.md](go/README.md). Historical change logs are organized under [docs/changelog/](docs/changelog/), with acceptance reports and parity evidence linked from the [documentation index](docs/README.md).
 
-## Lizenz- und Drittanbieterhinweise
+## Licensing and third-party notices
 
-Ein allgemeiner Projekt-Lizenztext liegt derzeit nicht als `LICENSE` im Repository-Hauptverzeichnis. Die Paketdefinition führt `PKG_LICENSE:=NOASSERTION`. Bitte daraus keine pauschale Lizenzfreigabe für alle Projektbestandteile ableiten. Vorhandene Drittanbieter- und Designhinweise liegen unter anderem in `go/THIRD_PARTY_NOTICES.md`, `openwrt/JA4S-LICENSE-NOTICE.txt` und `openwrt/NDPI-DESIGN-REFERENCE-NOTICE.txt`.
+There is currently no top-level `LICENSE` file providing a single license statement for the entire repository. The package recipe uses `PKG_LICENSE:=NOASSERTION`; this must not be interpreted as blanket licensing permission for every component. Third-party and design notices include:
+
+- [Go third-party notices](go/THIRD_PARTY_NOTICES.md)
+- [JA4S license notice](openwrt/JA4S-LICENSE-NOTICE.txt)
+- [nDPI design reference notice](openwrt/NDPI-DESIGN-REFERENCE-NOTICE.txt)
+
+Review the applicable notices and component licenses before redistribution or commercial use.

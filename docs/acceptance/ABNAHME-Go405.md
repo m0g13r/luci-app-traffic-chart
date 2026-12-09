@@ -1,28 +1,29 @@
-# Abnahme Go405 (Vollprüfung, keine Codeänderung)
+# Go405 acceptance (full verification, no code changes)
 
-Umgebung: Go 1.22.2 linux/amd64, Referenz-BusyBox 1.36.1 aus
-`scripts/build-test-busybox.sh` (Ubuntus `busybox-static` ist ungeeignet: es
-bevorzugt Applets vor PATH-Stubs, 15 Stub-Tests scheitern damit).
+Environment: Go 1.22.2 linux/amd64; reference BusyBox 1.36.1 built by
+`scripts/build-test-busybox.sh`. Ubuntu's `busybox-static` is unsuitable: it
+prefers applets over PATH stubs, causing 15 stub tests to fail.
 
-| Prüfung | Ergebnis |
+| Check | Result |
 |---|---|
-| `go build ./...`, `go vet ./...`, `gofmt -l` | fehlerfrei |
-| `go test ./...` (CGO aus, Referenz-BusyBox) | grün (`internal/traffic` 146 s) |
-| Cross-Build arm (GOARM=5/7), arm64, mips/mipsle (softfloat), 386 (softfloat), amd64 | alle bauen |
-| `scripts/verify-openwrt-package.sh` | OK (Rezept, Abhängigkeiten, Checksummen, Patches) |
-| RPC-Methoden Original vs. Go-`rpcd` | deckungsgleich (6/6) |
-| Original-Helfer vs. Go-Subkommandos | alle abgedeckt |
+| `go build ./...`, `go vet ./...`, `gofmt -l` | Passed without errors |
+| `go test ./...` (CGO disabled, reference BusyBox) | Passed (`internal/traffic`: 146 s) |
+| Cross-builds: ARM (GOARM=5/7), ARM64, MIPS/MIPSLE (soft-float), 386 (soft-float), amd64 | All build successfully |
+| `scripts/verify-openwrt-package.sh` | OK (recipe, dependencies, checksums, patches) |
+| RPC methods: original vs. Go `rpcd` | Identical (6/6) |
+| Original helper commands vs. Go subcommands | All covered |
 
-Mit System-`mawk` statt BusyBox scheitern 25 awk-/printf-Paritätstests. Das ist
-ein Umgebungsfehler, kein Portierungsfehler.
+With the system `mawk` instead of BusyBox, 25 awk/printf parity tests fail.
+This is an environment mismatch, not a porting defect.
 
-## Nicht ausgeführt (hier nicht möglich)
+## Not performed (not possible in this environment)
 
-OpenWrt-SDK-/IPK-Build, privilegierter AF_PACKET-Live-Capture, Messung auf dem
-R7800/NSS-Hardware. Die Go403-Optimierung ist weiterhin unvermessen.
+OpenWrt SDK/IPK build, privileged AF_PACKET live capture, and measurements on
+R7800/NSS hardware. The Go403 optimization has not yet been measured.
 
-## Weiterhin ohne Erkennung
+## Protocols still without detection
 
-Siehe `CHANGES-Go405-DPI-PROTOCOLS-CANDIDATE.md`: BitTorrent hat die Netify-ID 37 (die frühere
-Aussage „keine ID verfügbar“ war falsch); eDonkey, Gnutella, Syncthing, XDMCP, HSRP, Tuya LAN und
-Mumble sind ergänzt. RakNet und World of Warcraft bleiben offen.
+See `CHANGES-Go405-DPI-PROTOCOLS-CANDIDATE.md`: BitTorrent has Netify ID 37
+(the earlier statement that no ID was available was incorrect); eDonkey,
+Gnutella, Syncthing, XDMCP, HSRP, Tuya LAN and Mumble have been added. RakNet
+and World of Warcraft remain open.

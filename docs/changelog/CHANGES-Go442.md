@@ -1,33 +1,31 @@
-# Go442 – Conntrack-Doppelgenerationen vermessen
+# Go442 – measuring conntrack double generations
 
-Go442 untersucht, ob die zwei Conntrack-Cache-Generationen während eines
-vollständigen Dumps beziehungsweise im Leerlauf ohne unverhältnismäßige Kosten
-reduziert werden können.
+Go442 investigates whether the two conntrack cache generations can be reduced
+during a complete dump or while idle without disproportionate cost.
 
-Dazu wurde `BenchmarkConntrackSnapshotStableCacheRetention` ergänzt. Der
-Benchmark vergleicht bei 5.000 stabilen Einträgen die normale Wiederverwendung
-beider Generationen mit einer experimentellen Variante, die den ungenutzten
-Spare-Cache nach jedem erfolgreichen Commit verwirft.
+`BenchmarkConntrackSnapshotStableCacheRetention` was added for this purpose.
+With 5,000 stable entries, the benchmark compares normal reuse of both
+generations with an experimental variant that discards the unused spare cache
+after each successful commit.
 
-Ergebnis: Das Verwerfen senkt die nach dem Commit gemessene Slice-/Arena-
-Kapazität von 3.751.280 auf 2.416.184 Byte (−35,6 %). Dafür steigt die
-Dump-Laufzeit im Mittel von ca. 5,67 ms auf ca. 15,13 ms (ca. 2,67×) und die
-pro Operation allokierte Datenmenge von ca. 1,57 KiB auf ca. 5,09 MB. Die Zahl
-der Allokationen steigt von 11 auf 31 pro Operation.
+Result: discarding the spare cache reduces measured slice/arena capacity
+retained after commit from 3,751,280 to 2,416,184 bytes (−35.6%). However,
+average dump runtime increases from about 5.67 ms to about 15.13 ms (about
+2.67×), and data allocated per operation rises from about 1.57 KiB to about
+5.09 MB. Allocation count rises from 11 to 31 per operation.
 
-Auf Basis dieses Messergebnisses wird die experimentelle Verwerf-Strategie
-nicht in den Produktionspfad übernommen. Die bestehende Double-Buffer-Strategie
-bleibt erhalten: Sie bewahrt die letzte vollständig bestätigte Generation
-während eines neuen Dumps und vermeidet bei stabilen Snapshots die erneute
-Allokation großer Maps, Slices und Payload-Arenen. Die bestehenden Rollback-
-Tests bleiben Teil der vollständigen Suite.
+Based on this measurement, the experimental discard strategy is not included
+in the production path. The existing double-buffer strategy remains: it
+preserves the last fully committed generation while a new dump is being built
+and avoids reallocating large maps, slices and payload arenas for stable
+snapshots. Existing rollback tests remain part of the full suite.
 
-Die Metrik `retained-array-B` zählt exakt die Slice-Backing-Arrays und
-kanonischen Payload-Block-Kapazitäten. Sie enthält ausdrücklich keine Go-Map-
-Buckets, weil deren Größe keine stabile öffentliche Go-Laufzeitmetrik ist.
-Sie ist auch keine Messung von Prozess-RSS oder Router-RAM. Der Benchmark ist
-linux/amd64, Go 1.23.2, Intel Xeon Platinum 8370C.
+The `retained-array-B` metric counts the slice backing arrays and canonical
+payload-block capacities exactly. It explicitly excludes Go map buckets,
+because their size is not a stable public Go runtime metric. It is also not a
+measurement of process RSS or router RAM. The benchmark uses linux/amd64,
+Go 1.23.2 and an Intel Xeon Platinum 8370C.
 
-Es wurden keine Produktionsfunktionen, öffentlichen `Flow`-Felder,
-Conntrack-Parsing-/NAT-/Reply-Semantik, DPI-Regeln oder persistierten Formate
-geändert. `VERSION` und OpenWrt-Paketversion werden auf Go442 ausgerichtet.
+No production functions, public `Flow` fields, conntrack parsing/NAT/reply
+semantics, DPI rules or persisted formats were changed. `VERSION` and the
+OpenWrt package version are aligned to Go442.

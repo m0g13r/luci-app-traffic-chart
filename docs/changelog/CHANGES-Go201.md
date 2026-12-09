@@ -1,143 +1,138 @@
-# Go201 – `get_domain_status` und `reset_history` End-to-End gegen das Original
+# Go201 – End-to-end comparison of `get_domain_status` and `reset_history` against the original
 
-Go201 liest den vollstaendigen `get_domain_status`-Block aus dem unveraenderten
-`traffic-chart_original/luci.trafficchart` und vergleicht den Go-RPC-Einstieg
-End-to-End mit genau diesem Skript. Der Test laeuft in einem privaten chroot,
-damit beide Implementierungen die originalen, fest verdrahteten Pfade
-`/tmp/trafficchart-db/state` und
-`/var/run/trafficchart-domains.update.lock` verwenden koennen. Die Go-Seite
-wird als echtes `trafficchartd`-Binary unter dem RPC-Symlink
-`luci.trafficchart` gestartet; die Shell-Seite ist unveraendert.
+Go201 reads the complete `get_domain_status` block from the unchanged
+`traffic-chart_original/luci.trafficchart` and compares the Go RPC entry point
+end-to-end with that exact script. The test runs in a private chroot so both
+implementations can use the original hard-coded paths
+`/tmp/trafficchart-db/state` and
+`/var/run/trafficchart-domains.update.lock`. The Go side is started as a real
+`trafficchartd` binary through the `luci.trafficchart` RPC symlink; the shell
+side remains unchanged.
 
-## Gefundene systematische Abweichungen und Korrekturen
+## Systematic deviations found and corrected
 
-1. **Pfadvertrag.** Das Original kennt weder `TC_DOMAIN_STATE` noch
-   `TC_DOMAIN_LOCK`. Go las diese Umgebungsvariablen bisher trotzdem aus.
-   `get_domain_status` verwendet jetzt die festen Originalpfade; der E2E-Test
-   setzt absichtlich falsche Override-Werte und bestaetigt, dass beide Seiten
-   dieselben Dateien lesen.
-2. **Antwortformat.** Das Shell-Original nutzt ein festes `printf`-Format. Die
-   bisherige Go-Map-Serialisierung sortierte die JSON-Schluessel alphabetisch
-   und wich damit in jeder Antwort ab, auch bei fehlender State-Datei. Go
-   schreibt jetzt dieselbe Feldreihenfolge und dieselben Bytes.
-3. **Sed-/Command-Substitution-Semantik.** `getv()` liefert alle passenden
-   Zeilen, nicht nur den letzten doppelten Schluessel. Die Werte werden mit LF
-   verbunden; nur nachlaufende LF-Zeichen werden wie bei `$(...)` entfernt.
-   Auch ein nicht mit LF abgeschlossener letzter Eintrag wird gelesen.
-4. **Zahlenformat.** Nichtdezimalwerte werden zu `0`; gueltige Dezimaltexte,
-   einschliesslich fuehrender Nullen und sehr grosser Zahlen, werden roh in das
-   `printf`-Format uebernommen. Go normalisiert sie nicht mehr fuer einen
-   JSON-Encoder.
-5. **JSON-Escaping.** Die Originalfunktion verdoppelt Backslashes, escaped
-   Anfuehrungszeichen und entfernt CR. Andere Steuerzeichen werden nicht
-   JSON-normalisiert. Go bildet genau diese Operationen nach.
-6. **RUNNING-Pruefreihenfolge.** Der Vergleich mit `RUNNING` geschieht vor dem
-   CR-Entfernen durch `json_escape`. Ein Statuswert `RUNNING\r` wird daher
-   nicht als veralteter Lauf behandelt; CR wird erst fuer die Ausgabe entfernt.
-7. **Lock-Datei.** Go oeffnet die Lock-Datei wie das Shell-`9>>LOCK` write-only,
-   append und mit dem Prozess-umask-abhaengigen Modus 0666. Ein freier Lock
-   macht `RUNNING` zu `FAILED`; ein gehaltener Updater-Lock laesst `RUNNING`
-   bestehen.
-8. **Zeitstempeltexte.** Die Texte werden vom RPC-Handler nicht neu formatiert,
-   sondern bytegetreu aus dem State gelesen. Der E2E-Test erzeugt die
-   Fixture-Zeittexte mit BusyBox-`date -u -d @1700000000` und vergleicht sie
-   unveraendert.
+1. **Path contract.** The original does not know `TC_DOMAIN_STATE` or
+   `TC_DOMAIN_LOCK`. Go nevertheless read these environment variables. The
+   `get_domain_status` implementation now uses the original fixed paths; the
+   E2E test deliberately sets incorrect override values and confirms that
+   both sides read the same files.
+2. **Response format.** The shell original uses a fixed `printf` format. The
+   previous Go map serialization sorted JSON keys alphabetically and therefore
+   differed in every response, even when the state file was missing. Go now
+   emits the same field order and the same bytes.
+3. **Sed/command-substitution semantics.** `getv()` returns all matching
+   lines, not just the last duplicate key. Values are joined with LF; only
+   trailing LF characters are removed, as with `$(...)`. A final entry without
+   a terminating LF is also read.
+4. **Number formatting.** Non-decimal values become `0`; valid decimal text,
+   including leading zeroes and very large numbers, is passed raw into the
+   `printf` format. Go no longer normalizes these values through a JSON encoder.
+5. **JSON escaping.** The original function doubles backslashes, escapes
+   quotation marks and removes CR. Other control characters are not normalized
+   as JSON. Go reproduces exactly these operations.
+6. **RUNNING check order.** The comparison with `RUNNING` takes place before
+   CR removal by `json_escape`. A status value of `RUNNING\r` is therefore not
+   treated as a stale run; CR is removed only for output.
+7. **Lock file.** Go opens the lock file like the shell's `9>>LOCK`: write-only,
+   append mode, with mode 0666 subject to the process umask. A free lock changes
+   `RUNNING` to `FAILED`; a held updater lock leaves `RUNNING` unchanged.
+8. **Timestamp text.** The RPC handler does not reformat timestamp strings;
+   they are read byte-for-byte from the state file. The E2E test creates fixture
+   timestamp text with BusyBox `date -u -d @1700000000` and compares it
+   unchanged.
 
-## E2E-Abdeckung
+## End-to-end coverage
 
-Neuer Test: `TestRPCDomainStatusEndToEndMatchesUnmodifiedShellInChroot` in
-`rpcd_domain_status_e2e_linux_test.go`. Verglichen werden die exakten stdout-
-Bytes von `luci.trafficchart call get_domain_status` (unveraendertes Shell-
-Original) und dem Go-RPC-Binary fuer:
+New test: `TestRPCDomainStatusEndToEndMatchesUnmodifiedShellInChroot` in
+`rpcd_domain_status_e2e_linux_test.go`. It compares the exact stdout bytes of
+`luci.trafficchart call get_domain_status` (unchanged shell original) and the
+Go RPC binary for:
 
-- fehlende State-Datei und lesbares Verzeichnis statt State-Datei;
-- Updater-Erfolgszustand mit BusyBox-`date`-Zeittexten;
-- fehlerhafte numerische Felder, fuehrende Nullen, grosse Zahlen, Quotes,
-  Backslashes und CRLF;
-- doppelte Schluessel und fehlende Felder;
-- ein nicht mit Newline abgeschlossener letzter State-Eintrag;
-- leere, aber lesbare State-Datei;
-- `RUNNING` ohne Lock (stale -> `FAILED`), mit gehaltenem Lock (`RUNNING`),
-  sowie `RUNNING\r` (CR-Entfernung erst nach dem Statusvergleich).
+- missing state file and a readable directory used instead of the state file;
+- updater success state with BusyBox `date` timestamp text;
+- invalid numeric fields, leading zeroes, large numbers, quotes, backslashes
+  and CRLF;
+- duplicate keys and missing fields;
+- a final state entry without a newline;
+- an empty but readable state file;
+- `RUNNING` without a lock (stale -> `FAILED`), with a held lock (`RUNNING`),
+  and `RUNNING\r` (CR removal happens only after the status comparison).
 
-## Verifikation
+## Verification
 
-Bestanden:
+Passed:
 
-- RPC-fokussierte Tests (`go test ./internal/traffic -run 'TestRPC'`);
-- neuer `get_domain_status`-E2E-Test gegen das unveraenderte Original;
-- Status-Tests mit Race Detector;
-- Daemon-Pakettests;
-- Testkompilierung aller Pakete (`go test ./... -run '^$'`);
-- `go vet ./...` und `go build ./...`;
-- `make verify-layout` und `sh -n traffic-chart_original/luci.trafficchart`.
+- RPC-focused tests (`go test ./internal/traffic -run 'TestRPC'`);
+- the new `get_domain_status` E2E test against the unchanged original;
+- status tests with the race detector;
+- daemon package tests;
+- test compilation for all packages (`go test ./... -run '^$'`);
+- `go vet ./...` and `go build ./...`;
+- `make verify-layout` and `sh -n traffic-chart_original/luci.trafficchart`.
 
-## `reset_history` – vollstaendiger RPC-Ablauf gegen das Original
+## `reset_history` – complete RPC flow compared with the original
 
-Der vollstaendige Shell-Block (einschliesslich `tc_mkdir_safe`) wurde ebenfalls
-Zeile fuer Zeile gelesen und danach als unveraendertes BusyBox-Shell-Skript
-gegen das echte Go-RPC-Binary verglichen. Anders als bei `get_domain_status`
-ist `OUT_DIR` hier bewusst ueber `TC_OUT_DIR` konfigurierbar; beide Seiten
-verwenden denselben jeweiligen Testpfad und denselben Host-`/proc`-Baum.
+The complete shell block (including `tc_mkdir_safe`) was also read line by
+line and then compared as an unchanged BusyBox shell script against the real
+Go RPC binary. Unlike `get_domain_status`, `OUT_DIR` is deliberately
+configurable through `TC_OUT_DIR` here; both sides use the same respective test
+path and the same host `/proc` tree.
 
-Korrekturen und abgeglichene Semantik:
+Corrections and matched semantics:
 
-1. **Prozessidentitaet.** Das Original validiert erst `kill -0 "$AGG_PID"`
-   und liest dann woertlich `/proc/$AGG_PID/cmdline`. Eine PID mit fuehrenden
-   Nullen kann deshalb trotz erfolgreichem `kill -0` am literal verwendeten
-   procfs-Pfad scheitern. Go normalisiert den Text nicht mehr vor dieser
-   Identitaetspruefung. Der Legacy-Prozess `trafficchart-agg` wird erkannt;
-   der neue native `trafficchartd`-Hauptprozess wird fuer den Go-Port ebenfalls
-   akzeptiert, waehrend positional gestartete Helper-Modi abgelehnt werden.
-   Letzteres ist die notwendige Prozessnamen-Anpassung fuer das neue Binary;
-   das alte Shell-Original kennt nur `trafficchart-agg`.
-2. **Runtime-Verzeichnis.** `tc_mkdir_safe` (keine finale Symlink-Komponente,
-   Verzeichnis anlegen falls fehlend) und das anschliessende `chmod 700` sind
-   getrennte Schritte. Go bildet auch die beiden unterschiedlichen Fehlertexte
-   `cannot create runtime directory` und
-   `cannot set runtime directory permissions` getrennt ab.
-3. **Request-Datei.** Der Request-Token hat die Form
-   `AGG_PID.$$.$(date +%s)`. Go verwendet dieselben Komponenten: den geprueften
-   PID-Text, die PID des RPC-Prozesses und Unix-Sekunden. Die Datei wird zuerst
-   privat und vollstaendig geschrieben und danach per Hardlink atomar als
-   `reset.req` veroeffentlicht. Eine vorhandene Datei bzw. ein Symlink wird
-   nicht ueberschrieben.
-4. **ACK-/Timeout-Schleife.** Das Original liest `reset.ack` genau 24-mal,
-   jeweils vor einem einsekundigen Sleep, und fuehrt nach dem letzten Sleep
-   keinen 25. Check aus. Go verwendet jetzt dieselbe Anzahl Checks und dieselbe
-   Reihenfolge. Beim Timeout wird nur `reset.req` mit dem eigenen Token entfernt;
-   ein fremder Request bleibt bestehen.
-5. **Exitstatus.** Fehlerantworten werden wie im Shell-Block auf stdout
-   ausgegeben und enden mit Exitstatus 1; sie werden nicht als erfolgreicher
-   RPC-Aufruf mit Exitstatus 0 behandelt. Der Go-Symlink-Einstieg gibt fuer
-   diese Antwort keinen zusaetzlichen Logtext auf stderr aus.
+1. **Process identity.** The original first validates `kill -0 "$AGG_PID"`
+   and then reads the literal `/proc/$AGG_PID/cmdline`. A PID with leading
+   zeroes can therefore pass `kill -0` but fail at the literal procfs path.
+   Go no longer normalizes the text before this identity check. The legacy
+   process `trafficchart-agg` is recognized; the native Go `trafficchartd`
+   main process is also accepted by the Go port, while helper modes launched
+   positionally are rejected. The latter is the necessary process-name change
+   for the new binary; the old shell original knows only `trafficchart-agg`.
+2. **Runtime directory.** `tc_mkdir_safe` (no final symlink component; create
+   the directory if missing) and the subsequent `chmod 700` are separate
+   steps. Go reproduces the two distinct error messages
+   `cannot create runtime directory` and
+   `cannot set runtime directory permissions`.
+3. **Request file.** The request token has the form
+   `AGG_PID.$$.$(date +%s)`. Go uses the same components: the validated PID
+   text, the RPC process PID, and Unix seconds. The file is first written
+   privately and completely, then published atomically as `reset.req` using a
+   hard link. An existing file or symlink is not overwritten.
+4. **ACK/timeout loop.** The original reads `reset.ack` exactly 24 times,
+   each time before a one-second sleep, and performs no 25th check after the
+   final sleep. Go now uses the same number of checks and the same order. On
+   timeout, only `reset.req` bearing its own token is removed; a foreign
+   request remains in place.
+5. **Exit status.** Error responses are printed to stdout as in the shell block
+   and end with exit status 1; they are not treated as successful RPC calls
+   with exit status 0. The Go symlink entry point emits no additional log text
+   on stderr for this response.
 
-Neuer Test: `TestRPCResetHistoryEndToEndMatchesUnmodifiedShell` in
-`rpcd_reset_history_e2e_linux_test.go`. Beide Seiten werden mit denselben
-BusyBox-Applets ausgefuehrt. Ein kontrollierter Prozess mit Legacy-cmdline
-`trafficchart-agg` simuliert den Aggregator; der Test quittiert Requests durch
-Echo des tatsaechlich geschriebenen Tokens. Geprueft werden fehlende und
-ungueltige PID-Datei, falscher Prozess, fuehrende Nullen im PID-Text,
-bestehende Request-Datei, Symlink-Runtime-Verzeichnis, erfolgreicher ACK,
-Request-Token und PID-Segmente, Unix-Zeitsekunden, `chmod 700`, sowie der
-vollstaendige 24-Sekunden-Timeout mit tokengebundener Request-Loeschung.
-Zusatztest: `TestRPCResetHistoryAggregatorCommandLineIdentity` fuer Legacy-
-Aggregator, nativen Go-Daemon und Helper-Prozess.
+New test: `TestRPCResetHistoryEndToEndMatchesUnmodifiedShell` in
+`rpcd_reset_history_e2e_linux_test.go`. Both sides run with the same BusyBox
+applets. A controlled process with the legacy cmdline `trafficchart-agg`
+simulates the aggregator; the test acknowledges requests by echoing the token
+that was actually written. It checks a missing and invalid PID file, incorrect
+process, leading zeroes in the PID text, an existing request file, symlink
+runtime directory, successful ACK, request token and PID segments, Unix
+seconds, `chmod 700`, and the complete 24-second timeout with token-bound
+request deletion. Additional test: `TestRPCResetHistoryAggregatorCommandLineIdentity`
+for the legacy aggregator, native Go daemon and helper process.
 
-## Verifikation Go201
+## Go201 verification
 
-Bestanden:
+Passed:
 
-- `go test ./internal/traffic -run 'TestRPC'` (alle RPC-fokussierten Tests),
-  einschliesslich beider E2E-Vergleiche und des 24-Sekunden-Timeouts;
-- gezielter Race-Lauf fuer die Prozessidentitaets- und Domain-Status-Tests;
+- `go test ./internal/traffic -run 'TestRPC'` (all RPC-focused tests),
+  including both E2E comparisons and the 24-second timeout;
+- targeted race run for process-identity and domain-status tests;
 - `go test ./cmd/trafficchartd`;
-- Testkompilierung aller Pakete (`go test ./... -run '^$'`);
-- `go vet ./...` und `go build ./...`;
-- `make verify-layout`, Init-Shellsyntax und gofmt.
+- test compilation for all packages (`go test ./... -run '^$'`);
+- `go vet ./...` and `go build ./...`;
+- `make verify-layout`, init shell syntax and gofmt.
 
-Der kombinierte breite Race-Lauf fuer beide E2E-Harnesses ueberschritt das
-Zeitlimit und gilt nicht als bestanden. Die vollstaendige `go test ./...`-Suite,
-Cross-Architektur-Builds und Hardwaretests sind in diesem Stand nicht
-abgenommen. `restart`, `update_domains` und `get_domain_groups` sind weiterhin
-nicht Teil dieser beiden End-to-End-Vergleiche.
+The combined broad race run for both E2E harnesses exceeded the time limit and
+is not counted as passed. The complete `go test ./...` suite, cross-architecture
+builds and hardware tests are not accepted in this state. `restart`,
+`update_domains` and `get_domain_groups` are still not part of these two
+end-to-end comparisons.

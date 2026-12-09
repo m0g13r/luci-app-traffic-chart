@@ -1,72 +1,68 @@
-# Portierungs-Audit Go410
+# Go410 porting audit
 
-## Umfang
+## Scope
 
-Go410 korrigiert ausschließlich die Netify-Protokollnamen, die für Soft-
-Dissector-Metadaten und Netify-Flow-Events aus `protocol_id` aufgelöst werden.
-Die vorherige statische Fallback-Tabelle hatte an vielen Stellen falsche
-Zuordnungen (u. a. Postgres für ID 114, MySQL für ID 115 und Riot Games für ID
-226). Diese Namen konnten UI-Metadaten verfälschen.
+Go410 corrects only the Netify protocol names resolved from `protocol_id` for
+soft-dissector metadata and Netify flow events. The previous static fallback
+table contained many incorrect mappings (including Postgres for ID 114, MySQL
+for ID 115 and Riot Games for ID 226). These names could corrupt UI metadata.
 
-Die neue Tabelle enthält nur IDs, die im veröffentlichten Protokollkatalog
-vorkommen und noch nicht in `netifyProtocolInfoByID` enthalten sind. IDs, die
-weder in der Registry noch im Katalog vorkommen, werden nicht mehr mit einem
-unbelegten Namen versehen.
+The new table contains only IDs present in the published protocol catalog and
+not already present in `netifyProtocolInfoByID`. IDs found neither in the
+registry nor in the catalog are no longer assigned an unsupported name.
 
-## Kontrollierte Pfade
+## Controlled paths
 
-- `netifySoftProtocolDisplayName`: native Registry zuerst, dann verifizierter
-  Katalog-Fallback, andernfalls leer.
-- `labelengine.go`: Protokoll- und Master-Protokollnamen aus Soft-Dissector-
-  Metadaten werden durch dieselbe Auflösung erzeugt.
-- `netify_flow_event.go`: Netify Flow Events verwenden dieselbe Displayname-
-  Auflösung, falls aus dem Flow keine bereits aufgelöste DPI-Bezeichnung
-  vorliegt.
-- `ndpi_compat.go`: nDPI XDMCP bleibt der interne Detektor, Netify-ID 15 wird
-  als `X-Windows Display` ausgegeben; Legacy-Policy-Alias bleibt verfügbar.
+- `netifySoftProtocolDisplayName`: native registry first, then verified catalog
+  fallback, otherwise empty.
+- `labelengine.go`: protocol and master-protocol names from soft-dissector
+  metadata use the same resolver.
+- `netify_flow_event.go`: Netify flow events use the same display-name resolver
+  when the flow does not already contain a resolved DPI label.
+- `ndpi_compat.go`: nDPI XDMCP remains the internal detector; Netify ID 15 is
+  displayed as `X-Windows Display`; the legacy policy alias remains available.
 
-## Neue Tests
+## New tests
 
 - `TestGo410SoftProtocolDisplayNamesMatchPublishedCatalog`
 - `TestGo410UnknownOrUnlistedIDsAreNotAssignedLegacyNames`
 - `TestGo410FallbackDoesNotShadowNativeRegistry`
 - `TestGo410XWindowsDisplayCatalogLabelAndLegacyAlias`
-- Bestehender Soft-Dissector-Test prüft nun, dass ID 225 keinen Fantasienamen
-  `EPICGAMES` mehr erhält.
+- The existing soft-dissector test now verifies that ID 225 is not assigned the
+  fictitious name `EPICGAMES`.
 
-## Vorherige Go409-Komplettsuite
+## Previous Go409 complete suite
 
-Nach der BusyBox-Paritätskorrektur lief `go test ./... -count=1` vollständig
-mit Exit-Code 0 durch:
+After the BusyBox parity correction, `go test ./... -count=1` completed with
+exit code 0:
 
-- `cmd/trafficchartd`: bestanden
-- `internal/traffic`: bestanden, ca. 171 Sekunden
-- `internal/traffic/libinjection`: bestanden
+- `cmd/trafficchartd`: passed
+- `internal/traffic`: passed, about 171 seconds
+- `internal/traffic/libinjection`: passed
 
-Der Host-Test für die CR-Feldtrenner-Differenz berücksichtigt BusyBox 1.37.0;
-der OpenWrt-24.10-Zielvertrag für BusyBox 1.36.1 wird zusätzlich mit einem
-festen Go-Regressionstest geprüft. Die vollständige Go410-Testsuite nach
-Einbindung der Katalogkorrekturen lief mit Exit-Code 0 durch:
+The host test for the CR field-separator difference accounts for BusyBox
+1.37.0; the OpenWrt 24.10 target contract for BusyBox 1.36.1 is additionally
+checked with a fixed Go regression test. The complete Go410 test suite after
+integrating the catalog corrections also completed with exit code 0:
 
-- `cmd/trafficchartd`: bestanden
-- `internal/traffic`: bestanden, 196,353 Sekunden
-- `internal/traffic/libinjection`: bestanden
+- `cmd/trafficchartd`: passed
+- `internal/traffic`: passed, 196.353 seconds
+- `internal/traffic/libinjection`: passed
 
-Weitere Go410-Prüfungen:
+Additional Go410 checks:
 
-- `go build ./...`: bestanden
-- `go vet ./...`: bestanden
+- `go build ./...`: passed
+- `go vet ./...`: passed
 - `CGO_ENABLED=0 GOOS=linux GOARCH=arm GOARM=7 go build ./cmd/trafficchartd`:
-  bestanden; erzeugtes Ergebnis ist ein statisch gelinktes 32-Bit-ARM-EABI5-
-  Binary
-- `go/scripts/verify-openwrt-package.sh`: bestanden
-- `go/scripts/verify-openwrt-dependencies.sh`: bestanden
+  passed; output is a statically linked 32-bit ARM EABI5 binary
+- `go/scripts/verify-openwrt-package.sh`: passed
+- `go/scripts/verify-openwrt-dependencies.sh`: passed
 
-## Noch offen
+## Still outstanding
 
-- Echter OpenWrt-SDK-/IPK-Build im SDK der Zielrelease.
-- Privilegierter AF_PACKET-Live-Capture auf dem Router.
-- Hardwareprüfung auf dem R7800 einschließlich NSS-/QoS-/Kernelintegration.
-- Versionsspezifischer API-Katalogabgleich, insbesondere bei abweichenden
-  Netify-Agent-Releases.
-- Vollständige nDPI-/Netify-Agent-Parität.
+- Real OpenWrt SDK/IPK build using the target release SDK.
+- Privileged AF_PACKET live capture on the router.
+- Hardware validation on the R7800, including NSS/QoS/kernel integration.
+- Version-specific API catalog comparison, especially where Netify Agent
+  releases differ.
+- Full nDPI/Netify Agent parity.

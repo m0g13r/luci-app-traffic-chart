@@ -1,27 +1,27 @@
-# Go413 – Abnahmestatus
+# Go413 – Acceptance status
 
-**Status: CPU-Testkandidat, keine vollständig hardwareabgenommene Release-Version.**
+**Status: CPU test candidate; not a fully hardware-qualified release.**
 
-Go413 ergänzt den bisherigen Capture-/DPI-Optimierungsstand um einen
-Conntrack-Snapshot-Cache und die Wiederverwendung des Flow-Puffers.
+Go413 extends the existing capture/DPI optimization baseline with a conntrack
+snapshot cache and flow-buffer reuse.
 
-## Reproduzierbare lokale Ergebnisse
+## Reproducible local results
 
-- 1.000 stabile synthetische Conntrack-Einträge: 2,30 ms → 0,61 ms pro Snapshot.
-- Allokationen: 1.004 → 7.
-- Zugewiesener Speicher: 550.775 B → 508 B.
-- `go build ./...`, `go vet ./...`, gezielte Conntrack-/Ownership-Tests,
-  ARMv7-Cross-Build und OpenWrt-Paket-/Abhängigkeitsprüfer: bestanden.
+- 1,000 stable synthetic conntrack entries: 2.30 ms → 0.61 ms per snapshot.
+- Allocations: 1,004 → 7.
+- Allocated memory: 550,775 B → 508 B.
+- `go build ./...`, `go vet ./...`, targeted conntrack/ownership tests,
+  ARMv7 cross-build, and OpenWrt package/dependency verifiers: passed.
 
-Die Benchmarks wurden auf Intel Xeon Platinum 8573C unter Linux gemessen.
-Sie sagen nicht den Gesamt-CPU-Verbrauch auf dem R7800 voraus.
+Benchmarks were measured on an Intel Xeon Platinum 8573C under Linux. They do
+not predict total CPU consumption on the R7800.
 
-## Noch offen
+## Still outstanding
 
-- Vollständige Go-Testsuite für Go413 (Gesamtlauf im `internal/traffic`-Paket
-  vor abschließendem Status vom Zeitlimit beendet).
-- Echter OpenWrt-SDK-/IPK-Build.
-- Live-Test auf dem Netgear R7800 einschließlich AF_PACKET, ctnetlink,
-  NSS/QoS, Paketverlust, Temperatur und CPU-Auslastung.
+- Complete Go413 test suite (the full run in `internal/traffic` was stopped by
+a time limit before a final status could be recorded).
+- A real OpenWrt SDK/IPK build.
+- A live test on the Netgear R7800, including AF_PACKET, ctnetlink, NSS/QoS,
+  packet loss, temperature and CPU utilization.
 
-Das ARMv7-Binary liegt unter `bin/trafficchartd-go413-armv7`.
+The ARMv7 binary is located at `bin/trafficchartd-go413-armv7`.
