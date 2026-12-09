@@ -1,0 +1,180 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+# One tcpdump capture shared by the DNS and TLS SNI readers.
+
+. "${TC_COMMON:-/usr/libexec/trafficchart-common}" || exit 1
+tc_cfg DNS_IFACE br-lan text
+tc_cfg ATTR_PORTS "" text
+tc_cfg MEM_GUARD 1 int
+tc_cfg MEM_LIMIT_MB 48 pint
+command -v tc_mem_watch >/dev/null 2>&1 || tc_mem_watch() { wait "$1" 2>/dev/null; }
+
+TCPDUMP="${TCPDUMP:-tcpdump}"
+DNS_READER="${DNS_READER:-/usr/libexec/trafficchart-dns}"
+SNI_READER="${SNI_READER:-/usr/libexec/trafficchart-sni}"
+DEMUX="${DEMUX:-/usr/libexec/trafficchart-demux}"
+OUT_DIR="${OUT_DIR:-/var/run/trafficchart}"
+ONCE="${ONCE:-0}"
+SYSNET="${TC_SYSNET:-/sys/class/net}"
+
+IFACE_RAW=$(printf '%s' "${DNS_IFACE:-br-lan}" | sed 's/ *, */,/g; s/^ *//; s/ *$//')
+IFACE_INVALID=0
+[ "${#IFACE_RAW}" -le 255 ] || IFACE_INVALID=1
+case "$IFACE_RAW" in *[!A-Za-z0-9._,-]*|,*|*,|*,,*) IFACE_INVALID=1 ;; esac
+IFACE_LIST=""
+if [ "$IFACE_INVALID" -eq 0 ]; then
+    for iface in $(printf '%s' "$IFACE_RAW" | tr ',' ' '); do
+        case "$iface" in ''|*[!A-Za-z0-9._-]*) IFACE_INVALID=1; break ;; esac
+        [ "${#iface}" -le 15 ] || { IFACE_INVALID=1; break; }
+        case " $IFACE_LIST " in *" $iface "*) ;; *) IFACE_LIST="${IFACE_LIST}${IFACE_LIST:+ }$iface" ;; esac
+    done
+fi
+if [ "$IFACE_INVALID" -ne 0 ] || [ -z "$IFACE_LIST" ]; then
+    logger -t trafficchart "invalid dns_iface '$IFACE_RAW' (shared DNS/SNI capture) - using br-lan"
+    IFACE_LIST=br-lan
+fi
+IFACE_COUNT=0
+for iface in $IFACE_LIST; do IFACE_COUNT=$((IFACE_COUNT + 1)); done
+MULTI=0
+[ "$IFACE_COUNT" -gt 1 ] && MULTI=1
+IFACES=$(printf '%s' "$IFACE_LIST" | tr ' ' ',')
+CAPTURE_DEVICE=$(printf '%s' "$IFACE_LIST" | awk '{print $1}')
+[ "$MULTI" -eq 1 ] && CAPTURE_DEVICE=any
+
+H4='ip[((ip[0]&0xf)<<2)+((ip[((ip[0]&0xf)<<2)+12]&0xf0)>>2)]=0x16 and ip[((ip[0]&0xf)<<2)+((ip[((ip[0]&0xf)<<2)+12]&0xf0)>>2)+1]=0x03'
+O4='(((ip[0]&0xf)<<2)+((ip[((ip[0]&0xf)<<2)+12]&0xf0)>>2))'
+H6='ip6[40+((ip6[52]&0xf0)>>2)]=0x16 and ip6[41+((ip6[52]&0xf0)>>2)]=0x03'
+O6='((ip6[52]&0xf0)>>2)'
+SNI_PORTS="443 8443 9443 4443 7443 2053 2083 2087 2096 465 587 993 995 143 6697 8883"
+SNI_PORT_FILTER='(dst port 443 or dst port 8443 or dst port 9443 or dst port 4443 or dst port 7443 or dst port 2053 or dst port 2083 or dst port 2087 or dst port 2096 or dst port 465 or dst port 587 or dst port 993 or dst port 995 or dst port 143 or dst port 6697 or dst port 8883)'
+SNI_PROXY_FILTER=""
+
+proxy_ports=""
+proxy_hosts=""
+for p in $ATTR_PORTS; do
+    case "$p" in ''|*[!0-9]*) continue ;; esac
+    p=$(printf '%s' "$p" | sed 's/^0*//')
+    [ -n "$p" ] || continue
+    [ "$p" -ge 1 ] 2>/dev/null && [ "$p" -le 65535 ] 2>/dev/null || continue
+    case " $SNI_PORTS " in *" $p "*) ;; *) continue ;; esac
+    case " $proxy_ports " in *" $p "*) ;; *) proxy_ports="${proxy_ports}${proxy_ports:+ }$p" ;; esac
+done
+if [ -n "$proxy_ports" ]; then
+    if command -v ip >/dev/null 2>&1; then
+        for iface in $IFACE_LIST; do
+            for addr in $(ip addr show dev "$iface" 2>/dev/null | awk '$1 == "inet" || $1 == "inet6" { sub(/\/.*/, "", $2); print $2 }'); do
+                case "$addr" in ''|*[!A-Fa-f0-9:.]*) continue ;; esac
+                case " $proxy_hosts " in *" $addr "*) ;; *) proxy_hosts="${proxy_hosts}${proxy_hosts:+ }$addr" ;; esac
+            done
+        done
+    fi
+    if [ -n "$proxy_hosts" ]; then
+        host_filter=""; port_filter=""
+        for addr in $proxy_hosts; do host_filter="${host_filter}${host_filter:+ or }dst host $addr"; done
+        for p in $proxy_ports; do port_filter="${port_filter}${port_filter:+ or }dst port $p"; done
+        SNI_PROXY_FILTER=" and not (($host_filter) and ($port_filter))"
+    else
+        logger -t trafficchart "SNI proxy-port exclusion unavailable: could not read local addresses on the capture interfaces"
+    fi
+fi
+
+FILTER_FULL="tcp and $SNI_PORT_FILTER and ((ip and (($H4) or (ip[2:2] > $O4 and ip[2:2] <= $O4+600))) or (ip6 and (($H6) or (ip6[4:2] > $O6 and ip6[4:2] <= $O6+600))))$SNI_PROXY_FILTER"
+FILTER_HS="tcp and $SNI_PORT_FILTER and ((ip and $H4) or (ip6 and $H6))$SNI_PROXY_FILTER"
+FILTER_ALL="tcp and $SNI_PORT_FILTER$SNI_PROXY_FILTER"
+FILTER_FULL="(udp port 53 or tcp port 53) or ($FILTER_FULL)"
+FILTER_HS="(udp port 53 or tcp port 53) or ($FILTER_HS)"
+FILTER_ALL="(udp port 53 or tcp port 53) or ($FILTER_ALL)"
+
+umask 077
+mkdir -p "$OUT_DIR" || exit 1
+chmod 700 "$OUT_DIR" 2>/dev/null || exit 1
+
+if [ "$ONCE" = "1" ]; then
+    exit 0
+fi
+
+if ! command -v "$TCPDUMP" >/dev/null 2>&1; then
+    logger -t trafficchart "tcpdump not installed - DNS and TLS SNI names disabled, everything else unaffected"
+    while true; do sleep 3600; done
+fi
+
+IN_FIFO="$OUT_DIR/capture.$$.fifo"
+DNS_FIFO="$OUT_DIR/capture-dns.$$.fifo"
+SNI_FIFO="$OUT_DIR/capture-sni.$$.fifo"
+TPID=""; EPID=""; DPID=""; SPID=""
+cleanup() {
+    exec 2>/dev/null     # keep the shell's "Terminated" job report out of syslog (procd forwards stderr)
+    trap - TERM INT HUP EXIT
+    for pid in "$TPID" "$EPID" "$DPID" "$SPID"; do
+        case "$pid" in ''|*[!0-9]*) ;; *) kill "$pid" 2>/dev/null ;; esac
+    done
+    for pid in "$TPID" "$EPID" "$DPID" "$SPID"; do
+        case "$pid" in ''|*[!0-9]*) ;; *) wait "$pid" 2>/dev/null ;; esac
+    done
+    rm -f "$IN_FIFO" "$DNS_FIFO" "$SNI_FIFO"
+    exit 0
+}
+run_dns_reader() {
+    ONCE=1 OUT_DIR="$OUT_DIR" TC_COMMON="${TC_COMMON:-/usr/libexec/trafficchart-common}" "$DNS_READER" < "$DNS_FIFO" &
+    tc_mem_watch "$!" "" trafficchart-dns
+}
+run_sni_reader() {
+    ONCE=1 OUT_DIR="$OUT_DIR" TC_COMMON="${TC_COMMON:-/usr/libexec/trafficchart-common}" "$SNI_READER" < "$SNI_FIFO" &
+    tc_mem_watch "$!" "" trafficchart-sni
+}
+trap cleanup TERM INT HUP EXIT
+
+while true; do
+    IFACE_AVAILABLE=0
+    for iface in $IFACE_LIST; do
+        if [ -e "$SYSNET/$iface" ]; then IFACE_AVAILABLE=1; fi
+    done
+    if [ "$IFACE_AVAILABLE" -ne 1 ]; then
+        logger -t trafficchart "none of the configured DNS/SNI capture interfaces '$IFACES' exist - waiting"
+        sleep 5
+        continue
+    fi
+
+    FILTER=""
+    for candidate in "$FILTER_FULL" "$FILTER_HS"; do
+        if "$TCPDUMP" -i "$CAPTURE_DEVICE" -d "$candidate" >/dev/null 2>&1; then
+            FILTER="$candidate"
+            break
+        fi
+    done
+    if [ -z "$FILTER" ]; then
+        FILTER="$FILTER_ALL"
+        if ! "$TCPDUMP" -i "$CAPTURE_DEVICE" -d "$FILTER" >/dev/null 2>&1; then
+            logger -t trafficchart "tcpdump rejected the combined DNS/SNI filters - retrying"
+            sleep 5
+            continue
+        fi
+        logger -t trafficchart "combined DNS/SNI capture: tcpdump rejected handshake filters; capturing selected TLS-port packets"
+    fi
+
+    rm -f "$IN_FIFO" "$DNS_FIFO" "$SNI_FIFO"
+    if ! mkfifo "$IN_FIFO" "$DNS_FIFO" "$SNI_FIFO"; then
+        logger -t trafficchart "could not create shared DNS/SNI capture pipes"
+        sleep 5
+        continue
+    fi
+    run_dns_reader &
+    DPID=$!
+    run_sni_reader &
+    SPID=$!
+    "$DEMUX" "$DNS_FIFO" "$SNI_FIFO" < "$IN_FIFO" &
+    EPID=$!
+    "$TCPDUMP" -i "$CAPTURE_DEVICE" -p -nn -l -tt -vvv -s 0 -X -S "$FILTER" 2>/dev/null > "$IN_FIFO" &
+    TPID=$!
+
+    wait "$TPID"
+    TPID=""
+    wait "$EPID" 2>/dev/null
+    EPID=""
+    wait "$DPID" 2>/dev/null
+    DPID=""
+    wait "$SPID" 2>/dev/null
+    SPID=""
+    rm -f "$IN_FIFO" "$DNS_FIFO" "$SNI_FIFO"
+    sleep 5
+done

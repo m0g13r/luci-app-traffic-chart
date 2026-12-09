@@ -1,0 +1,7 @@
+HISTORICAL / SUPERSEDED BENCHMARK
+
+Diese Datei enthält Rohdaten der ersten Flow-Key-Optimierung. Die dort gemessenen processPacket-Fälle verwendeten nicht erkannte Flows mit generischen Payloads; nach dem Detection-Budget konnte der frühe detectionGiveup-Rückgabepfad gemessen werden. Diese Rohdaten sind daher kein Benchmark für erkannte aktive Dauerbetriebs-Flows und werden nicht als Leistungsnachweis verwendet.
+
+Für die korrigierte, bereits klassifizierte TCP-/UDP-Flow-Messung (IPv4/IPv6) siehe:
+- BENCHMARK-Go405-HOTPATH.md
+- BENCHMARK-RAW-Go405-COMPLETED-FLOWS.txt

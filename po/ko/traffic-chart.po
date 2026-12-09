@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 13:49+0000\n"
+"Language-Team: 한국어 (ko)\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " 개의 사용 가능한 V2Fly 그룹. 선택기를 새로 고쳤습니다."
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "“%s”은(는) 이 기간의 상위 항목에 포함되지 않아 여기에는 별도의 계열이 없습니다. "
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "“%s”은(는) 이 기간에 개별적으로 표시되지 않습니다(너무 작거나 “(other)”에 합산됨)."
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "“auto” 또는 바이트 수(0-99)."
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f일"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f시간"
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "초당 드롭 %.2f개, 초당 ECN 마크 %.2f개(%s)"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "아직 기록되지 않은 버킷 %d개"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "카운터 없는 플로우 %d개"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "시간별 버킷 %d개"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d분"
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "샘플 %d개"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s(활성 %d개)"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s을(를) (아직) 사용할 수 없습니다. 다시 사용할 수 있게 되면 놓친 모든 내용을 받게 됩니다%s."
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "설정된 %s Mbit/s 중 %s"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* 참고: 속도는 최근 %d초의 평균이며, trafficchartd 데몬이 자체 클럭으로 측정한 값입니다(애플리케이션·장치·대상별 바이트 수는 네이티브 conntrack netlink 테이블에서, 애플리케이션 이름은 Traffic Chart의 네이티브 DPI / DNS / SNI에서 가져옵니다). 링크 속도는 같은 시점에 읽은 tc qdisc 카운터에서 가져옵니다. “미할당”은 셰이퍼가 전달하지만 conntrack이 집계하지 않는 트래픽입니다(링크 계층 헤더를 뺀 후). 예: 라우터 서비스로 가는 트래픽, 폐기된 수신 패킷, 멀티캐스트."
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1시간(기본값)"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15분"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24시간"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5분"
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5분"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "5분 버킷 수"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "5분 버킷 길이"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "보관할 5분 버킷"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6시간"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "시간의 95% 동안 속도가 이 값 이하였습니다(시간 가중)"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "95번째 백분위수"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "0과 1 사이의 소수(예: 0.6)."
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "0보다 크고 1보다 작은 소수(예: 0.25)."
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "프로세스가 시작 직후보다 이만큼의 MB를 더 사용하면 다시 시작됩니다. 각 프로세스에 개별적으로 적용됩니다. 기본값: 48. 낮을수록 더 자주 다시 시작하고, 높을수록 다시 시작하기 전에 더 많은 메모리를 사용할 수 있습니다."
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "네이티브 DNS/TLS/DPI 캡처를 재시작해도 누적 트래픽은 손실되지 않으며, 맵은 다시 로드되고 애플리케이션 이름은 흐름이 다시 관찰되는 대로 다시 확인됩니다. 애그리게이터를 재시작하면 누적 합계는 처음부터 다시 시작되며, 기록은 유지됩니다."
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "라우터 애플리케이션이 할당 후보가 되려면 라우터 WAN 전체 사용량의 최소 이 비율을 차지해야 합니다(백그라운드 트래픽이 잘못 귀속되는 것을 방지). 기본값: 0.25(25 %)."
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "서비스 데이터베이스 업데이트가 이미 모니터링 중입니다."
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "접근 제한 시간"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "접근 제한 시간"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "누적 커버리지: %s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "활성 플로우"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "위치 추가"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "추가 DNS 리졸버"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "고급"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "일치하는 모든 %d일(평균/합계)"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "모든 항목"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "아래 인프라 포트를 제외한 모든 포트"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "앱"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "애플리케이션"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "애플리케이션 이름"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "애플리케이션 이름은 DNS 기록이 꺼져 있어도 SNI와 V2Fly 데이터베이스를 사용할 수 있습니다. 한 클라이언트에 여러 활성 이름이 있는 공유 CDN IP에서는 연결을 구분하기 위해 정확한 SNI 또는 흐름별 다른 DPI 관찰이 필요합니다."
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "애플리케이션"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "개별적으로 보관하는 애플리케이션 수이며, 나머지는 “(other)”로 합산됩니다. 기본값: 400."
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "할당 윈도우"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "할당 윈도우"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "자동"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "자동은 nssifb 장치가 있고 nss_ifb 모듈이 로드된 경우 NSS 하드웨어 오프로드를 선택하고, 그렇지 않으면 일반 리더를 사용합니다."
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "서비스 목록 자동 업데이트"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "평균"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "시간당 평균"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "요일 및 시간대별 평균 속도"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "열당 평균 속도(%s), %s - %s."
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "%s(으)로 돌아가기"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "히트맵으로 돌아가기"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "실시간으로 돌아가기"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "실시간 보기로 돌아가기"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "이 항목으로 돌아가기"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "백로그"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "모두"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "페어링을 시도하기 전에 라우터 애플리케이션 풀과 장치 풀 모두 최소 이만큼의 바이트를 가지고 있어야 합니다. 작은 백그라운드 플로우가 잘못 할당되는 것을 방지합니다. 기본값: 262144(256 KiB)."
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "벌크 임계값(바이트)"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "가장 바쁜 플로우(평활화된 속도, 상위 25개)"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "가장 바쁜 시간대: %s %s:00, 평균 %s."
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "셰이퍼는 집계하지만 conntrack은 집계하지 않는 패킷당 바이트 수입니다(“미할당”에 사용). “auto”는 자동으로 측정하며, 고정값을 지정할 수도 있습니다: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = 보정 없음."
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "같은 길이의 이전 기간과 비교한 평균 속도의 변화"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "변경됨: "
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "모든 누적 합계와 기록을 지우시겠습니까? 여기서는 되돌릴 수 없습니다(저장 경로에 이미 저장된 버킷이 있다면 유지됩니다)."
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "기록 지우기"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "이름을 클릭하면 해당 위치로 이동하며, 오른쪽의 작은 링크를 사용할 수도 있습니다."
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "자세히 보려면 클릭"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "자세히 보려면 클릭"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "사용량의 연결된 세부 정보를 보려면 클릭"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "클릭하여 숨기기/표시"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "경로 닫기"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "DNS 패킷 및/또는 TLS ClientHello SNI를 관찰할 인터페이스를 쉼표로 구분하여 입력하십시오. 보통 br-lan이며, 예: br-lan,br-guest. 설정된 각 인터페이스는 자체 Linux 패킷 소켓으로 직접 캡처됩니다. 이 설정은 DNS 이름 기록이 꺼져 있을 때 네이티브 애플리케이션 이름에 사용되는 SNI 캡처도 제어합니다. 가능하면 서로 겹치는 브리지 및 멤버 인터페이스는 함께 지정하지 마십시오. lo를 추가하면 라우터 자체에서 실행되는 서비스의 DNS/SNI 조회도 볼 수 있습니다."
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "비교"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "저장된 버킷(각 %s)에서 계산되므로 버킷 내부의 짧은 버스트는 평균에 묻힙니다."
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "저장된 버킷(각 %s)에서 계산됩니다. 각 버킷에서 가장 바쁜 항목은 유지되고 나머지는 “(other)”로 합산됩니다. 행을 클릭하면 자세한 내용을 볼 수 있습니다."
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "설정된 SQM 대역폭을 찾을 수 없습니다"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "기록을 지울 수 없습니다: "
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "업데이트 상태를 읽을 수 없습니다: "
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "업데이트 상태를 읽을 수 없어 다시 시도합니다: "
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "사용자 지정"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "일별"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "일별 버킷 수"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "보관할 일별 버킷"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "가장 어두운 셀 = %s. 빈 셀은 저장된 데이터가 없습니다. 시간은 현지 시간입니다."
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "점선: 표시된 기간 이전의 같은 길이의 시간"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "날짜"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "일:"
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "일"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "기본값: 288 × 300초 = 24시간."
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "대상"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "대상"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "개별적으로 보관할 대상 수입니다. 테이블이 가득 찬 상태로 유지되면 유휴 대상을 먼저 “(other)”로 합치고, 그다음 가장 오래전에 갱신된 항목을 합칩니다. 최솟값: 20. 기본값: 512."
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "상세 툴팁"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "DHCP에서 리졸버 감지"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "장치"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "장치"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "실시간 데이터에서 개별적으로 표시하는 장치와 대상의 수(가장 활발한 것들)이며, 나머지는 “(other)”로 합산됩니다. 0 = 모두 표시. 기본값: 40."
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "비활성화하면 어그리게이터가 완전히 중지됩니다."
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "DNS / SNI 캡처 인터페이스"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "DNS 응답은 TTL이 만료된 후에도 이 시간 동안 보관되며, 현재 유효한 응답이 없을 때만 사용됩니다. TTL보다 오래 유지되는 연결(인터넷 라디오, IRC, 푸시, QUIC)이나 서비스 재시작 시 이미 실행 중이던 연결의 이름을 표시하는 데 필요합니다. 0 = 끔. 기본값: 48."
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS 도메인 이름"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "DoH/DoT 페이로드는 디코딩되지 않습니다. QUIC/HTTP3 애플리케이션 이름은 인증된 QUIC Initial을 사용할 수 있을 때 네이티브로 감지되며, 그렇지 않으면 DNS 관찰이 필요할 수 있습니다."
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "다운로드"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "현재 v2fly/domain-list-community 릴리스를 지금 다운로드하여 RAM 캐시 /tmp/trafficchart-db에 컴파일합니다. 새 파일이 완성될 때까지 실시간 DNS 감시기는 이전 목록을 계속 사용합니다."
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "다운로드 셰이퍼"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "다운로드 셰이퍼"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "현재 v2fly domain-list-community 데이터베이스를 다운로드하고 로컬 서비스 조회를 다시 구축합니다. 데이터베이스는 /tmp/trafficchart-db의 RAM 캐시이며 재부팅할 때마다 다시 다운로드됩니다. 정기 업데이트가 꺼져 있어도 캐시가 없으면 시작 시 한 번 다운로드됩니다."
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "드롭"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "드롭은 부하 상태에서 codel의 정상적인 동작입니다. “한도 도달”이 0보다 크면 큐 한도를 초과했다는 뜻입니다(링크 속도에 비해 한도가 너무 작음)."
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "각 인터페이스는 1–15자여야 합니다(A-Z, 0-9, 점, 밑줄 또는 하이픈). 인터페이스는 쉼표로 구분하십시오."
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN 마크"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN 마크"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "비어 있음 = 자동 감지(셰이핑되는 장치는 커널에서 찾습니다: ifb로의 ingress 리디렉션 또는 NSS nsstbl, 그 외에는 기본 경로 장치). 재정의하려면 장치 이름(예: eth1 pppoe-wan) 또는 논리 인터페이스(wan)를 공백으로 구분하여 지정하십시오."
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "활성화"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "메모리 가드 활성화"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "경로를 입력하십시오."
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "%s에 정수를 입력하십시오."
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "%s에 %d에서 %d 사이의 정수를 입력하십시오."
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "%s에 %d 이상의 정수를 입력하십시오."
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "일 수를 정수로 입력하십시오(최소 1)."
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "0에서 720 사이의 정수 시간을 입력하십시오."
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "행마다 경로를 하나씩 입력하십시오."
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "%s의 항목"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "항목: "
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "항목"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "오류: "
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "오류: %s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "오류: 수신된 데이터가 없습니다. trafficchart 서비스가 실행 중입니까(/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "오류: trafficchart RPC에서 응답이 없습니다. trafficchart 서비스가 실행 중입니까(/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "JSON 내보내기"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "현재 데이터를 CSV로 내보내기"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "현재 데이터를 JSON으로 내보내기"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "표시된 기록 범위(모든 버킷, 애플리케이션, 장치 및 대상)를 CSV로 내보내기"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "표시된 기록 범위(모든 버킷, 애플리케이션, 장치 및 대상)를 JSON으로 내보내기"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "표시된 기간의 사용량 표를 CSV로 내보내기"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "표시된 기간의 사용량 표를 JSON으로 내보내기"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "필터 합계(%d)"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "필터..."
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "할당 알고리즘의 미세 조정입니다. 기본값은 일반적인 스트림 프록시에 잘 맞습니다. 위에서 “라우터 프록시 트래픽 할당”을 활성화한 경우에만 의미가 있습니다."
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "플로우"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "시작"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "일반"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "일반(cake / htb+fq_codel / 기타 모든 qdisc)"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "히트맵"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "이 항목의 히트맵"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "기간 내 버킷 평균의 최댓값"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "폴링 시 관찰된 순간 큐 백로그의 최댓값이며, 괄호 안은 설정된 속도에서 셰이퍼가 이를 비우는 데 필요한 시간입니다"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "기록"
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "기록"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "기록 및 영구 저장소"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "기록을 불러올 수 없습니다(어그리게이터에 대한 요청 실패). 자동으로 다시 시도합니다."
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "기록 저장 위치"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "기록 툴팁 세부 정보"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "시간별"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "시간별 버킷 수"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "보관할 시간별 버킷"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "시간별 기록이 선택한 기간의 시작 시점까지 보관되어 있지 않습니다."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "이 날의 시간별 샘플: %d개"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "v2fly 목록 자동 새로 고침을 허용하는 주기입니다. 수동 업데이트는 언제든 가능합니다. 기본값: 7일."
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "%s 링크 헤더 포함"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "수신(다운로드)"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "수신 비율"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "모든 TCP/UDP 포트에서 애플리케이션 트래픽 검사"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "리디렉션에서 제외할 인터페이스"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "내부 플래시는 일별 기록만 지원합니다. 이 위치에서는 5분과 시간별을 끄십시오."
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "할당 후에도 애플리케이션 이름 유지"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "만료된 DNS 응답 보관(시간)"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "마지막 시도: "
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "최후의 수단: 네이티브 DPI, DNS, TLS SNI로 이름을 알 수 없는 원격 주소에 대해 PTR 레코드(역방향 DNS)를 조회합니다. dig, drill 또는 nslookup이 필요합니다. 이름은 캐시되며(24시간, 실패는 30분) 더 나은 이름이 알려지는 즉시 교체됩니다. PTR 이름은 흔히 제공업체 이름(예: ec2-....amazonaws.com)이며 등록 가능한 도메인으로 표시됩니다. 참고: 조회한 주소는 리졸버로 전송됩니다."
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "지난달"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "마지막 성공 업데이트: "
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "이전 방식 경고 키워드"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "한도"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "한도 도달"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "링크 헤더 크기"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "링크 속도를 사용할 수 없음(tc 카운터 없음)"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "실시간"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "불러옴: "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "세부 정보를 불러오는 중..."
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "불러오는 중..."
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "불러오는 중…"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "실시간 보기의 “상위 대상 / 장치 / 애플리케이션” 툴팁에 사용되는 애플리케이션 × 대상, 대상 × 장치, 장치 × 애플리케이션 테이블을 유지합니다. 집계되는 플로우 변화량마다 CPU를 사용합니다. 비활성화하면 툴팁이 비게 되며 합계와 기록 탭에는 영향이 없습니다."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "일치하는 시간별 샘플: %d개(%d일에 걸쳐)"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "최대 애플리케이션 수"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "최대 후보 애플리케이션 수"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "최대 후보 장치 수"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "최대 대상 수"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "최대 %s(열당 %s)"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "라우터 애플리케이션과 장치 풀이 일치한다고 보기 위한 최대 상대 사용량 차이(0 – 1)입니다. 낮을수록 더 엄격하게 일치시킵니다. 기본값: 0.6(60 %)."
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "폴링당 할당 대상으로 고려하는 LAN 장치의 최대 수(큰 풀부터). 0 = 무제한. 기본값: 64."
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "폴링당 할당 대상으로 고려하는 라우터 애플리케이션의 최대 수(큰 것부터). 0 = 무제한. 기본값: 64."
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "실제 인터페이스 처리량을 측정하는 중..."
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "메모리 증가 한도"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "메모리 증가 한도(MB)"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "메모리 가드"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "페어링 최소 바이트 수"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "라우터 애플리케이션 최소 점유율"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "월"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "없음"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "신규"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "아니요"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "활성 플로우 없음"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "데이터 없음"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "데이터 없음(어그리게이터가 실행 중이 아니었음)"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "이 범위에는 아직 데이터가 없습니다. 시간별 버킷은 정각에, 일별 버킷은 자정에(그리고 서비스가 중지될 때) 닫힙니다."
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "이 기간에 저장된 데이터가 없습니다."
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "이 항목에 저장된 세부 데이터가 없습니다(“기록 툴팁 세부 정보”와 “상세 툴팁”이 필요하며 새 버킷에만 적용됩니다)."
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "이 시간대에 저장된 항목 세부 정보가 없습니다."
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "20분이 지나도 최종 업데이트 상태를 받지 못했습니다. 마지막 상태 오류: "
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "20분이 지나도 최종 업데이트 상태를 받지 못했습니다. 업데이트가 아직 실행 중일 수 있으니 이 페이지를 새로 고쳐 상태를 확인하십시오."
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "아직 기록이 없습니다. 첫 번째 버킷은 어그리게이터 시작 5분 후에 기록됩니다."
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "표시된 기간의 시간별 데이터가 없습니다."
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "아직 시간별 데이터가 없습니다. 시간별 버킷은 정각에 닫힙니다."
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "아직 새로운 업데이트 상태가 나타나지 않았습니다. 상태 확인은 계속되며, 업데이트가 시작되는 중이거나 이미 실행 중일 수 있습니다."
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "기록된 트래픽 없음"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "경고 그룹 없음 — 그룹 경고를 비활성화합니다"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "TTL / 홉 제한 정규화"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "미할당 (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "미할당(동기화 지터)"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "아직 없음"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS 하드웨어 오프로드"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "NSS 하드웨어 오프로드는 가속된 플로우에 대해 nftables를 우회합니다. conntrack 바이트 카운터는 오프로드 중에도 계속 증가하므로 이를 사용합니다."
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "설정된 LAN 인터페이스에서 암호화되지 않은 DNS를 네이티브 Go 패킷 소켓으로 관찰합니다. DNS 기록은 클라이언트별 도메인 매핑과 V2Fly 경고 그룹을 제공합니다."
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "만"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "이 기간의 %d %%만 저장되어 있습니다"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "처음 %d개의 일치 항목만 표시됩니다."
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "위 필드가 비어 있을 때만 사용됩니다. “라우터가 이 장치에 서비스를 제공 중”으로 간주되지 않는 포트(SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI 등)입니다."
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "사용량에서 열기"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "설정을 열어 활성화하십시오"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "선택 사항인 애플리케이션 이름 일치 조건입니다. 일반 용어는 어디에서나 일치하며(대소문자 구분 없음), *는 임의의 텍스트, ?는 한 글자를 나타냅니다. 여러 용어는 공백 또는 쉼표로 구분할 수 있습니다. V2Fly 그룹 경고는 위에서 설정합니다."
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "선택 사항인 확장 DPI 범위입니다. 켜면 모든 TCP/UDP 패킷이 Go DPI 엔진으로 전달되어 부하가 큰 라우터에서 CPU 사용량이 크게 늘어날 수 있습니다. 기본값은 꺼짐이며, 일반 서비스 포트, DNS, TLS/SNI, 내장된 후보 포트 시그니처는 계속 검사됩니다. 임의 또는 비표준 포트에서 감지가 필요하고 추가 CPU 부하를 감당할 수 있을 때만 켜십시오."
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "PTR 조회에 사용할 리졸버의 IP 주소(선택 사항). 비워 두면 시스템 리졸버를 사용합니다."
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "nss-trafficchart.qos nftables 분류기의 옵션입니다(차트에서는 사용하지 않음). DNS 리디렉션과 TTL 재작성은 기본적으로 꺼져 있습니다. 변경 후 SQM을 다시 시작하십시오."
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "기타(애플리케이션 %d개)"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "기타(대상 %d개)"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "기타(장치 %d개)"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "기타(%d)"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "송신(업로드)"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "송신 비율"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "패킷"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "경로"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "최대"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "최대 백로그"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "최대 백로그 %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "백분율은 설정된 SQM 속도를 기준으로 합니다."
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "영구 저장이 꺼져 있습니다. 기록은 RAM에만 보관되며 재부팅하면 사라집니다. 네트워크 - Traffic Chart 설정에서 저장 경로를 지정하십시오."
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "폴링 간격"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "폴링 간격"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "음란물 — 대체 항목. 사용 가능한 그룹을 불러오려면 데이터베이스를 업데이트하십시오"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "포트"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "라우터 자체에서 실행되는 스트림 프록시의 포트를 공백으로 구분하여 입력합니다. 이 포트를 통해 LAN 장치에 제공된 트래픽은 일반 “라우터” 트래픽으로 나타나지 않고 해당 장치에 귀속됩니다. 비워 두면 아래 인프라 포트를 제외한 모든 포트를 사용합니다."
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "%s의 포트는 1에서 65535 사이여야 합니다."
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "PPE CPU 포트 다운로드 셰이퍼"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "이전 기간"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "이전 기간(부분, 커버리지 %d%%)"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "이전 기간: %s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "이전 기간: 저장된 데이터가 아직 없음"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "이전 기간: 저장된 데이터가 아직 없음"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "이전 기간: %d %%만 저장됨(%s)"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "ubus를 통해 conntrack을 조회하는 중..."
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "속도 평균 윈도우"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "속도 평균 윈도우"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "라우터가 클라이언트에 배포하는 DNS 서버(DHCP 옵션 6, IPv6 RDNSS)를 읽어 중앙 리졸버로 취급합니다. 이들의 인터넷 방향 조회가 모든 클라이언트에 대해 사용됩니다. 클라이언트가 스위치 내부에서 리졸버와 통신하는 경우에 필요합니다."
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "최근 드롭 비율(빨강) / ECN 비율(황색), 대략 최근 %d번의 폴링."
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "DNS를 라우터로 리디렉션"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "WAN이 아닌 모든 인터페이스에서 들어오는 DNS(포트 53, UDP 및 TCP)를 라우터 자체 리졸버로 리디렉션합니다. VPN 인터페이스와 자체 리졸버를 사용하는 클라이언트에도 영향을 줍니다. 원하지 않으면 아래의 제외 목록을 사용하십시오."
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "마지막 폴링 이후 1바이트도 움직이지 않은 conntrack 항목을 기억해 두었다가 디코딩 없이 다시 받아들입니다. 대부분의 연결이 유휴 상태인 일반적인 네트워크에서 애그리게이터의 CPU 부하를 줄입니다. 기억하는 연결마다 약간의 RAM(최대 20000개)을 사용하며, 모든 연결이 활성 상태이면 CPU를 조금 더 사용합니다. 두 경우 모두 결과는 동일하며, 비교하려는 경우나 RAM이 부족한 경우에는 끄십시오."
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "SQM 시작 시 연결 마크 초기화"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "서비스를 다시 시작하지 않고 애플리케이션/장치/대상의 누적 합계와 저장된 기록을 초기화합니다. 저장 경로(설정된 경우)에 이미 기록된 버킷은 유지됩니다."
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "Traffic Chart 내부에서 네이티브 Go DPI 엔진, DNS/SNI 관찰, 로컬 V2Fly 도메인 데이터베이스를 사용해 애플리케이션 이름을 확인합니다. Netifyd 프로세스나 소켓은 사용하지 않습니다. 아래의 DNS 도메인 이름 기록이 꺼져 있어도 해당 패킷 또는 TLS 호스트 이름이 보이는 한 이 기능은 동작합니다."
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "DHCP로 알려지지 않는 리졸버(클라이언트의 정적 설정)입니다. DHCP 옵션 6 또는 IPv6 RDNSS로 배포되는 Pi-hole / AdGuard 리졸버는 자동으로 찾아집니다. 주소는 공백으로 구분합니다. 클라이언트가 스위치 내부에서 리졸버와 통신하여 캡처 인터페이스에는 리졸버 자체의 인터넷 방향 조회만 도달하는 경우에 사용하십시오. 이 응답은 모든 클라이언트에 대해 집계됩니다."
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "나머지"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "서비스 다시 시작"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "다시 시작하는 중..."
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "메모리 사용량이 계속 늘어나는 백그라운드 프로세스를 재시작합니다. 이 가드는 trafficchartd 프로세스(애그리게이터, DNS/TLS 캡처, 애플리케이션 이름 리더)를 감시하며, 시작 이후 메모리가 아래 한도보다 더 늘어난 프로세스를 정상 종료합니다. 이후 init 시스템이 다시 시작합니다."
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "이름 없는 대상의 역방향 DNS"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "역방향 DNS 리졸버"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "TTL/홉 제한이 63 또는 127인 패킷을 64로 다시 씁니다."
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "라우터 인프라 포트"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "라우터 인프라 포트"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "라우터 프록시 트래픽 할당"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "라우터 프록시 트래픽 할당 – 임계값"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "라우터 프록시 포트"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "라우터 프록시 포트"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "개별 표시 행 수"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "%s에 저장됨(마지막 기록: %s%s)."
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "대상에 대한 접근이 포기되기 전까지 걸릴 수 있는 시간(초, 3-120). 네트워크 공유에는 “soft” 마운트 옵션을 사용하십시오."
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "conntrack 순회 간격(초, 기본값 4, 부하 시 자동으로 늘어남)."
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "저장소에 대한 두 번의 기록 사이 간격(초, 최소 60). 정상적인 중지, 다시 시작 또는 재부팅 시에는 항상 모든 내용을 기록합니다."
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "실시간 속도를 평균하는 시간(초, 기본값 20, 최소 폴링 간격의 2배). 짧을수록 화면이 부하 변화를 더 빠르게 따라가지만 더 흔들립니다. 가장 빠른 표시를 원하면 폴링 간격 2와 4-6의 윈도우를 사용하십시오."
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "가장 세밀한 해상도(24시간 보기)의 버킷당 초 수. 기본값: 300."
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "초 단위: 누적된 바이트가 페어링 풀에 머무는 시간입니다. 이 윈도우 안에 일치하는 장치 풀을 찾지 못한 라우터 WAN 바이트는 라우터 장치에 남습니다. 기본값: 60초."
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "항목을 선택하면 해당 항목의 전체 사용량 세부 정보와 관련 링크가 열립니다."
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "설치된 v2fly 데이터베이스에서 하나 이상의 그룹을 선택합니다. 도메인이 선택한 그룹 중 하나에 속하면 빨간색 경고가 표시됩니다. 이러한 경고를 끄려면 “경고 그룹 없음”을 선택하십시오(다른 모든 그룹 선택보다 우선합니다). 이 목록을 새로 고치려면 아래의 서비스 데이터베이스를 업데이트하십시오."
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "서비스 데이터베이스"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "서비스 목록 새로 고침 간격(일)"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "설정"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "Traffic Chart Go 백엔드 설정입니다. 저장하면 애그리게이터가 재시작됩니다(누적 합계는 초기화되고 기록은 유지됩니다)."
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "셰이퍼 백엔드"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "셰이퍼 드롭"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "셰이퍼 드롭"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "셰이퍼 드롭(띠의 불투명도 = 표시된 가장 나쁜 열 대비 강도)"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "점유율"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "모두 표시"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "%d개 모두 표시"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "간략히 표시"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "기록에서 보기"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "실시간 탭에서 보기"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "이 항목만 표시(다시 클릭: 모두 표시)"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "같은 길이의 이전 기간 대비 평균 속도의 변화를 표시"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "%s 이후"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "시작 이후"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "변화 없는 연결 건너뛰기"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "DNS를 건드리지 않을 장치 이름을 공백으로 구분하여 입력합니다(예: wg0 tun0)."
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM 분류기(nss-trafficchart.qos)"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "서비스 데이터베이스 업데이트를 시작하는 중…"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "표시된 기간의 통계"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "기록 버킷마다 각 애플리케이션의 상위 대상, 각 장치의 상위 애플리케이션, 각 대상의 상위 장치를 저장하여 기록 툴팁이 실시간 툴팁과 같은 내용을 표시하도록 합니다. 기록 파일과 RAM 사본이 수 배로 커집니다. 비활성화하면(또는 상세 툴팁을 비활성화하면) 기록 툴팁에는 같은 차원의 단순 목록만 표시됩니다. 새 버킷에만 적용됩니다."
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "버킷별 상위 목록(버킷당 최대 5개)의 합계이므로 작은 항목은 누락될 수 있습니다."
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "표"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "target"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "이미 WEB, P2P 또는 best-effort로 분류된 TCP/UDP 플로우는 이 conntrack 바이트 수에 도달하면 BULK로 이동됩니다. 기본값: 300 MiB."
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "변화는 평균 속도를 비교하므로 일부만 저장된 기간이라도 왜곡되지 않습니다."
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "세부 정보를 불러올 수 없습니다."
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "그룹 목록을 아직 사용할 수 없습니다. 아래의 “지금 업데이트”를 실행하여 v2fly 데이터베이스를 다운로드하고 이 선택기를 채우십시오."
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "기록 탭은 5분 버킷(24시간), 시간별 버킷(주, 월), 일별 버킷(연)을 보관합니다. 저장 경로가 없으면 RAM에만 존재하며 재부팅 시 사라집니다."
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "마지막 새로 고침에 실패했습니다. 가장 최근에 불러온 데이터를 표시하며 오래된 데이터일 수 있습니다. 자동으로 다시 시도합니다."
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "이 기록의 마지막 새로 고침에 실패했습니다. 가장 최근에 불러온 데이터를 표시하며 오래된 데이터일 수 있습니다. 자동으로 다시 시도합니다."
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "이전 기간 비교를 완전히 새로 고치지 못했습니다. 오래되었거나 불완전한 데이터를 사용할 수 있습니다."
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "공유 캡처는 애플리케이션 이름 또는 DNS 이름이 켜져 있을 때 일반적인 HTTPS 포트에서도 TLS SNI를 읽습니다: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 및 메일/IRC/MQTT TLS 포트 465, 587, 993, 995, 143, 6697, 8883. DNS TTL은 준수되며, 활성 흐름에 대응된 이름은 흐름이 닫힐 때까지 유지됩니다."
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "Traffic Chart 서비스가 설정에서 비활성화되어 있어 데이터가 수집되지 않습니다."
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "업데이트가 120초보다 오래 걸리고 있습니다. 상태 확인은 계속되며, 업데이트가 아직 실행 중일 수 있습니다."
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "업데이트는 성공했지만 그룹 목록을 불러오지 못했습니다. 선택기를 새로 고치려면 이 페이지를 다시 불러오십시오."
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "이 위치는 이미 다른 행에 있습니다."
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "이번 달"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "이 기능은 트래픽 양을 연결합니다. 프록시 메타데이터가 없으면 별도의 프록시 송신 흐름에서 기기별 대상이나 앱을 알아낼 수 없습니다."
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "종료"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "상위 애플리케이션"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "상위 대상"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "상위 장치"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "합계"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "합계"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "합계 %s - 패킷 %s개(%s)"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "기간 내 합계"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "합계: %s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "Traffic Chart가 비활성화되어 있습니다."
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic Chart 설정"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "라우터 자체의 WAN 트래픽(예: 스트림 프록시)을 일률적으로 “라우터”로 표시하는 대신, 서비스를 제공한 LAN 장치에 할당하려고 시도합니다."
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "다른 기간으로 전환해 보십시오: "
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "알 수 없는 오류"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "지금 업데이트"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "업로드"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "업로드 셰이퍼"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "업로드 셰이퍼"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "시간별 사용량"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "/etc/trafficchart-data(내장 플래시) 또는 /mnt, /media, /tmp/mnt 아래의 디렉터리를 사용하십시오. 경로는 공백으로 구분합니다."
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "인터페이스 이름을 쉼표로 구분한 목록으로 입력하십시오(최대 255자)."
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "새로 고침 간격은 1일에서 3650일 사이로 지정하십시오."
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "유효한 IPv4 또는 IPv6 주소를 사용하십시오."
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "IPv4 또는 IPv6 주소를 사용하십시오."
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "A-Z, 0-9, 점, 밑줄, @, 하이픈만 포함하는 장치 또는 논리 인터페이스 이름을 사용하십시오."
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "다른 장치에서 확인된 이름 사용"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "%s에는 공백 또는 쉼표로 구분된 숫자 포트를 사용하십시오."
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "최대 15자의 인터페이스 이름을 공백으로 구분하여 사용하십시오."
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly 경고 그룹"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "단일 항목의 값은 저장된 시간별 버킷에서 합산되며, 너무 작아 목록에 오르지 못한 시간은 0으로 계산됩니다."
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "경유"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "라우터 서비스(프록시, DNS, LuCI 등)를 통함 - WAN이 아닌 LAN 측"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "사용량"
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "사용량"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "사용량을 어그리게이터가 실행된 시간으로 나눈 값"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "사용량 허용 오차"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "사용량 보기 오류: "
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "이전 기간 대비"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN 장치"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "경고: 이 버킷에서 설정된 알림 키워드가 발견되었습니다"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "경고: 설정된 알림 규칙과 일치합니다"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "주"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "주 및 월 보기. 기본값: 744 = 31일."
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "장치 자체에 대해 알려진 것이 없으면, 같은 대상 주소에 대해 DNS 캡처가 확인한 이름을 사용합니다(해당 주소에 대해 알려진 이름이 정확히 하나일 때에 한함). 장치가 스위치 내부의 중앙 리졸버(Pi-hole)와 통신하여 리졸버 자체의 조회만 보이는 경우에도 이름이 표시되도록 합니다. 여러 이름을 가진 공유 CDN 주소는 이름 없이 남습니다."
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "라우터 프록시 트래픽이 LAN 장치에 할당될 때, 툴팁 내역에서 “Proxy-Stream (via Router)”로 묶지 않고 실제 애플리케이션 레이블을 유지합니다. 툴팁 세부 정보에만 영향을 주며 장치/애플리케이션 합계에는 영향이 없습니다."
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "재부팅 후 기록을 저장하고 다시 불러오는 위치입니다. 행이 없으면 RAM에만 보관됩니다. 위치별로 기록할 해상도를 선택하십시오: 5분(24시간 보기), 시간별(주 / 월), 일별(연, 그리고 링크 헤더 보정값). 경로: /mnt/..., /media/..., /tmp/mnt/...(SD 카드, USB, 네트워크 공유) 또는 /etc/trafficchart-data(내장 플래시, 자동 생성). 플래시 팁: 해당 위치에서는 “일별”만 선택하십시오(하루에 약 한 번 기록). 5분 / 시간별 데이터는 기록 간격마다 한 번 기록됩니다. 사용 가능한 모든 위치에 기록되며(미러), 없던 위치는 다시 사용할 수 있게 되면 따라잡아 기록됩니다. 마운트 지점(마운트됨 또는 fstab에 등록됨) 아래의 위치는 해당 마운트 지점이 마운트되어 있는 동안에만 사용됩니다. 라우터는 스스로 아무것도 마운트하지 않습니다."
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "기록 간격"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "기록 간격"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "%s에 기록하지 못했습니다. 다시 시도합니다%s."
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "%d분마다 사용 가능한 모든 대상에 기록되며, 그동안 기록은 RAM에 유지됩니다."
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "연"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "연 보기. 기본값: 400일."
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "예"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "SQM이 시작될 때 conntrack 마크 전체를 0으로 만듭니다. mwan3(또는 다른 무엇이든)이 상위 마크 비트에 상태를 저장한다면 끄십시오."
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ %d초 동안 업데이트가 없습니다(마지막 성공적인 읽기: %s) - 자동으로 다시 시도합니다..."

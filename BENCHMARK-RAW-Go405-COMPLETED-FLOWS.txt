@@ -1,0 +1,65 @@
+Go405 completed-flow hotpath benchmark raw output – follow-up v2
+Date: 2026-12-03
+Host: AMD EPYC 9V74, linux/amd64
+Go: go1.23.2
+Mode: -run '^$' -bench '^(BenchmarkNativeDPICompletedHTTPSv[46](TCP|UDP)|BenchmarkNativeDPIDetectionFlowKey|BenchmarkNativeDPITCPDirection)$' -benchmem -benchtime=300ms -count=3
+Flow setup: 256 prepopulated and already-classified HTTPS flows; prepopulated map rows,
+cached directional map key and last-refresh timestamps before timer.
+
+==================== BEFORE (prior CPU hotpath candidate) ====================
+goos: linux
+goarch: amd64
+pkg: traffic-chart-go/internal/traffic
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    573495    702.2 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    588541    658.7 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    472275    652.7 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    556718    673.1 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    586958    688.4 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    570828    685.0 ns/op    176 B/op    10 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    105330    3313 ns/op    1000 B/op    50 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3     95134    3422 ns/op    1000 B/op    50 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    109053    3212 ns/op    1000 B/op    50 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3     99757    3202 ns/op    1000 B/op    50 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    105273    3584 ns/op    1000 B/op    50 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    104877    3197 ns/op    1000 B/op    50 allocs/op
+
+==================== INTERMEDIATE (completed-flow follow-up before binary compare) ====================
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    2702322    136.0 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    2402982    134.3 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    2555800    131.3 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    2584758    131.6 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    2730381    136.2 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    2375761    140.2 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    1000000    307.1 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    1000000    303.8 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    1000000    323.9 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    1000000    341.1 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    1000000    310.8 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    1000000    351.1 ns/op    0 B/op    0 allocs/op
+
+==================== AFTER (follow-up v2, netip.Addr.Compare) ====================
+goos: linux
+goarch: amd64
+pkg: traffic-chart-go/internal/traffic
+cpu: AMD EPYC 9V74 80-Core Processor
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    4615528    78.43 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    5144604    72.02 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4TCP-3    5023317    71.55 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    4990633    70.78 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    5167684    71.06 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv4UDP-3    4237359    71.14 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    5063136    73.57 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    4122020    77.68 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6TCP-3    5239770    80.37 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    5004374    88.01 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    4853715    75.95 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPICompletedHTTPSv6UDP-3    4532737    74.89 ns/op    0 B/op    0 allocs/op
+
+BenchmarkNativeDPIDetectionFlowKey-3       17349259    19.72 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPIDetectionFlowKey-3       17669457    24.06 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPIDetectionFlowKey-3       18686552    23.03 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPITCPDirection-3           46936383     7.570 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPITCPDirection-3           47874064     7.642 ns/op    0 B/op    0 allocs/op
+BenchmarkNativeDPITCPDirection-3           46767781     7.499 ns/op    0 B/op    0 allocs/op
+PASS

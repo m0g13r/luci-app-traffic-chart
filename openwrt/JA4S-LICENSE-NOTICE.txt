@@ -1,0 +1,23 @@
+JA4S THIRD-PARTY NOTICE
+=======================
+
+This source distribution contains an independently written JA4S fingerprint
+implementation based on the publicly documented JA4S format. No FoxIO source
+code is copied into this implementation.
+
+JA4S is listed by FoxIO, LLC as JA4+ software under FoxIO License 1.1. The
+current license text and its conditions are available at:
+https://github.com/FoxIO-LLC/ja4/blob/main/LICENSE
+
+FoxIO License 1.1 grants use and distribution only for non-commercial
+purposes. The license text defines non-commercial use to include personal use,
+academic research, testing/evaluation, and internal business use where the
+software is not directly monetized. Fee-based access, hosted/managed service
+to others, and specified maintenance/support/development services are not
+included. Monetized or other commercial deployment requires separate written
+permission/OEM licensing from FoxIO, LLC.
+
+This notice is informational and is not legal advice. The project maintainer
+must assess the intended deployment and distribution model before enabling
+JA4S in a commercial product or service. The license terms at the URL above
+control; consult FoxIO for licensing questions.

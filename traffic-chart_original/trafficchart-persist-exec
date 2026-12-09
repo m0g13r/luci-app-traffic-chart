@@ -1,0 +1,195 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Fixed-operation persistence helper. Arguments are data, never shell code.
+#
+# Storage files live only below /mnt, /media, /tmp/mnt (or the flash directory
+# /etc/trafficchart-data for daily-only targets). These paths may be removable or
+# network storage that another machine/user can modify while we run, so:
+#
+#  * Reads never go "check path, then open path again". A file is opened ONCE
+#    (FD 3 for the storage file, FD 4 for the private source file) and the
+#    descriptor that was really opened is compared with the canonical path that
+#    was validated (/proc/$$/fd/N). If /proc is unavailable or the target differs
+#    (symlink swapped in between), the operation fails closed.
+#  * All data is copied from those descriptors, never from a path opened later.
+#  * Before the final rename the target directory is resolved again and must still
+#    be the same real directory inside a storage tree; the temp file and the
+#    destination must not be symlinks. A shell has no renameat(dirfd, ...), so a
+#    window of a few microseconds between that re-check and mv(1) remains; it
+#    needs write access to the storage tree AND the exact timing, and a swapped
+#    final component is replaced by rename (never followed) in any case.
+set -f
+umask 077
+[ "$#" -eq 4 ] || exit 2
+op=$1
+a=$2
+b=$3
+c=$4
+
+storage_tree() {
+    case "$1" in
+        /mnt|/mnt/*|/media|/media/*|/tmp/mnt|/tmp/mnt/*) return 0 ;;
+        /etc/trafficchart-data|/etc/trafficchart-data/*) return 0 ;;   # internal flash (daily-only targets, validated by trafficchart-agg)
+        *) return 1 ;;
+    esac
+}
+
+# Resolve the parent (not the file) and validate the final component without
+# following it. SAFE_DIR / SAFE_PATH are set on success; a missing final file
+# is allowed for first-time history creation.
+storage_file() {
+    path=$1
+    case "$path" in /*) ;; *) return 1 ;; esac
+    name=${path##*/}
+    parent=${path%/*}
+    [ -n "$parent" ] || parent=/
+    case "$name" in
+        ''|.|..|*[!A-Za-z0-9._-]*) return 1 ;;
+    esac
+    [ -d "$parent" ] || return 1
+    resolved=$(readlink -f "$parent" 2>/dev/null) || return 1
+    storage_tree "$resolved" || return 1
+    resolved_path="$resolved/$name"
+    # Check both spellings to reject a direct symlink, including a dangling one.
+    [ ! -L "$path" ] && [ ! -L "$resolved_path" ] || return 1
+    if [ -e "$resolved_path" ] && [ ! -f "$resolved_path" ]; then
+        return 1
+    fi
+    SAFE_DIR=$resolved
+    SAFE_PATH=$resolved_path
+    return 0
+}
+
+source_file() {
+    [ -f "$1" ] && [ ! -L "$1" ]
+}
+
+# The descriptor N must be a regular file and must be exactly the canonical path
+# we validated. Needs /proc; otherwise fail closed.
+verify_fd() {
+    [ -d "/proc/$$/fd" ] || return 1
+    fdp=$(readlink -f "/proc/$$/fd/$1" 2>/dev/null) || return 1
+    [ "$fdp" = "$2" ] && [ -f "/proc/$$/fd/$1" ]
+}
+
+# Open SAFE_PATH once on FD 3. FD3_OPEN=0 means "does not exist (yet)".
+# A failing exec redirection terminates the script (POSIX special builtin), which
+# is the intended fail-closed behaviour.
+open_storage_fd() {
+    FD3_OPEN=0
+    [ -e "$SAFE_PATH" ] || return 0
+    exec 3<"$SAFE_PATH"
+    if ! verify_fd 3 "$SAFE_PATH"; then exec 3<&-; return 1; fi
+    FD3_OPEN=1
+    return 0
+}
+
+# Open the private source file once on FD 4 and prove it is the validated file.
+open_source_fd() {
+    SRC_CANON=$(readlink -f "$1" 2>/dev/null) || return 1
+    exec 4<"$1"
+    if ! verify_fd 4 "$SRC_CANON"; then exec 4<&-; return 1; fi
+    return 0
+}
+
+# Called right before the rename: same real directory, still in a storage tree,
+# temp file and destination are no symlinks, destination is not a directory.
+revalidate_target() {
+    [ -d "$SAFE_DIR" ] && [ ! -L "$SAFE_DIR" ] || return 1
+    [ "$(readlink -f "$SAFE_DIR" 2>/dev/null)" = "$SAFE_DIR" ] || return 1
+    storage_tree "$SAFE_DIR" || return 1
+    [ -f "$1" ] && [ ! -L "$1" ] || return 1
+    [ ! -L "$SAFE_PATH" ] || return 1
+    if [ -e "$SAFE_PATH" ] && [ ! -f "$SAFE_PATH" ]; then return 1; fi
+    return 0
+}
+
+write_append_body() {
+    if [ "$FD3_OPEN" = 1 ]; then
+        cat <&3 || return 1
+        # A crash/power loss can leave a complete JSONL record without its
+        # final newline. Separate the next append from that record so one torn
+        # delimiter never corrupts all subsequent persisted buckets. The last
+        # byte is read through the already verified descriptor (the /proc link
+        # reopens the same inode, not the path).
+        if [ -s "/proc/$$/fd/3" ]; then
+            last_byte=$(tail -c 1 "/proc/$$/fd/3" 2>/dev/null | od -An -tu1 | tr -d '[:space:]')
+            [ "$last_byte" = 10 ] || printf '\n'
+        fi
+    fi
+    cat <&4
+}
+
+write_replace_body() {
+    cat <&4
+}
+
+# Create SAFE_DIR/.trafficchart-<kind>.$$.N with noclobber (the same redirection
+# that opens it creates it), fill it with "$1" and publish it by rename.
+publish_via_temp() {
+    fn=$1
+    kind=$2
+    i=0
+    while [ "$i" -lt 100 ]; do
+        tmp="$SAFE_DIR/.trafficchart-$kind.$$.$i"
+        if [ -e "$tmp" ] || [ -L "$tmp" ]; then i=$((i + 1)); continue; fi
+        created=0
+        set -C
+        if { created=1; "$fn"; } > "$tmp"; then
+            set +C
+            break
+        fi
+        set +C
+        if [ "$created" = 1 ]; then rm -f "$tmp"; return 1; fi
+        i=$((i + 1))
+    done
+    [ "$i" -lt 100 ] || return 1
+    if ! revalidate_target "$tmp"; then rm -f "$tmp"; return 1; fi
+    mv -f "$tmp" "$SAFE_PATH" || { rm -f "$tmp"; return 1; }
+    return 0
+}
+
+case "$op" in
+  check)
+    [ -d "$a" ] && [ -w "$a" ] || exit 1
+    # Symlinks are resolved: the directory must really be below a storage tree.
+    rp=$(readlink -f "$a" 2>/dev/null) || exit 1
+    storage_tree "$rp" || exit 1
+    ;;
+  read)
+    storage_file "$a" || exit 1
+    # The destination is a private runtime file supplied by the root daemon.
+    # Reject directories explicitly: `mv tmp existing-directory` succeeds by
+    # moving the temp file INTO that directory, falsely reporting a completed read.
+    [ ! -L "$b" ] && [ ! -d "$b" ] || exit 1
+    outdir=${b%/*}
+    [ -d "$outdir" ] || exit 1
+    open_storage_fd || exit 1
+    tmp=$(mktemp "$outdir/.trafficchart-read.XXXXXX") || exit 1
+    if [ "$FD3_OPEN" = 1 ]; then
+        cat <&3 > "$tmp" || { rm -f "$tmp"; exit 1; }
+    fi
+    exec 3<&-
+    mv -f "$tmp" "$b" || { rm -f "$tmp"; exit 1; }
+    ;;
+  append)
+    source_file "$a" || exit 1
+    storage_file "$b" || exit 1
+    # Appending a file to itself would duplicate every record while appearing
+    # successful. Compare resolved paths so parent-directory aliases are caught too.
+    source_resolved=$(readlink -f "$a" 2>/dev/null) || exit 1
+    [ "$source_resolved" != "$SAFE_PATH" ] || exit 1
+    open_source_fd "$a" || exit 1
+    open_storage_fd || exit 1
+    publish_via_temp write_append_body append || exit 1
+    exec 3<&- 4<&-
+    ;;
+  replace)
+    source_file "$a" || exit 1
+    storage_file "$b" || exit 1
+    open_source_fd "$a" || exit 1
+    publish_via_temp write_replace_body replace || exit 1
+    exec 4<&-
+    ;;
+  *) exit 2 ;;
+esac

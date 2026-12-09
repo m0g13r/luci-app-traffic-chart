@@ -1,0 +1,24 @@
+Traffic Chart (Go) als OpenWrt-Paket bauen
+
+Die vier Dateien liegen im Projektordner neben VERSION, go/ und openwrt/:
+  mkpkg.sh                    baut aus Dateien .ipk und .apk (ohne OpenWrt-SDK)
+  build-all.sh                kompiliert trafficchartd pro Architektur und ruft mkpkg.sh auf
+  package.conf                Manifest fuer luci-app-traffic-chart
+  package-dns-redirect.conf   Manifest fuer das leere Meta-Paket (kmod-nft-fib, kmod-nft-nat)
+
+Alles bauen:        ./build-all.sh
+Nur bestimmte:      ./build-all.sh mipsel_24kc x86_64
+Tabelle ansehen:    ./build-all.sh list
+Nur .ipk:           FORMATS=ipk ./build-all.sh
+Ergebnis:           dist/*.ipk und dist/*.apk (Binaries in build/bin/)
+
+Auf dem Router "opkg print-architecture" (bzw. "apk --print-arch") ansehen und das Paket mit
+genau dieser Architektur installieren. Fehlt sie in der Tabelle in build-all.sh, eine Zeile
+(OpenWrt-Arch, GOARCH, ABI) ergaenzen.
+
+Fuer .apk: apk-tools 3 (APK=/pfad/zu/apk) und fakeroot. Ohne apk-Binary baut build-all.sh nur .ipk.
+Version: kommt aus der Datei VERSION ("Go407" -> 407-r1); PKG_RELEASE=2 ./build-all.sh erhoeht -rN.
+
+Neu in mkpkg.sh: LINKS (Symlinks, eine Zeile "<Ziel> <Pfad auf dem Router>"), ALLOW_EMPTY=1 (leeres
+Meta-Paket), absolute Pfade in FILES (z. B. das Build-Ergebnis) und ARCH=<OpenWrt-Arch> fuer Binaerpakete.
+Einzeln: ARCH=aarch64_cortex-a53 BIN=pfad/trafficchartd ./mkpkg.sh ipk   |   ./mkpkg.sh list

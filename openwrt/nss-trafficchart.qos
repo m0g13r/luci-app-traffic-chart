@@ -1,0 +1,57 @@
+###############################################################################
+# SPDX-License-Identifier: GPL-2.0-or-later
+# nss-trafficchart.qos - SQM ABI shim for the native trafficchartd backend.
+#
+# SQM loads qdisc plugins by sourcing a shell file and calls sqm_start() and
+# sqm_stop(). Those entry points are retained as the framework ABI. The Go
+# daemon owns lifecycle decisions, WAN readiness, NSS module/IFB setup,
+# nftables policy, qdisc parameter calculation and cleanup. Kernel-facing IFB
+# link operations use OpenWrt ip(8); qdisc changes use tc(8).
+###############################################################################
+
+. /lib/functions.sh
+. ${SQM_LIB_DIR}/defaults.sh
+
+cake_egress() {
+    sqm_error "The NSS shaper is only compatible with fq_codel."
+    return 1
+}
+
+cake_ingress() {
+    sqm_error "The NSS shaper is only compatible with fq_codel."
+    return 1
+}
+
+# Forward SQM's resolved settings without interpreting or rewriting them here.
+# Empty values are intentionally preserved so the Go implementation can apply
+# the same defaults as the former nss-trafficchart.qos script.
+sqm_start() {
+    /usr/bin/trafficchartd sqm-nss-start \
+        "${IFACE}" \
+        "${UPLINK:-0}" \
+        "${DOWNLINK:-0}" \
+        "${OVERHEAD:-0}" \
+        "${ETARGET}" \
+        "${ESHAPER_BURST_DUR_US}" \
+        "${ELIMIT}" \
+        "${EQDISC_OPTS}" \
+        "${ITARGET}" \
+        "${ISHAPER_BURST_DUR_US}" \
+        "${ILIMIT}" \
+        "${IQDISC_OPTS}" \
+        "${MINLIMIT}" \
+        "${ACTION}" \
+        "${INTERFACE}" \
+        "${DEVICE}" || {
+            sqm_error "sqm_start: native Go NSS SQM startup failed"
+            return 1
+        }
+}
+
+sqm_stop() {
+    /usr/bin/trafficchartd sqm-nss-stop "${IFACE}" "${DOWNLINK:-0}" || {
+        sqm_warn "sqm_stop: native Go NSS SQM cleanup reported an error"
+        return 1
+    }
+    return 0
+}

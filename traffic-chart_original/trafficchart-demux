@@ -1,0 +1,54 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+# Route complete tcpdump packet records only to the DNS or SNI reader that needs them.
+
+DNS_FIFO="${1:?DNS reader FIFO required}"
+SNI_FIFO="${2:?SNI reader FIFO required}"
+AWK="${AWK:-$(command -v gawk 2>/dev/null || echo awk)}"
+
+exec "$AWK" -v DNS="$DNS_FIFO" -v SNI="$SNI_FIFO" '
+function route_header(   isdns, issni) {
+    isdns = header ~ /\.53([: ]|$)/
+    issni = header ~ /> [^ ]*\.(443|8443|9443|4443|7443|2053|2083|2087|2096|465|587|993|995|143|6697|8883):/
+    if (!isdns && !issni) return 0
+    route_dns = isdns
+    route_sni = issni
+    if (route_dns) {
+        printf "%s", pending > DNS
+        fflush(DNS)
+    }
+    if (route_sni) {
+        printf "%s", pending > SNI
+        fflush(SNI)
+    }
+    pending = ""
+    return 1
+}
+BEGIN {
+    printf "" > DNS
+    fflush(DNS)
+    printf "" > SNI
+    fflush(SNI)
+}
+{
+    start = ($1 ~ /^[0-9]+([.][0-9]+)?$/ && $0 ~ /(^|[[:space:]])IP6?[[:space:]]/)
+    if (start) {
+        pending = $0 "\n"
+        header = $0 "\n"
+        route_dns = 0
+        route_sni = 0
+        route_header()
+        next
+    }
+    if (route_dns || route_sni) {
+        if (route_dns) { print $0 > DNS; if ($1 ~ /^0x[0-9a-fA-F]+:/) fflush(DNS) }
+        if (route_sni) { print $0 > SNI; if ($1 ~ /^0x[0-9a-fA-F]+:/) fflush(SNI) }
+        next
+    }
+    if (pending == "") next
+    if ($1 ~ /^0x[0-9a-fA-F]+:/) next
+    pending = pending $0 "\n"
+    header = header $0 "\n"
+    route_header()
+}
+'

@@ -1,0 +1,159 @@
+nDPI DESIGN-REFERENCE NOTICE
+
+Traffic Chart Go287 uses the public nDPI documentation as an architectural
+reference for protocol-candidate selection (transport/protocol and port),
+flow-scoped state, payload validation, and an explicit Unknown result when a
+protocol cannot be established.
+
+No nDPI C source code, compiled library, or dual-licensed DNS/TLS/QUIC
+dissector material is included in this package. The native recognizers are
+implemented in Go and use the shared capture/DPI dispatch; selected ports
+reconstruct documented nDPI/Netify packet predicates while other recognizers
+are implemented from the public protocol specifications listed below. The
+Go407 Blizzard/WoW translation is attributed separately in
+`go/THIRD_PARTY_NOTICES.md`. No nDPI runtime or build dependency is introduced;
+trafficchartd remains a CGO-disabled pure-Go binary.
+
+Independent protocol references used for Go287 recognizers:
+- WireGuard Protocol & Cryptography: https://www.wireguard.com/protocol/
+- OpenVPN Network Protocol: https://openvpn.github.io/openvpn/network_protocol.html
+- STUN: RFC 8489, https://www.rfc-editor.org/rfc/rfc8489
+- SSH Transport Layer Protocol: RFC 4253, https://www.rfc-editor.org/rfc/rfc4253
+- MQTT 3.1.1/5.0 packet format: OASIS specifications
+- CoAP: RFC 7252, https://www.rfc-editor.org/rfc/rfc7252
+- NTP: RFC 5905, https://www.rfc-editor.org/rfc/rfc5905
+- DHCPv4: RFC 2131, https://www.rfc-editor.org/rfc/rfc2131
+- DHCPv6: RFC 8415, https://www.rfc-editor.org/rfc/rfc8415
+- RDP connection sequence: Microsoft Open Specifications
+- Multicast DNS: RFC 6762, https://www.rfc-editor.org/rfc/rfc6762
+- LLMNR: RFC 4795, https://www.rfc-editor.org/rfc/rfc4795
+- SIP: RFC 3261, https://www.rfc-editor.org/rfc/rfc3261
+- SNMP message processing: RFC 3411, https://www.rfc-editor.org/rfc/rfc3411
+- TFTP: RFC 1350 and option extension RFC 2347
+- SSDP: UPnP Device Architecture / SSDP public specification
+- HTTP/1.1 and HTTP/2: RFC 9110, RFC 9112 and RFC 9113
+- FTP: RFC 959
+- SMTP: RFC 5321
+- POP3: RFC 1939
+- IMAP: RFC 9051
+- SMB1/SMB2: Microsoft Open Specifications (MS-CIFS / MS-SMB2)
+- LDAPv3: RFC 4511, https://www.rfc-editor.org/rfc/rfc4511
+- RADIUS: RFC 2865 and RFC 2866, https://www.rfc-editor.org/rfc/rfc2865 and https://www.rfc-editor.org/rfc/rfc2866
+- RADIUS Dynamic Authorization: RFC 5176, https://www.rfc-editor.org/rfc/rfc5176
+- PostgreSQL frontend/backend protocol: https://www.postgresql.org/docs/current/protocol.html
+- MySQL client/server protocol: https://dev.mysql.com/doc/dev/mysql-server/latest/page_protocol.html
+- Redis Serialization Protocol (RESP): https://redis.io/docs/latest/develop/reference/protocol-spec/
+- DNS message format: RFC 1035, https://www.rfc-editor.org/rfc/rfc1035
+- EDNS(0): RFC 6891, https://www.rfc-editor.org/rfc/rfc6891
+
+The nDPI project remains a separate project. Its own license applies only to
+nDPI code/components actually used; this notice does not incorporate nDPI into
+Traffic Chart and does not grant rights to nDPI. Review the current nDPI
+license terms before copying or linking any nDPI component in a future release:
+https://github.com/ntop/nDPI/blob/dev/README.license.md
+
+Go287 additionally ports selected Netify Agent adapter semantics from the
+public historical 4.5.13 source: Netify protocol/master IDs, TLS service-port
+remapping after a validated ClientHello, and the per-protocol include/exclude
+policy. Those compatibility IDs are separate from nDPI-internal detector IDs.
+The extended dpi.map carries the pair to the aggregate FlowRow JSON.
+
+The Go287 protocol recognizers are intended to identify protocol families, not
+to infer an end-user application when the payload does not provide sufficient
+evidence. HTTP, FTP, SMTP, POP3, IMAP, SMB and LDAP recognizers independently validate
+bounded TCP payloads after service-port selection or conservative payload-based
+candidate selection when all-port capture is enabled. LDAP/CLDAP also validates
+UDP LDAPMessage framing; RADIUS validates UDP packet and attribute framing.
+MySQL, PostgreSQL and Redis validate bounded TCP handshake/query/control frames
+or RESP command arrays after service-port selection or payload-based candidate
+selection in all-port mode. Netifyd remains an optional comparison source while coverage and
+false-positive rates are measured. No nDPI Detection API, complete risk engine,
+or complete protocol/category database is included. Selected risk rules are
+reconstructed independently in Go and described separately below. Go287 includes a partial Go
+multi-engine registry. App-enabled capture registers two independent Go engines (protocol classification and TLS/SNI metadata), dispatches each packet to both in priority order, aggregates dynamic capture ports and flushes both engines through the registry. The original nDPI engine, native skeleton engine and full multi-engine flow-state/event architecture are not yet ported.
+
+
+The Go287 native SSH risk adapter additionally references selected public
+nDPI 4.6 behavior in `src/lib/protocols/ssh.c`:
+https://github.com/ntop/nDPI/blob/4.6/src/lib/protocols/ssh.c. The Go code
+independently parses RFC 4253 identification lines and KEXINIT framing to
+reconstruct the selected old-version and obsolete-cipher checks; no C code,
+source tables, or compiled component is included.
+
+The Go287 native DNS risk adapter additionally references the public nDPI 4.6
+DNS rule behavior in `src/lib/protocols/dns.c`:
+https://github.com/ntop/nDPI/blob/4.6/src/lib/protocols/dns.c. The Go DNS parser
+and risk state are separately implemented against the DNS wire format; no C
+source or nDPI data tables are copied into the Go runtime.
+Go287 also preserves the original IP-fragment condition for the nDPI 4.6
+`DNS_FRAGMENTED` risk across its independent bounded IPv4/IPv6 reassembly path.
+IPv4 fragmented datagrams and IPv6 packets whose fixed-header `Next Header`
+field is 44 retain that provenance through transport decoding; validated DNS
+UDP/TCP messages then receive the risk. An IPv6 Fragment header behind an
+earlier extension header does not satisfy this specific nDPI 4.6 predicate.
+The implementation uses independent Go packet metadata and parsers; no C code
+or nDPI data tables are copied.
+
+The Go287 adapter compatibility layer is not full functional Netifyd/nDPI parity.
+
+The Go287 SMB port additionally reconstructs the nDPI 4.6 detector split from
+`src/lib/protocols/smb.c`:
+https://github.com/ntop/nDPI/blob/4.6/src/lib/protocols/smb.c. SMBV1 (16) and
+SMBV23 (41) are emitted as separate application protocols with NETBIOS master
+(10). SMB1 NEGOTIATE is consumed without classification; later non-NEGOTIATE
+SMB1 messages on TCP/445 are classified as SMBV1 and raise
+SMB_INSECURE_VERSION. SMB2/3 is classified as SMBV23. No C code or signature
+table is copied.
+Go287 additionally reconstructs the DNS QNAME normalization and invalid-character
+risk behavior from the public nDPI 4.6 `ndpi_grab_dns_name()` implementation.
+The Go implementation is independently authored; no nDPI C code or library is
+linked, wrapped, or copied into the runtime. Only the first QNAME is checked,
+with printable non-hostname ASCII mapped to `_` and non-printable bytes mapped
+to `?` while setting the matching Netify risk.
+
+
+Go287 additionally reconstructs the nDPI 4.6 DNS Answer-RR `found` gate for
+obsolete record-type risk evaluation. The Go implementation checks obsolete
+Answer types only until the first usable PTR, A (four-byte RDATA), or AAAA
+(16-byte RDATA) record; later Answer types are not checked for that risk.
+This behavior is based on the control flow in `src/lib/protocols/dns.c` and is
+implemented independently in Go.
+
+Go287 additionally reconstructs the nDPI 4.6 `HTTP_SUSPICIOUS_CONTENT` check
+from `src/lib/protocols/http.c`:
+https://github.com/ntop/nDPI/blob/4.6/src/lib/protocols/http.c. The independent
+Go implementation applies it only to validated HTTP/1.x responses whose
+Content-Type value is longer than 12 bytes and contains the corresponding
+case-sensitive marker; it checks only the first four body bytes and preserves
+the printable-character and gzip-magic exceptions. Request bodies are excluded.
+No C implementation or signature data is copied into the runtime.
+
+
+Go288 additionally reconstructs the nDPI 4.6 HTTP clear-text-credentials
+risk from the Authorization-line handling in `src/lib/protocols/http.c` and
+`src/lib/ndpi_main.c`, together with the `NDPI_CLEAR_TEXT_CREDENTIALS` risk
+position in `src/include/ndpi_typedefs.h` and Netify Agent 4.5.13 risk mapping
+in `include/nd-risks.h`. The independent Go implementation preserves the
+case-insensitive `Authorization: ` field prefix, the required post-colon space,
+leading-space trimming, last-recognized-header behavior, and case-insensitive
+`Basic`/`Digest` substring search. It does not decode or collect credentials.
+
+The HTTP Authorization rule is applied on both request and response messages,
+as the reference HTTP call site has no request-only guard. `CLEAR_TEXT_CREDENTIALS`
+is nDPI Risk Bit 36 and maps to Netify Risk ID 3 (High, 100 total / 90 client /
+10 server). Go288 publishes an initial HTTP risk bitmap in both flow tuple
+directions.
+
+Go289 additionally reconstructs the nDPI 4.6 HTTP Host validation path from
+`src/lib/ndpi_main.c` (`ndpi_hostname_sni_set()` call site) and
+`src/lib/ndpi_utils.c` (`ndpi_is_valid_hostname()`), reference tag 4.6:
+https://github.com/ntop/nDPI/blob/4.6/src/lib/ndpi_main.c
+https://github.com/ntop/nDPI/blob/4.6/src/lib/ndpi_utils.c
+
+The independent Go parser preserves the Host-line capture rule (line length
+greater than six bytes, skip exactly one ASCII space after `Host:`), retains
+the final 255 bytes and lowercases ASCII before validation. Only letters,
+digits, dot, dash, underscore and colon are accepted. Invalid host strings set
+`NDPI_INVALID_CHARACTERS` and `NDPI_POSSIBLE_EXPLOIT`; the call site does not
+restrict this check to requests, so response Host fields are checked too.
+No C code is linked or copied into the runtime.

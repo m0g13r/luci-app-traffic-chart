@@ -1,0 +1,1671 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"PO-Revision-Date: 2026-12-06 13:46+0000\n"
+"Language-Team: German\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " verfügbare V2Fly-Gruppen. Die Auswahlliste wurde aktualisiert."
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "\"%s\" gehört in diesem Zeitraum nicht zu den größten Einträgen und hat daher hier keine eigene Datenreihe. "
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "\"%s\" wird in diesem Zeitraum nicht einzeln aufgeführt (zu klein oder unter „(Sonstige)“ zusammengefasst)."
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "„auto“ oder eine Byte-Anzahl (0–99)."
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f Tage"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f Std."
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "%.2f Drops/s, %.2f ECN-Markierungen/s (%s)"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "%d Datenintervalle noch nicht geschrieben"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "%d Verbindungen ohne Zähler"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "%d Stundenintervalle"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d Min."
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "%d Messungen"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s (%d aktiv)"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s ist (noch) nicht verfügbar – sobald es wieder erreichbar ist, werden alle fehlenden Daten nachgetragen%s."
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "%s von %s Mbit/s konfiguriert"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* Hinweis: Die Raten sind Mittelwerte der letzten %d s. Sie werden anhand der eigenen Zeitbasis des trafficchartd-Dienstes gemessen (Bytes je Anwendung, Gerät und Ziel aus der nativen Conntrack-Netlink-Tabelle, Anwendungsnamen aus der nativen DPI-/DNS-/SNI-Erkennung von Traffic Chart). Die Verbindungsrate stammt aus den zum selben Zeitpunkt ausgelesenen tc-qdisc-Zählern. „Nicht zugeordnet“ bezeichnet den vom Shaper übertragenen, aber von Conntrack nicht gezählten Verkehr (nach Abzug des Link-Layer-Headers), z. B. Verkehr zu Routerdiensten, verworfene eingehende Pakete und Multicast."
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1 Stunde (Standard)"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15 Minuten"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24 Stunden"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5 Min."
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5 Minuten"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "Anzahl der 5-Minuten-Intervalle"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "Länge eines 5-Minuten-Intervalls"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "Gespeicherte 5-Minuten-Intervalle"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6 Stunden"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "Während 95 % der Zeit lag die Rate bei oder unter diesem Wert (zeitgewichtet)"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "95. Perzentil"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "Ein Wert zwischen 0 und 1 (z. B. 0,6)."
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "Ein Wert größer als 0 und kleiner als 1 (z. B. 0,25)."
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "Neustart, sobald ein Prozess diesen Wert in MB über seinem Startverbrauch liegt. Gilt je Prozess. Standard: 48. Niedriger = häufigere Neustarts; höher = mehr Speicherverbrauch möglich."
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "Ein Neustart der nativen DNS-/TLS-/DPI-Erfassung verliert keinen kumulierten Verkehr; Zuordnungen werden neu geladen und Anwendungsnamen werden erneut aufgelöst, sobald Verbindungen wieder gesehen werden. Beim Neustart des Aggregators beginnen die Gesamtsummen neu; der Verlauf bleibt erhalten."
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "Mindestanteil einer Router-Anwendung am gesamten Router-WAN-Volumen, um zugeordnet zu werden. Filtert Hintergrundverkehr. Standard: 0,25 (25 %)."
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "Eine Aktualisierung der Dienstdatenbank wird bereits überwacht."
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "Zeitlimit für den Zugriff"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "Zugriffszeitlimit"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "Kumulierte Abdeckung: %s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "aktive Verbindungen"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "Speicherort hinzufügen"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "Zusätzliche DNS-Resolver"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "Alle %d passenden Tage (Durchschnitt/Summe)"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "Alle Einträge"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "alle außer den unten aufgeführten Infrastruktur-Ports"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "Anwendung"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "Anwendung"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "Anwendungsnamen"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "Anwendungsnamen können SNI und die V2Fly-Datenbank auch dann nutzen, wenn die DNS-Aufzeichnung deaktiviert ist. Bei einer gemeinsam genutzten CDN-IP mit mehreren aktiven Namen für einen Client ist exakte SNI oder eine andere verbindungsspezifische DPI-Beobachtung nötig, um Verbindungen zu unterscheiden."
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "Anwendungen"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "Anwendungen, die einzeln gespeichert werden; weitere werden unter „(Sonstige)“ zusammengefasst. Standard: 400."
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "Zuordnungszeitraum"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "Zuordnungszeitraum"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "Automatisch"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "Automatisch wählt NSS-Hardware-Offload, wenn das Gerät nssifb vorhanden und das Modul nss_ifb geladen ist; andernfalls wird der generische Ausleser verwendet."
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "Automatische Aktualisierung der Dienstliste"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "Durchschnitt"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "Durchschnitt pro Stunde"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "Durchschnittliche Rate nach Wochentag und Stunde"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "Durchschnittliche Rate je Spalte (%s), %s – %s."
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "Zurück zu %s"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "Zurück zur Heatmap"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "Zurück zur Live-Ansicht"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "Zurück zur Live-Ansicht"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "Zurück zu diesem Eintrag"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "Rückstand"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "Beides"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "Beide Puffer müssen mindestens diese Bytezahl enthalten, bevor eine Zuordnung versucht wird. Verhindert Fehlzuordnungen kleiner Hintergrundverbindungen. Standard: 262144 (256 KiB)."
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "Schwellwert für Bulk-Verkehr (Bytes)"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "Aktivste Verbindungen (geglättete Rate, Top 25)"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "Aktivstes Zeitfenster: %s um %s:00 Uhr mit einem Durchschnitt von %s."
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "Zusätzliche Bytes pro Paket, die der Shaper gegenüber Conntrack zählt („Nicht zugeordnet“). „auto“ misst den Wert; feste Werte: 14 Ethernet, 18 VLAN, 22 PPPoE, 26 PPPoE+VLAN, 0 = keine Korrektur."
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "Änderung der durchschnittlichen Rate gegenüber dem vorherigen Zeitraum gleicher Länge"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "Geändert: "
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "Alle kumulierten Summen und den Verlauf löschen? Dies kann hier nicht rückgängig gemacht werden. Bereits an einem Speicherort abgelegte Intervalle bleiben erhalten."
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "Verlauf löschen"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "Klicke auf einen Namen, um direkt dorthin zu wechseln, oder verwende die kleinen Links rechts."
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "für Details klicken"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "Für Details klicken"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "Klicken, um die verknüpften Details unter „Volumen“ zu öffnen"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "Zum Ein- oder Ausblenden klicken"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "Pfad schließen"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "Kommagetrennte Schnittstellen, auf denen DNS-Pakete und/oder TLS-ClientHello-SNI beobachtet werden. Meist br-lan, zum Beispiel br-lan,br-guest. Jede konfigurierte Schnittstelle wird direkt über einen eigenen Linux-Paket-Socket erfasst. Dies steuert auch die SNI-Erfassung für native Anwendungsnamen, wenn die Aufzeichnung von DNS-Namen deaktiviert ist. Möglichst keine sich überlappenden Bridge- und Mitgliedsschnittstellen angeben. Mit lo werden zusätzlich DNS-/SNI-Abfragen von Diensten auf dem Router selbst erfasst."
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "Vergleichen"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "Aus den gespeicherten Intervallen (je %s) berechnet; kurze Verkehrsspitzen innerhalb eines Intervalls werden dadurch gemittelt."
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "Aus den gespeicherten Intervallen (je %s) berechnet. Die aktivsten Einträge jedes Intervalls bleiben erhalten, der Rest wird unter „(Sonstige)“ summiert. Klicke auf eine Zeile für Details."
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "Keine konfigurierte SQM-Bandbreite gefunden"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "Der Verlauf konnte nicht gelöscht werden: "
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "Der Aktualisierungsstatus konnte nicht gelesen werden: "
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "Der Aktualisierungsstatus konnte nicht gelesen werden; neuer Versuch: "
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "Täglich"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "Anzahl der Tagesintervalle"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "Gespeicherte Tagesintervalle"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "Dunkelste Zelle = %s; leere Zellen enthalten keine gespeicherten Daten. Die Zeiten entsprechen deiner lokalen Zeitzone."
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "Gestrichelte Linie: derselbe Zeitraum direkt vor dem angezeigten Zeitraum"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "Daten"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "Tag:"
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "Tage"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "Standard: 288 × 300 s = 24 Std."
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "Ziel"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "Ziele"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "Einzeln gespeicherte Ziele; inaktive Ziele werden zuerst unter „(Sonstige)“ zusammengefasst, danach die am längsten nicht aktualisierten Einträge, falls die Tabelle voll bleibt. Minimum: 20. Standard: 512."
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "Detaillierte Kurzinfos"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "Resolver über DHCP erkennen"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "Gerät"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "Geräte"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "Geräte und Ziele mit den höchsten Aktivitätswerten einzeln anzeigen; alle übrigen als „(Sonstige)“ zusammenfassen. 0 = alle. Standard: 40."
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "Deaktivieren, um den Aggregator vollständig anzuhalten."
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "Schnittstellen für DNS-/SNI-Erfassung"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "DNS-Antworten werden so lange nach Ablauf ihrer TTL aufbewahrt und nur verwendet, wenn keine aktuelle Antwort vorliegt. Nötig, um Verbindungen zu benennen, die länger als die TTL bestehen (Internetradio, IRC, Push, QUIC) oder beim Neustart des Dienstes bereits liefen. 0 = aus. Standard: 48."
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS-Domänennamen"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "DoH-/DoT-Nutzdaten werden nicht entschlüsselt. QUIC-/HTTP3-Anwendungsnamen werden nativ erkannt, wenn ein authentifiziertes QUIC-Initial verfügbar ist; andernfalls kann eine DNS-Beobachtung nötig sein."
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "Download"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "Die aktuelle Version von v2fly/domain-list-community jetzt herunterladen und in den RAM-Cache /tmp/trafficchart-db kompilieren. Die Live-DNS-Überwachung verwendet weiter die vorherige Liste, bis die neue Datei vollständig ist."
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "Download-Shaper"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "Download-Shaper"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "Die aktuelle v2fly-domain-list-community-Datenbank herunterladen und die lokale Dienstzuordnung neu aufbauen. Die Datenbank liegt als RAM-Cache in /tmp/trafficchart-db und wird nach jedem Neustart erneut heruntergeladen. Sind periodische Aktualisierungen deaktiviert, wird ein fehlender Cache beim Start trotzdem einmalig heruntergeladen."
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "Drops"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "Drops sind bei ausgelastetem codel normales Verhalten. „Limit-Treffer“ > 0 bedeutet, dass das Warteschlangenlimit überschritten wurde (das Limit ist für die Verbindungsgeschwindigkeit zu niedrig)."
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "Jede Schnittstelle muss 1–15 Zeichen lang sein und darf A–Z, 0–9, Punkt, Unterstrich oder Bindestrich enthalten. Schnittstellen durch Kommas trennen."
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN-Markierungen"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN-Markierungen"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "Leer = automatische Erkennung (ifb-/NSS-Umleitung oder Gerät der Standardroute). Zum Überschreiben Geräte (z. B. eth1 pppoe-wan) oder logische Schnittstellen (wan) durch Leerzeichen getrennt angeben."
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "Speicherschutz aktivieren"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "Gib einen Pfad ein."
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "Gib für %s eine ganze Zahl ein."
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "Gib für %s eine ganze Zahl zwischen %d und %d ein."
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "Gib für %s eine ganze Zahl von mindestens %d ein."
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "Gib eine ganze Anzahl von Tagen ein (mindestens 1)."
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "Gib eine ganze Zahl von Stunden zwischen 0 und 720 ein."
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "Gib pro Zeile einen Pfad ein."
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "Einträge für %s"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "Einträge: "
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "Eintrag"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "FEHLER: "
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "Fehler: %s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Fehler: Keine Daten empfangen. Läuft der Traffic-Chart-Dienst (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Fehler: Keine Antwort vom Traffic-Chart-RPC. Läuft der Traffic-Chart-Dienst (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "CSV exportieren"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "JSON exportieren"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "Aktuelle Daten als CSV exportieren"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "Aktuelle Daten als JSON exportieren"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "Den angezeigten Verlaufszeitraum (alle Intervalle, Anwendungen, Geräte und Ziele) als CSV exportieren"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "Den angezeigten Verlaufszeitraum (alle Intervalle, Anwendungen, Geräte und Ziele) als JSON exportieren"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "Die Volumentabelle des angezeigten Zeitraums als CSV exportieren"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "Die Volumentabelle des angezeigten Zeitraums als JSON exportieren"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "Filter insgesamt (%d)"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "Filtern …"
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "Feineinstellungen für die Zuordnung. Die Standardwerte passen für typische Stream-Proxys. Nur bei aktivierter Router-Proxy-Zuordnung relevant."
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "Verbindungen"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "Von"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "Allgemein"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "Generisch (cake / htb+fq_codel / andere qdisc)"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "Heatmap"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "Heatmap für diesen Eintrag"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "Höchster Intervall-Durchschnitt im Zeitraum"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "Größter bei einer Messung beobachteter Warteschlangenrückstand; in Klammern die Zeit, die der Shaper bei der eingestellten Rate zum Leeren benötigt"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "Verlauf"
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "Verlauf"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "Verlauf und dauerhafte Speicherung"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "Der Verlauf konnte nicht geladen werden (Anfrage an den Aggregator fehlgeschlagen). Automatischer neuer Versuch."
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "Speicherorte für Verlaufsdaten"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "Details in Verlaufs-Kurzinfos"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "Stündlich"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "Anzahl der Stundenintervalle"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "Gespeicherte Stundenintervalle"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "Der Stundenverlauf reicht nicht bis zum Beginn des ausgewählten Zeitraums zurück."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "Stündliche Messwerte für diesen Tag: %d"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "Legt fest, wie oft die v2fly-Liste automatisch aktualisiert werden darf. Eine manuelle Aktualisierung ist jederzeit möglich. Standard: 7 Tage."
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "inkl. %s Link-Header"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "Eingehend (Download)"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "ANTEIL EINGEHEND"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "Anwendungsverkehr auf allen TCP-/UDP-Ports prüfen"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "Von der Umleitung ausgenommene Schnittstellen"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "Interner Flash unterstützt nur tägliche History. Deaktiviere für diesen Speicherort 5 min und Stündlich."
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "Anwendungsnamen nach der Zuordnung beibehalten"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "Abgelaufene DNS-Antworten behalten (Stunden)"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "Letzter Versuch: "
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "Letzter Fallback: Für entfernte Adressen, die native DPI, DNS und TLS-SNI nicht benennen konnten, wird der PTR-Eintrag (Reverse-DNS) abgefragt. Benötigt dig, drill oder nslookup. Namen werden zwischengespeichert (24 h, Fehlschläge 30 min) und ersetzt, sobald ein besserer Name bekannt ist. PTR-Namen sind oft Anbieternamen (z. B. ec2-....amazonaws.com) und werden als ihre registrierbare Domain angezeigt. Hinweis: Die abgefragten Adressen werden an deinen Resolver gesendet."
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "Letzter Monat"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "Letzte erfolgreiche Aktualisierung: "
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "Alte Warn-Schlüsselwörter"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "Limit"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "Limit-Treffer"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "Größe des Link-Headers"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "Verbindungsrate nicht verfügbar (keine tc-Zähler)"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "Live"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "Geladen: "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "Details werden geladen …"
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "Wird geladen …"
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "Wird geladen …"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "Erstellt die Tabellen für Top-Ziele, -Geräte und -Anwendungen in den Live-Kurzinfos. Benötigt CPU bei jeder Verbindungsänderung. Ohne diese Option bleiben die Kurzinfos leer; Summen und Verlauf bleiben erhalten."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "Passende Stundenmessungen: %d über %d Tag(e)"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "Max. Anwendungen"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "Max. mögliche Anwendungen"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "Max. mögliche Geräte"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "Max. Ziele"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "max. %s pro Spalte von %s"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "Maximale relative Volumenabweichung zwischen Router-Anwendung und Geräte-Puffer für eine Zuordnung (0–1). Niedriger = strenger. Standard: 0,6 (60 %)."
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "Maximale Zahl der LAN-Geräte pro Abfrage (größter Puffer zuerst). 0 = unbegrenzt. Standard: 64."
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "Maximale Zahl der Router-Anwendungen pro Abfrage (größte zuerst). 0 = unbegrenzt. Standard: 64."
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "Tatsächlicher Schnittstellendurchsatz wird gemessen …"
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "Speicherwachstumsgrenze"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "Speicherwachstumsgrenze (MB)"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "Speicherschutz"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "Mindestanzahl Bytes für die Zuordnung"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "Mindestanteil der Router-Anwendung"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "Monat"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "Nie"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "neu"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "Nein"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "Keine aktiven Verbindungen"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "keine Daten"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "keine Daten (Aggregator lief nicht)"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "Für diesen Zeitraum liegen noch keine Daten vor. Stundenintervalle werden zur vollen Stunde abgeschlossen, Tagesintervalle um Mitternacht (und beim Beenden des Dienstes)."
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "Für diesen Zeitraum sind keine Daten gespeichert."
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "Für diesen Eintrag werden keine Detaildaten gespeichert (erfordert „Details in Verlaufs-Kurzinfos“ und „Detaillierte Kurzinfos“; gilt nur für neue Intervalle)."
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "Für dieses Zeitfenster sind keine Eintragsdetails gespeichert."
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "Nach 20 Minuten wurde kein abschließender Aktualisierungsstatus empfangen. Letzter Statusfehler: "
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "Nach 20 Minuten wurde kein abschließender Aktualisierungsstatus empfangen. Die Aktualisierung läuft möglicherweise noch. Lade diese Seite neu, um den Status zu prüfen."
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "Noch kein Verlauf vorhanden – das erste Intervall wird 5 Minuten nach dem Start des Aggregators geschrieben."
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "Keine Stundenwerte für den angezeigten Zeitraum."
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "Noch keine Stundenwerte vorhanden – Stundenintervalle werden zur vollen Stunde abgeschlossen."
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "Es wurde noch kein neuer Aktualisierungsstatus angezeigt. Die Statusprüfung wird fortgesetzt; der Aktualisierer startet möglicherweise gerade oder läuft bereits."
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "kein Datenverkehr erfasst"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "Keine Warngruppen – Gruppenwarnungen deaktivieren"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "TTL / Hop-Limit normalisieren"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "Nicht zugeordnet (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "Nicht zugeordnet (Synchronisationsabweichung)"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "noch nicht"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS-Hardware-Offload"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "NSS-Hardware-Offload umgeht nftables für beschleunigte Verbindungen. Die Byte-Zähler von Conntrack laufen beim Offload weiter und werden deshalb verwendet."
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "Unverschlüsseltes DNS auf den konfigurierten LAN-Schnittstellen mit nativen Go-Paket-Sockets beobachten. Die DNS-Aufzeichnung liefert Domain-Zuordnungen je Client und V2Fly-Warngruppen."
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "nur"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "nur %d %% dieses Zeitraums sind gespeichert"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "Nur die ersten %d Treffer werden angezeigt."
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "Wird nur verwendet, wenn das obige Feld leer ist: Ports, die nie als „Router bedient dieses Gerät“ zählen (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI …)."
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "Unter „Volumen“ öffnen"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "Zum Aktivieren die Einstellungen öffnen"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "Optionale Übereinstimmungen mit Anwendungsnamen. Einfache Begriffe werden an beliebiger Stelle ohne Beachtung der Groß-/Kleinschreibung gefunden. * steht für beliebigen Text, ? für ein einzelnes Zeichen. Mehrere Begriffe können durch Leerzeichen oder Kommas getrennt werden. V2Fly-Gruppenwarnungen werden oben konfiguriert."
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "Optional erweiterte DPI-Abdeckung. Aktiviert, wird jedes TCP-/UDP-Paket an die Go-DPI-Engine gesendet, was die CPU-Last auf stark ausgelasteten Routern deutlich erhöhen kann. Standardmäßig deaktiviert: Gängige Dienst-Ports, DNS, TLS/SNI und die integrierten Signaturen für Kandidaten-Ports werden weiterhin geprüft. Nur aktivieren, wenn die Erkennung auf zufälligen oder nicht standardmäßigen Ports nötig ist und die zusätzliche CPU-Last akzeptabel ist."
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "Optionale IP-Adresse des Resolvers für PTR-Abfragen. Leer = System-Resolver."
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "Optionen des nftables-Klassifizierers nss-trafficchart.qos (werden von der Grafik nicht verwendet). DNS-Umleitung und TTL-Umschreibung sind standardmäßig deaktiviert. SQM nach Änderungen neu starten."
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "Sonstige (%d Anwendungen)"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "Sonstige (%d Ziele)"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "Sonstige (%d Geräte)"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "Sonstige (%d)"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "Ausgehend (Upload)"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "ANTEIL AUSGEHEND"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "Pakete"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "Pfad"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "Spitze"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "Maximaler Rückstand"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "maximaler Rückstand %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "Die Prozentwerte beziehen sich auf die konfigurierte SQM-Rate."
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "Dauerhafte Speicherung ist deaktiviert: Der Verlauf wird nur im RAM gehalten und geht beim Neustart verloren. Lege unter Netzwerk → Traffic Chart-Einstellungen einen Speicherpfad fest."
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "Abfrageintervall"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "Abfrageintervall"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "Pornografie – Ersatzgruppe; aktualisiere die Datenbank, um verfügbare Gruppen zu laden"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "Port"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "Ports des lokalen Stream-Proxys durch Leerzeichen trennen. Darüber bereitgestellter Verkehr wird dem jeweiligen LAN-Gerät statt „Router“ zugerechnet. Leer = alle Ports außer den unten ausgeschlossenen Infrastruktur-Ports."
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "Ports in %s müssen zwischen 1 und 65535 liegen."
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "PPE-Download-Shaper am CPU-Port"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "Vorheriger Zeitraum"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "Vorheriger Zeitraum (unvollständig, %d%% Abdeckung)"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "vorheriger Zeitraum: %s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "Vorheriger Zeitraum: noch keine Daten gespeichert"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "vorheriger Zeitraum: noch keine Daten gespeichert"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "vorheriger Zeitraum: nur %d %% gespeichert (%s)"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "Conntrack wird über ubus abgefragt …"
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "Zeitraum für die Ratenmittelung"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "Zeitraum für die Ratenmittelung"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "Übernimmt die per DHCP (Option 6) und IPv6-RDNSS verteilten DNS-Server als zentrale Resolver. Deren Internet-Abfragen werden allen Clients zugeordnet."
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "Aktuelle Drop-Rate (rot) / ECN-Rate (orange), ungefähr über die letzten %d Abfragen."
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "DNS zum Router umleiten"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "Leitet DNS (Port 53, UDP/TCP) von allen Nicht-WAN-Schnittstellen zum Router-Resolver um. Betrifft auch VPNs und Clients mit eigenem Resolver; bei Bedarf über die Ausnahmen unten ausschließen."
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "Merkt sich Conntrack-Einträge, die seit der letzten Abfrage kein Byte bewegt haben, und übernimmt sie erneut ohne Dekodierung. Senkt die CPU-Last des Aggregators in einem normalen Netz, in dem die meisten Verbindungen inaktiv sind. Kostet etwas RAM je gemerkter Verbindung (höchstens 20000) und etwas mehr CPU, wenn jede Verbindung aktiv ist. Die Ergebnisse sind in beiden Fällen identisch; zum Vergleichen oder bei knappem RAM ausschalten."
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "Verbindungs-Markierungen beim SQM-Start zurücksetzen"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "Setzt die kumulierten Summen für Anwendungen, Geräte und Ziele sowie den gespeicherten Verlauf zurück, ohne den Dienst neu zu starten. Bereits an einen Speicherpfad geschriebene Intervalle bleiben erhalten."
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "Anwendungsnamen innerhalb von Traffic Chart mit der nativen Go-DPI-Engine, DNS-/SNI-Beobachtungen und der lokalen V2Fly-Domain-Datenbank auflösen. Es wird kein Netifyd-Prozess und kein Socket verwendet. Diese Funktion arbeitet auch bei deaktivierter DNS-Namensaufzeichnung weiter, solange das jeweilige Paket oder der TLS-Hostname sichtbar ist."
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "Zusätzliche, nicht per DHCP verteilte Resolver (statische Client-Einstellungen) hier eintragen. Pi-hole-/AdGuard-Resolver aus DHCP oder IPv6-RDNSS werden automatisch erkannt. Adressen durch Leerzeichen trennen; sichtbare Resolver-Abfragen werden allen Clients zugeordnet."
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "Übrige"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "Dienst neu starten"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "Neustart läuft …"
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "Startet einen Hintergrundprozess neu, wenn sein Speicherverbrauch weiter wächst. Der Schutz überwacht die trafficchartd-Prozesse (Aggregator, DNS-/TLS-Erfassung, Anwendungsnamen-Erkennung) und beendet einen davon geordnet, wenn sein Speicher seit dem Start um mehr als das unten genannte Limit gewachsen ist; das Init-System startet ihn danach neu."
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "Reverse-DNS für unbenannte Ziele"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "Reverse-DNS-Resolver"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "Schreibt Pakete mit TTL/Hop-Limit 63 oder 127 auf 64 um."
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "Infrastruktur-Ports des Routers"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "Infrastruktur-Ports des Routers"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "Zuordnung von Router-Proxy-Verkehr"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "Zuordnung von Router-Proxy-Verkehr – Schwellenwerte"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "Router-Proxy-Port(s)"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "Router-Proxy-Ports"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "Einzeln aufgeführte Zeilen"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "Gespeichert unter %s (letzter Schreibvorgang: %s%s)."
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "Zeit in Sekunden, nach der ein Zugriff auf ein Ziel abgebrochen wird (3–120). Verwende für Netzwerkfreigaben die Mount-Option „soft“."
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "Sekunden zwischen Conntrack-Durchläufen (Standard: 4; wird bei hoher Last automatisch verlängert)."
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "Sekunden zwischen zwei Schreibvorgängen auf den Speicher (mindestens 60). Bei regulärem Stoppen, Neustart oder Reboot werden immer alle Daten geschrieben."
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "Zeitraum für die Mittelung der Live-Raten (Standard: 20 s; mindestens das Doppelte des Abfrageintervalls). Kürzere Werte reagieren schneller, schwanken aber stärker. Für schnelle Anzeige: Abfrageintervall 2, Fenster 4–6."
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "Sekunden pro Intervall der feinsten Auflösung (Ansicht „24 Stunden“). Standard: 300."
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "Zeit in Sekunden, die Datenmengen im Zuordnungspuffer bleiben. Ohne passenden Geräte-Puffer innerhalb dieser Zeit wird der Verkehr „Router“ zugeordnet. Standard: 60 s."
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "Wähle einen Eintrag, um dessen Volumendetails und zugehörige Links zu öffnen."
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "Wähle eine oder mehrere Gruppen aus der installierten v2fly-Datenbank. Gehört eine Domain zu einer ausgewählten Gruppe, wird eine rote Warnung angezeigt. Wähle „Keine Warngruppen“, um diese Warnungen zu deaktivieren (dies setzt alle Gruppenauswahlen außer Kraft). Aktualisiere unten die Dienstdatenbank, um diese Liste zu erneuern."
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "Dienstdatenbank"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "Aktualisierungsintervall der Dienstliste (Tage)"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "Einstellungen für das Traffic-Chart-Go-Backend. Speichern startet den Aggregator neu (Gesamtsummen werden zurückgesetzt, der Verlauf bleibt erhalten)."
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "Shaper-Backend"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "Shaper-Drops"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "Shaper-Drops"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "Shaper-Drops (Deckkraft des Balkens = Stärke relativ zur höchsten angezeigten Spalte)"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "Anteil"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "Alle anzeigen"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "Alle %d anzeigen"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "Weniger anzeigen"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "Im Verlauf anzeigen"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "Im Live-Tab anzeigen"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "Nur diesen Eintrag anzeigen (erneut klicken: alle anzeigen)"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "Änderung der durchschnittlichen Rate gegenüber dem vorherigen Zeitraum gleicher Länge anzeigen"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "seit %s"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "seit dem Start"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "Unveränderte Verbindungen überspringen"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "Durch Leerzeichen getrennte Gerätenamen (z. B. wg0 tun0), für die DNS nicht umgeleitet wird."
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM-Klassifizierer (nss-trafficchart.qos)"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "Aktualisierung der Dienstdatenbank wird gestartet …"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "Statistik für den angezeigten Zeitraum"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "Speichert Top-Ziele, -Anwendungen und -Geräte je Verlaufsintervall für die Kurzinfos im Verlauf. Erhöht Datei- und RAM-Bedarf deutlich. Ohne diese Option (oder detaillierte Kurzinfos) wird nur die einfache Liste gespeichert. Gilt nur für neue Intervalle."
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "Summe der Top-Listen je Intervall (höchstens 5 pro Intervall); kleine Einträge können daher fehlen."
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "Tabelle"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "Zielwert"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "TCP-/UDP-Verbindungen, die bereits als WEB, P2P oder Best-Effort klassifiziert sind, werden ab dieser Conntrack-Byte-Anzahl in BULK verschoben. Standard: 300 MiB."
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "Verglichen werden durchschnittliche Raten. Ein teilweise gespeicherter Zeitraum verfälscht das Ergebnis daher nicht."
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "Die Details konnten nicht geladen werden."
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "Die Gruppenliste ist noch nicht verfügbar. Klicke unten auf „Jetzt aktualisieren“, um die v2fly-Datenbank herunterzuladen und diese Auswahlliste zu füllen."
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "Der Verlauf hält 5-Minuten-Daten (24 h), Stundenwerte (Woche/Monat) und Tageswerte (Jahr). Ohne Speicherpfad liegen die Daten nur im RAM und gehen bei Neustart verloren."
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Die letzte Aktualisierung ist fehlgeschlagen. Es werden die zuletzt geladenen Daten angezeigt, die möglicherweise veraltet sind. Automatischer neuer Versuch."
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Die letzte Aktualisierung dieses Verlaufs ist fehlgeschlagen. Es werden die zuletzt geladenen Daten angezeigt, die möglicherweise veraltet sind. Automatischer neuer Versuch."
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "Der Vergleich mit dem vorherigen Zeitraum konnte nicht vollständig aktualisiert werden; er verwendet möglicherweise ältere oder unvollständige Daten."
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "Die gemeinsame Erfassung liest auch TLS-SNI auf gängigen HTTPS-Ports, wenn Anwendungsnamen oder DNS-Namen aktiviert sind: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 sowie die TLS-Ports für Mail/IRC/MQTT 465, 587, 993, 995, 143, 6697 und 8883. DNS-TTLs werden beachtet; einer aktiven Verbindung zugeordnete Namen bleiben bestehen, bis sie geschlossen wird."
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "Der Traffic-Chart-Dienst ist in den Einstellungen deaktiviert. Daher werden keine Daten erfasst."
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "Die Aktualisierung dauert länger als 120 Sekunden. Die Statusprüfungen werden fortgesetzt; der Aktualisierer läuft möglicherweise noch."
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "Die Aktualisierung war erfolgreich, aber die Gruppenliste konnte nicht geladen werden. Lade diese Seite neu, um die Auswahlliste zu aktualisieren."
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "Dieser Speicherort ist bereits in einer anderen Zeile aufgeführt."
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "Dieser Monat"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "Damit wird nur das Datenvolumen zugeordnet. Ziele und Anwendungen pro Gerät lassen sich aus einem separaten ausgehenden Proxy-Datenstrom ohne Proxy-Metadaten nicht ableiten."
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "bis"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "Top-Anwendungen"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "Top-Ziele"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "Top-Geräte"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "Gesamt"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "gesamt"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "Gesamt %s – %s Pakete (%s)"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "Gesamt im Zeitraum"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "Gesamt: %s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "Traffic Chart ist deaktiviert."
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic-Chart-Einstellungen"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "Ordnet den eigenen WAN-Verkehr des Routers (z. B. Stream-Proxy) dem bedienten LAN-Gerät statt allgemein „Router“ zu."
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "Versuche, einen anderen Zeitraum auszuwählen: "
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "unbekannter Fehler"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "Jetzt aktualisieren"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "Upload"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "Upload-Shaper"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "Upload-Shaper"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "Nutzung im Zeitverlauf"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "Verwende /etc/trafficchart-data (interner Flash) oder Verzeichnisse unter /mnt, /media oder /tmp/mnt. Pfade werden durch Leerzeichen getrennt."
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "Verwende eine kommagetrennte Liste von Schnittstellennamen (maximal 255 Zeichen)."
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "Verwende ein Aktualisierungsintervall zwischen 1 und 3650 Tagen."
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "Verwende eine gültige IPv4- oder IPv6-Adresse."
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "Verwende eine IPv4- oder IPv6-Adresse."
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "Verwende Geräte- oder logische Schnittstellennamen, die nur A–Z, 0–9, Punkt, Unterstrich, @ und Bindestrich enthalten."
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "Für andere Geräte beobachtete Namen verwenden"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "Verwende für %s numerische Ports, getrennt durch Leerzeichen oder Kommas."
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "Verwende durch Leerzeichen getrennte Schnittstellennamen mit höchstens 15 Zeichen."
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly-Warngruppen"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "Die Werte eines einzelnen Eintrags werden aus den gespeicherten Stundenintervallen summiert. Stunden, in denen der Eintrag zu klein für eine Auflistung war, zählen als 0."
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "über"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "über Router-Dienste (Proxy, DNS, LuCI …) – LAN-Seite, nicht WAN"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "Vol."
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "Volumen"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "Volumen geteilt durch die Laufzeit des Aggregators"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "Volumentoleranz"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "Fehler in der Volumenansicht: "
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "gegenüber dem vorherigen Zeitraum"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN-Gerät"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "Warnung: In diesem Intervall wurde ein konfiguriertes Alarm-Schlüsselwort gefunden"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "Warnung: Entspricht einer konfigurierten Alarmregel"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "Woche"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "Wochen- und Monatsansicht. Standard: 744 = 31 Tage."
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "Fehlt einem Gerät ein eigener Name, wird der bei der DNS-Erfassung erkannte Name derselben Zieladresse übernommen – aber nur bei eindeutigem Namen. Mehrere Namen (z. B. bei CDNs) bleiben unzugeordnet."
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "Wenn Proxy-Verkehr des Routers einem LAN-Gerät zugeordnet wird, den tatsächlichen Anwendungsnamen in den Kurzinfo-Aufschlüsselungen beibehalten, statt ihn als „Proxy-Stream (über Router)“ zusammenzufassen. Dies betrifft nur die Kurzinfo-Details, nicht die Geräte- oder Anwendungssummen."
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "Speicherorte für den Verlauf; keine Zeile = nur RAM (bei Neustart verloren). Je Ziel 5-Minuten-, Stunden- und Tagesdaten wählen. Erlaubte Pfade: /mnt, /media, /tmp/mnt (SD/USB/Netzwerk) oder /etc/trafficchart-data (interner Flash). Für Flash nur „täglich“ empfehlen. Alle Ziele werden gespiegelt; fehlende Ziele nachgetragen. Pfade unter Einhängepunkten werden nur bei eingehängtem Datenträger genutzt. Der Router bindet keine Datenträger selbst ein."
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "Schreibintervall"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "Schreibintervall"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "Schreiben nach %s fehlgeschlagen – neuer Versuch%s."
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "Alle %d Min. auf jedes verfügbare Ziel geschrieben; währenddessen bleibt der Verlauf im RAM."
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "Jahr"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "Jahresansicht. Standard: 400 Tage."
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "Ja"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "Setzt beim Start von SQM die gesamte Conntrack-Markierung auf 0. Deaktiviere diese Option, wenn mwan3 (oder etwas anderes) Statusinformationen in den höheren Markierungsbits speichert."
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ Seit %ds keine Aktualisierung (letzter erfolgreicher Abruf: %s) – automatischer neuer Versuch …"

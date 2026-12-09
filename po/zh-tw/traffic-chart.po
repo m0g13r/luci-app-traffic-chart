@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 13:49+0000\n"
+"Language-Team: 繁體中文 (zh-tw)\n"
+"Language: zh-tw\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " 個可用的 V2Fly 群組。選擇器已重新整理。"
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "「%s」不在此期間的最大項目之列，因此這裡沒有它自己的資料系列。"
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "「%s」在此期間內未單獨列出（過小，或已合併到「(other)」中）。"
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "「auto」或位元組數（0-99）。"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f 天"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f 小時"
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "%.2f 次丟棄/秒，%.2f 次 ECN 標記/秒（%s）"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "尚有 %d 個時間桶未寫入"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "%d 個無計數器的資料流"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "%d 個小時級時間桶"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d 分鐘"
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "%d 個取樣"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s（%d 個使用中）"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s 暫時無法使用——一旦恢復，它將補上所有錯過的資料%s。"
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "已設定 %s / %s Mbit/s"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* 注意：速率是最近 %d 秒的平均值，由 trafficchartd 常駐程式依其自身時鐘測得（依應用程式、裝置和目標統計的位元組數來自原生 conntrack netlink 表，應用程式名稱來自 Traffic Chart 原生的 DPI / DNS / SNI）。連結速率來自在同一時刻讀取的 tc qdisc 計數器。「未歸屬」是指整形器承載但 conntrack 未計入的流量（已扣除連結層標頭），例如發往路由器服務的流量、被丟棄的入站封包、多點傳送。"
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1 小時（預設）"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15 分鐘"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24 小時"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5 分鐘"
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5 分鐘"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "5 分鐘時間桶數量"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "5 分鐘時間桶時長"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "保留的 5 分鐘時間桶"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6 小時"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "95% 的時間內速率不超過此值（依時間加權）"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "第 95 百分位"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "0 到 1 之間的小數（例如 0.6）。"
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "大於 0 且小於 1 的小數（例如 0.25）。"
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "當某個程序占用的記憶體比其啟動後多出這麼多 MB 時，就會被重新啟動。分別適用於每個程序。預設值：48。越低 = 重新啟動越頻繁，越高 = 重新啟動前可能占用更多記憶體。"
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "重新啟動原生 DNS/TLS/DPI 擷取不會遺失累計流量；對應表會重新載入，應用程式名稱會在再次看到流量時重新解析。重新啟動彙整器會使累計總數重新開始；歷史記錄會保留。"
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "路由器應用程式必須至少占路由器 WAN 總流量的這一比例，才能成為歸屬候選（避免背景流量被錯誤計入）。預設值：0.25（25 %）。"
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "已在監控一次服務資料庫更新。"
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "存取逾時"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "存取逾時"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "累計涵蓋率：%s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "使用中的資料流"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "新增位置"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "額外的 DNS 解析器"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "進階"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "全部 %d 個符合的日期（平均值/總和）"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "所有項目"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "除下方基礎架構連接埠以外的全部連接埠"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "應用程式"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "應用程式"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "應用程式名稱"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "即使 DNS 記錄已停用，應用程式名稱也可以使用 SNI 和 V2Fly 資料庫。對於同一用戶端有多個作用中名稱的共用 CDN IP，需要精確的 SNI 或其他針對流量的 DPI 觀察來區分連線。"
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "應用程式"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "單獨保留的應用程式數量；其餘應用程式合併彙總為「(other)」。預設值：400。"
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "歸屬視窗"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "歸屬視窗"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "自動"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "「自動」會在存在 nssifb 裝置且已載入 nss_ifb 模組時選擇 NSS 硬體卸載，否則使用通用讀取器。"
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "自動更新服務清單"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "平均值"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "每小時平均值"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "依星期幾與一天中的小時劃分的平均速率"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "每欄平均速率（%s），%s - %s。"
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "返回%s"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "返回熱力圖"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "返回即時"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "返回即時檢視"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "返回此項目"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "積壓"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "兩者"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "路由器應用程式池和裝置池都必須至少累積這麼多位元組，才會嘗試配對。可避免將微小的背景資料流錯誤歸屬。預設值：262144（256 KiB）。"
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "Bulk 閾值（位元組）"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "最繁忙的資料流（平滑速率，前 25 名）"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "最繁忙的時段：%s %s:00，平均值為 %s。"
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "整形器計入但 conntrack 不計入的每個封包的位元組數（用於「未歸屬」）。「auto」表示自動量測；或填入固定值：14 乙太網路，18 +VLAN，22 +PPPoE，26 +PPPoE+VLAN，0 = 不修正。"
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "平均速率相較於前一段等長期間的變化"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "已變更："
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "要清除所有累計總量與歷史記錄嗎？此操作無法在此復原（已儲存到儲存路徑的時間桶（如有）將予以保留）。"
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "清除歷史記錄"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "按一下名稱可跳到對應位置，也可使用右側的小連結。"
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "按一下以檢視詳細資料"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "按一下以檢視詳細資料"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "按一下以在「流量」中檢視關聯的詳細資料"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "按一下以隱藏或顯示"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "關閉路徑"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "以逗號分隔的介面，用於觀察 DNS 封包和/或 TLS ClientHello SNI。通常為 br-lan，例如 br-lan,br-guest。每個已設定的介面都由其自己的 Linux 封包通訊端直接擷取。當 DNS 名稱記錄已停用時，此設定也會控制用於原生應用程式名稱的 SNI 擷取。請盡量避免同時列出相互重疊的橋接介面與成員介面。加入 lo 還可看到路由器本身所執行服務發出的 DNS/SNI 查詢。"
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "比較"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "依據已儲存的時間桶（每個 %s）計算，因此時間桶內的短時突發會被平均掉。"
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "依據已儲存的時間桶（每個 %s）計算；每個時間桶中最繁忙的項目會被保留，其餘部分彙總為「(other)」。按一下某一列可檢視詳細資料。"
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "找不到已設定的 SQM 頻寬"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "無法清除歷史記錄："
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "無法讀取更新狀態："
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "無法讀取更新狀態；正在重試："
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "自訂"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "每日"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "每日時間桶數量"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "保留的每日時間桶"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "最深色儲存格 = %s；空白儲存格表示沒有儲存資料。時間為您的當地時間。"
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "虛線：所示期間之前的同等時長"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "日期"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "日期："
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "天"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "預設值：288 × 300 秒 = 24 小時。"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "目標"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "目標"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "單獨保留的目標數量；若資料表仍然已滿，會先將閒置目標合併到「(other)」，再合併最久未更新的項目。最小值：20。預設值：512。"
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "詳細提示"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "從 DHCP 偵測解析器"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "裝置"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "裝置"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "在即時資料中單獨列出的裝置和目標數量（最活躍的那些）；其餘部分彙總為「(other)」。0 = 全部列出。預設值：40。"
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "停用後將完全停止彙整器。"
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "DNS / SNI 擷取介面"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "DNS 回應在 TTL 到期後會再保留這麼長的時間，僅在沒有有效回應時使用。用於為存活時間超過 TTL 的連線（網路電台、IRC、推播、QUIC）或服務重新啟動時已在執行的連線命名。0 = 關閉。預設值：48。"
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS 網域名稱"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "不會解碼 DoH/DoT 負載。當有經過驗證的 QUIC Initial 可用時，會原生偵測 QUIC/HTTP3 應用程式名稱；否則可能需要 DNS 觀察。"
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "下載"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "立即下載目前的 v2fly/domain-list-community 版本，並編譯到記憶體快取 /tmp/trafficchart-db 中。在新檔案完成之前，即時 DNS 監看器會繼續使用先前的清單。"
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "下載整形器"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "下載整形器"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "下載目前的 v2fly domain-list-community 資料庫並重建本機服務查詢表。資料庫是位於 /tmp/trafficchart-db 的記憶體快取，每次重新開機後都會重新下載。即使已停用定期更新，缺少快取時仍會在啟動時下載一次。"
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "丟棄"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "在負載下丟棄封包是 codel 的正常行為。「觸及上限次數」大於 0 表示超出了佇列上限（上限相對於連結速度過小）。"
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "每個介面名稱必須為 1–15 個字元：A-Z、0-9、句點、底線或連字號；多個介面之間請以逗號分隔。"
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN 標記"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN 標記"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "留空 = 自動偵測（在核心中尋找已整形的裝置：重新導向到 ifb 的 ingress，或 NSS nsstbl；否則使用預設路由裝置）。可設定裝置名稱（例如 eth1 pppoe-wan）或邏輯介面（wan），以空格分隔，用於覆蓋自動偵測。"
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "啟用"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "啟用記憶體保護"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "請輸入路徑。"
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "請為 %s 輸入整數。"
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "請輸入 %d 到 %d 之間的整數（適用於：%s）。"
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "請輸入不小於 %d 的整數（適用於：%s）。"
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "請輸入整數天數（至少為 1）。"
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "請輸入 0 到 720 之間的整數小時數。"
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "每列輸入一個路徑。"
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "%s 的項目"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "項目："
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "項目"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "錯誤："
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "錯誤：%s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "錯誤：未收到資料。trafficchart 服務是否正在執行（/etc/init.d/trafficchart start）？"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "錯誤：trafficchart RPC 無回應。trafficchart 服務是否正在執行（/etc/init.d/trafficchart start）？"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "匯出 CSV"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "匯出 JSON"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "將目前的資料匯出為 CSV"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "將目前的資料匯出為 JSON"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "將所示歷史範圍（所有時間桶、應用程式、裝置和目標）匯出為 CSV"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "將所示歷史範圍（所有時間桶、應用程式、裝置和目標）匯出為 JSON"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "將所示期間的流量表匯出為 CSV"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "將所示期間的流量表匯出為 JSON"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "篩選合計（%d）"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "篩選..."
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "歸屬演算法的微調參數。預設值適用於典型的串流媒體代理。僅在上方啟用「路由器代理流量歸屬」時才有意義。"
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "資料流"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "從"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "一般"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "通用（cake / htb+fq_codel / 任何其他 qdisc）"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "熱力圖"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "此項目的熱力圖"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "該期間內時間桶平均值的最高值"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "輪詢時觀察到的最高瞬間佇列積壓；括號內為整形器依設定速率清空它所需的時間"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "歷史"
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "歷史記錄"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "歷史記錄與持久性儲存"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "無法載入歷史記錄（向彙整器的要求失敗）。正在自動重試。"
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "歷史記錄儲存位置"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "歷史記錄提示詳細資料"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "每小時"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "小時級時間桶數量"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "保留的小時級時間桶"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "每小時歷史資料未涵蓋所選期間的起始部分。"
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "當天的小時級取樣數：%d"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "允許自動重新整理 v2fly 清單的頻率。隨時都可以手動更新。預設值：7 天。"
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "含 %s 鏈路標頭"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "入站（下載）"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "入站占比"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "檢查所有 TCP/UDP 連接埠上的應用程式流量"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "排除在重新導向之外的介面"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "內部快閃記憶體僅支援每日歷史記錄。請為此位置停用 5 分鐘與每小時。"
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "歸屬後保留應用程式名稱"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "保留已過期的 DNS 回應（小時）"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "上次嘗試："
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "最後的備援手段：對於原生 DPI、DNS 與 TLS SNI 都無法命名的遠端位址，查詢其 PTR 記錄（反向 DNS）。需要 dig、drill 或 nslookup。名稱會被快取（24 小時，失敗 30 分鐘），並在得知更好的名稱後立即取代。PTR 名稱通常是服務供應商名稱（例如 ec2-....amazonaws.com），並以其可註冊網域顯示。注意：被查詢的位址會傳送給您的解析器。"
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "上個月"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "上次成功更新："
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "舊版警告關鍵字"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "上限"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "觸及上限次數"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "連結標頭大小"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "連結速率無法使用（無 tc 計數器）"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "即時"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "已載入 "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "正在載入詳細資料..."
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "正在載入..."
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "正在載入…"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "維護「應用程式 × 目標」「目標 × 裝置」和「裝置 × 應用程式」表，為即時檢視中的「熱門目標 / 裝置 / 應用程式」提示提供資料。每次統計資料流增量時都會耗用 CPU。停用後提示將為空白；總量和「歷史記錄」分頁不受影響。"
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "符合的小時級取樣：%d 個，橫跨 %d 天"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "最大應用程式數"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "最大候選應用程式數"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "最大候選裝置數"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "最大目標數"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "最大 %s（每欄 %s）"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "路由器應用程式與裝置池被視為相符時，兩者流量允許的最大相對差異（0 – 1）。越小 = 比對越嚴格。預設值：0.6（60 %）。"
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "每次輪詢中參與歸屬判斷的 LAN 裝置的最大數量（依池由大到小）。0 = 不限。預設值：64。"
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "每次輪詢中參與歸屬判斷的路由器應用程式的最大數量（由大到小）。0 = 不限。預設值：64。"
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "正在量測介面的實際傳輸量..."
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "記憶體成長上限"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "記憶體成長上限（MB）"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "記憶體保護"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "配對所需的最小位元組數"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "路由器應用程式的最小占比"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "月"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "從未"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "新"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "否"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "沒有使用中的資料流"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "無資料"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "無資料（彙整器未執行）"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "此範圍尚無資料——小時級時間桶在整點關閉，每日時間桶在午夜關閉（服務停止時也會關閉）。"
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "此期間沒有儲存資料。"
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "此項目沒有儲存詳細資料（需要啟用「歷史記錄提示詳細資料」和「詳細提示」；僅適用於新的時間桶）。"
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "此時段沒有儲存項目詳細資料。"
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "20 分鐘後仍未收到最終更新狀態。最後一次狀態錯誤："
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "20 分鐘後仍未收到最終更新狀態。更新程式可能仍在執行；請重新載入此頁面以檢查其狀態。"
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "尚無歷史記錄——第一個時間桶會在彙整器啟動 5 分鐘後寫入。"
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "所示期間沒有小時級資料。"
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "尚無小時級資料——小時級時間桶在整點關閉。"
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "尚未出現新的更新狀態。將繼續檢查狀態；更新程式可能正在啟動或已在執行。"
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "未記錄到流量"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "無警告群組——停用群組警告"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "正規化 TTL / 躍點限制"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "未歸屬 (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "未歸屬（同步抖動）"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "尚未"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS 硬體卸載"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "NSS 硬體卸載會讓被加速的資料流繞過 nftables；而 conntrack 的位元組計數器在卸載狀態下仍會持續增加，因此這裡使用它們。"
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "使用原生 Go 封包通訊端觀察已設定 LAN 介面上的明文 DNS。DNS 記錄提供依用戶端的網域對應與 V2Fly 警告群組。"
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "僅"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "此期間僅儲存了 %d %%"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "僅列出前 %d 個符合項目。"
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "僅在上方欄位為空白時使用：永遠不會被視為「路由器正在為此裝置提供服務」的連接埠（SSH、DNS、DHCP、NTP、DoT、mDNS、LuCI 等）。"
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "在「流量」中開啟"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "開啟設定以啟用"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "選填的應用程式名稱比對規則。一般詞語可在任意位置比對（不分大小寫）；以 * 代表任意文字，以 ? 代表單一字元。多個詞語可用空格或逗號分隔。V2Fly 群組警告在上方設定。"
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "選用的擴充 DPI 涵蓋範圍。啟用後，每個 TCP/UDP 封包都會傳送到 Go DPI 引擎，在繁忙的路由器上可能大幅增加 CPU 使用量。預設為停用：常見服務連接埠、DNS、TLS/SNI 以及內建的候選連接埠特徵仍會被檢查。僅在需要偵測隨機或非標準連接埠且能接受額外 CPU 負載時才啟用。"
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "用於 PTR 查詢之解析器的選用 IP 位址。留空 = 系統解析器。"
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "nss-trafficchart.qos nftables 分類器的選項（圖表不使用）。DNS 重新導向與 TTL 改寫預設為關閉。變更後請重新啟動 SQM。"
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "其他（%d 個應用程式）"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "其他（%d 個目標）"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "其他（%d 個裝置）"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "其他（%d）"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "出站（上傳）"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "出站占比"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "封包"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "路徑"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "峰值"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "峰值積壓"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "峰值積壓 %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "百分比以所設定的 SQM 速率為基準。"
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "持久性儲存已關閉：歷史記錄僅保存在記憶體中，重新啟動後會遺失。請在「網路 - Traffic Chart 設定」中設定儲存路徑。"
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "輪詢間隔"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "輪詢間隔"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "色情內容——備用項目；請更新資料庫以載入可用群組"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "連接埠"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "執行在路由器本機上的串流媒體代理的連接埠，以空格分隔。透過這些連接埠提供給 LAN 裝置的流量將計入該裝置，而不是顯示為籠統的「路由器」流量。留空則使用除下方基礎架構連接埠以外的所有連接埠。"
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "%s 中的連接埠必須介於 1 到 65535 之間。"
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "CPU 連接埠 PPE 下載整形器"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "上一期間"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "上一期間（部分，涵蓋率 %d%%）"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "上一期間：%s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "上一期間：尚無儲存資料"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "上一期間：尚無儲存資料"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "上一期間：僅儲存了 %d %%（%s）"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "正在透過 ubus 查詢 conntrack..."
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "速率平均視窗"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "速率平均視窗"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "讀取路由器分發給用戶端的 DNS 伺服器（DHCP 選項 6、IPv6 RDNSS），並將它們視為中央解析器：它們對網際網路的查詢會用於所有用戶端。當用戶端在交換器內部與解析器通訊時需要啟用。"
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "近期丟棄率（紅色）/ ECN 標記率（琥珀色），大致為最近 %d 次輪詢。"
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "將 DNS 重新導向到路由器"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "將來自所有非 WAN 介面的 DNS（53 連接埠，UDP 和 TCP）重新導向到路由器自身的解析器。這也會影響 VPN 介面以及使用自有解析器的用戶端——如不希望如此，請使用下方的排除清單。"
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "記住自上次輪詢以來沒有傳輸過任何位元組的 conntrack 項目，並在不解碼的情況下再次接受它們。在大多數連線處於閒置狀態的一般網路中，可降低彙整器的 CPU 負載。每個被記住的連線會佔用一些記憶體（最多 20000 個），若所有連線都很活躍則會多用一點 CPU。兩種情況下結果完全相同；若要比較或記憶體吃緊，請將其關閉。"
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "SQM 啟動時重設連線標記"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "重設應用程式/裝置/目標的累計總量及已儲存的歷史記錄，無需重新啟動服務。已寫入儲存路徑的時間桶（如已設定）將予以保留。"
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "在 Traffic Chart 內部使用原生 Go DPI 引擎、DNS/SNI 觀察與本機 V2Fly 網域資料庫來解析應用程式名稱。不使用 Netifyd 程序或通訊端。即使下方的 DNS 網域名稱記錄已停用，只要相關封包或 TLS 主機名稱可見，此功能也能運作。"
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "未透過 DHCP 公告的解析器（用戶端的靜態設定）。透過 DHCP 選項 6 或 IPv6 RDNSS 分發的 Pi-hole / AdGuard 解析器會被自動發現。位址以空格分隔；當用戶端在交換器內部與它們通訊、因此擷取介面上只能看到解析器自身對網際網路的查詢時使用：這些回應隨後會計入每個用戶端。"
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "其餘"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "重新啟動服務"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "正在重新啟動..."
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "當背景程序的記憶體用量持續增長時將其重新啟動。此防護會監看 trafficchartd 程序（彙整器、DNS/TLS 擷取、應用程式名稱讀取器），並在某個程序自啟動以來記憶體增長超過下方限制時將其正常結束；之後由 init 系統重新啟動它。"
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "未命名目的地的反向 DNS"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "反向 DNS 解析器"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "將 TTL/躍點限制為 63 或 127 的封包改寫為 64。"
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "路由器基礎架構連接埠"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "路由器基礎架構連接埠"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "路由器代理流量歸屬"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "路由器代理流量歸屬——閾值"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "路由器代理連接埠"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "路由器代理連接埠"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "單獨列出的列數"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "已儲存到 %s（上次寫入：%s%s）。"
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "對某個目標的存取在被放棄之前最多可耗費的秒數（3-120）。對於網路共用，請使用「soft」掛載選項。"
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "兩次 conntrack 掃描之間的秒數（預設 4；負載較高時會自動拉長）。"
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "兩次寫入儲存空間之間的秒數（最小 60）。正常停止、重新啟動或重新開機時一律會寫入全部資料。"
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "即時速率取平均所用的秒數（預設 20，最小為 2 × 輪詢間隔）。越短 = 顯示對負載變化的跟隨越快，但抖動也越大。若要最快的顯示效果，請使用輪詢間隔 2 與 4-6 的視窗。"
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "最高解析度（24 小時檢視）下每個時間桶的秒數。預設值：300。"
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "秒：累計的位元組在配對池中保留的時長。在此視窗內未找到相符裝置池的路由器 WAN 位元組將保留在「路由器」裝置上。預設值：60 秒。"
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "選擇一個項目以開啟其整體「流量」詳細資料與相關連結。"
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "從已安裝的 v2fly 資料庫中選擇一個或多個群組。當網域屬於任一所選群組時，會顯示紅色警告。選擇「無警告群組」可停用這些警告（它會覆蓋所有群組選擇）。請更新下方的服務資料庫以重新整理此清單。"
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "服務資料庫"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "服務清單重新整理間隔（天）"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "設定"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "Traffic Chart Go 後端的設定。儲存會重新啟動彙整器（累計總數會重設，歷史記錄會保留）。"
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "整形器後端"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "整形器丟棄"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "整形器丟棄"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "整形器丟棄（色條不透明度 = 相對於所示最嚴重一欄的強度）"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "占比"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "顯示全部"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "顯示全部 %d 項"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "顯示較少"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "在歷史記錄中顯示"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "在「即時」分頁中顯示"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "僅顯示此項目（再按一次：顯示全部）"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "顯示平均速率相較於前一段等長期間的變化"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "自 %s 起"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "自啟動以來"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "略過無變化的連線"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "以空格分隔的裝置名稱（例如 wg0 tun0），這些裝置的 DNS 不會被更動。"
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM 分類器（nss-trafficchart.qos）"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "正在啟動服務資料庫更新…"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "所示期間的統計資訊"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "為每個歷史時間桶儲存每個應用程式的熱門目標、每台裝置的熱門應用程式以及每個目標的熱門裝置，使歷史記錄提示與即時提示顯示相同的內容。這會使歷史檔案及其記憶體鏡像增大數倍；停用它（或停用詳細提示）後，歷史記錄提示將只顯示同一維度的簡單清單。僅適用於新的時間桶。"
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "各時間桶排行榜的總和（每個時間桶最多 5 項），因此較小的項目可能遺漏。"
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "表格"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "target"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "已被歸類為 WEB、P2P 或 best-effort 的 TCP/UDP 資料流在 conntrack 位元組數達到該值後會被移入 BULK。預設值：300 MiB。"
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "該變化比較的是平均速率，因此僅部分儲存的期間不會使其失真。"
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "無法載入詳細資料。"
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "群組清單尚無法使用。請執行下方的「立即更新」以下載 v2fly 資料庫並填入此選擇器。"
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "「歷史記錄」分頁保留 5 分鐘時間桶（24 小時）、小時級時間桶（週、月）和每日時間桶（年）。如果沒有儲存路徑，它們只存在於記憶體中，重新開機後會遺失。"
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "上次重新整理失敗——顯示的是最近一次載入的資料，可能已過時。正在自動重試。"
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "此歷史記錄上次重新整理失敗——顯示的是最近一次載入的資料，可能已過時。正在自動重試。"
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "上一期間的比較未能完全重新整理；它可能使用了較舊或不完整的資料。"
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "當啟用應用程式名稱或 DNS 名稱時，共用擷取還會讀取常見 HTTPS 連接埠上的 TLS SNI：443、8443、9443、4443、7443、2053、2083、2087、2096，以及郵件/IRC/MQTT 的 TLS 連接埠 465、587、993、995、143、6697 與 8883。會遵循 DNS TTL；與作用中流量相符的名稱會保留到該流量關閉。"
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "Traffic Chart 服務在設定中已被停用，因此不會收集資料。"
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "更新已超過 120 秒。將繼續檢查狀態；更新程式可能仍在執行。"
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "更新成功，但無法載入群組清單。請重新載入此頁面以重新整理選擇器。"
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "此位置已在另一列中列出。"
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "本月"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "此功能用來配對流量用量；若沒有代理程式中繼資料，就無法從代理程式獨立的輸出流量還原各裝置的目的地或應用程式。"
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "至"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "熱門應用程式"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "熱門目標"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "熱門裝置"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "總計"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "總計"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "總計 %s - %s 個封包（%s）"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "該期間總計"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "總計：%s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "Traffic Chart 已停用。"
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic Chart 設定"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "嘗試將路由器自身的 WAN 流量（例如串流媒體代理）歸屬到它所服務的 LAN 裝置，而不是籠統地顯示為「路由器」。"
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "請嘗試切換到其他期間："
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "未知錯誤"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "立即更新"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "上傳"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "上傳整形器"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "上傳整形器"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "隨時間變化的用量"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "請使用 /etc/trafficchart-data（內部快閃記憶體）或 /mnt、/media、/tmp/mnt 下的目錄；多個路徑以空格分隔。"
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "請使用以逗號分隔的介面名稱清單（最多 255 個字元）。"
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "請使用 1 到 3650 天之間的重新整理間隔。"
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "請使用有效的 IPv4 或 IPv6 位址。"
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "請使用 IPv4 或 IPv6 位址。"
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "請使用僅包含 A-Z、0-9、句點、底線、@ 和連字號的裝置名稱或邏輯介面名稱。"
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "使用為其他裝置見到過的名稱"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "請為 %s 使用以空格或逗號分隔的數字連接埠。"
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "請使用以空格分隔、每個不超過 15 個字元的介面名稱。"
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly 警告群組"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "單一項目的數值由已儲存的小時級時間桶累加得出；該項目過小而未被列出的小時以 0 計算。"
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "經由"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "經由路由器服務（代理、DNS、LuCI 等）——LAN 端，而非 WAN"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "流量"
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "流量"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "流量除以彙整器的執行時間"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "流量容差"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "流量檢視錯誤："
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "與上一期間相比"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN 裝置"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "警告：在此時間桶中發現了已設定的警示關鍵字"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "警告：符合已設定的警示規則"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "週"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "週檢視與月檢視。預設值：744 = 31 天。"
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "當裝置本身沒有任何已知資訊時，採用 DNS 擷取為同一目標位址見到過的名稱——前提是該位址恰好只對應一個名稱。當裝置在交換器內部與中央解析器（Pi-hole）通訊、而只能看到解析器自身的查詢時，可藉此顯示名稱。對應多個名稱的共用 CDN 位址將維持未命名。"
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "當路由器代理流量被歸屬到某台 LAN 裝置時，在提示的明細中保留真實的應用程式標籤，而不是將其歸併為「Proxy-Stream (via Router)」。這僅影響提示中的明細，不影響裝置/應用程式的總量。"
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "重新開機後儲存並重新載入歷史記錄的位置；沒有任何列 = 僅記憶體。可為每個位置選擇寫入哪些解析度：5 分鐘（24 小時檢視）、每小時（週 / 月）和每日（年，以及連結標頭校準資料）。路徑：/mnt/...、/media/...、/tmp/mnt/...（SD 卡、USB、網路共用）或 /etc/trafficchart-data（內部快閃記憶體，自動建立）。快閃記憶體提示：在該位置僅勾選「每日」（約每天寫入一次）；5 分鐘 / 每小時的資料每個寫入間隔寫入一次。所有可用位置都會被寫入（鏡像）；缺少的位置在恢復後會補寫。位於掛載點（已掛載或在 fstab 中列出）之下的位置，僅在該掛載點已掛載時才會使用。路由器本身不會掛載任何內容。"
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "寫入間隔"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "寫入間隔"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "寫入 %s 失敗——正在重試%s。"
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "每 %d 分鐘寫入每個可用目標一次；在此期間歷史記錄保留在記憶體中。"
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "年"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "年檢視。預設值：400 天。"
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "是"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "SQM 啟動時將整個 conntrack 標記清零。如果 mwan3（或其他程式）在標記的高位元中保存狀態，請將其關閉。"
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ 已有 %d 秒沒有更新（上次成功讀取：%s）——正在自動重試..."

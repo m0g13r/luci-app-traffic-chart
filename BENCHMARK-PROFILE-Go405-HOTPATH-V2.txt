@@ -1,0 +1,23 @@
+File: traffic.test
+Type: cpu
+Time: Dec 3, 2026 at 8:49am (UTC)
+Duration: 3.82s, Total samples = 3.64s (95.37%)
+Showing nodes accounting for 3.52s, 96.70% of 3.64s total
+Dropped 28 nodes (cum <= 0.02s)
+Showing top 15 nodes out of 26
+      flat  flat%   sum%        cum   cum%
+     0.87s 23.90% 23.90%      3.16s 86.81%  traffic-chart-go/internal/traffic.(*nativeDPIReader).processPacket
+     0.62s 17.03% 40.93%      0.62s 17.03%  runtime.duffcopy
+     0.47s 12.91% 53.85%      0.47s 12.91%  aeshashbody
+     0.39s 10.71% 64.56%      1.22s 33.52%  runtime.mapaccess1
+     0.26s  7.14% 71.70%      0.58s 15.93%  traffic-chart-go/internal/traffic.nativeDPIDetectionFlowKey
+     0.19s  5.22% 76.92%      0.20s  5.49%  net/netip.Addr.Compare
+     0.19s  5.22% 82.14%      0.39s 10.71%  traffic-chart-go/internal/traffic.compareNativeDPIEndpoints
+     0.17s  4.67% 86.81%      0.17s  4.67%  memeqbody
+     0.11s  3.02% 89.84%      0.29s  7.97%  type:.eq.traffic-chart-go/internal/traffic.nativeDPIFlowKey
+     0.05s  1.37% 91.21%      0.05s  1.37%  runtime.memhash
+     0.05s  1.37% 92.58%      0.05s  1.37%  traffic-chart-go/internal/traffic.isSMBApplication (inline)
+     0.04s  1.10% 93.68%      1.26s 34.62%  traffic-chart-go/internal/traffic.(*nativeDPIReader).detectionFlowState
+     0.04s  1.10% 94.78%      3.59s 98.63%  traffic-chart-go/internal/traffic.benchmarkCompletedDPIFlows
+     0.04s  1.10% 95.88%      0.04s  1.10%  traffic-chart-go/internal/traffic.protocolName (inline)
+     0.03s  0.82% 96.70%      0.03s  0.82%  runtime.add (inline)

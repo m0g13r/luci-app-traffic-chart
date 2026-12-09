@@ -1,0 +1,126 @@
+#!/bin/sh /etc/rc.common
+# SPDX-License-Identifier: GPL-2.0-or-later
+# /etc/init.d/trafficchart
+#
+# Settings: /etc/config/trafficchart (section "global") are interpreted by
+# trafficchartd (Go); this script retains only the native rc.common/procd lifecycle.
+# A "uci commit trafficchart" restarts the service (reload trigger below), so changes apply at
+# once. Restarting resets the cumulative totals, the history survives.
+
+START=99
+STOP=10
+USE_PROCD=1
+
+# The native packet-capture BPF filter (several hundred port checks) is charged
+# against net.core.optmem_max. On 32-bit targets the kernel default is 10240
+# bytes, too small: SO_ATTACH_FILTER then fails with ENOMEM and trafficchartd
+# falls back to the IP-only filter, which hands EVERY packet to userspace
+# (roughly double CPU load). Raise the limit before the daemon starts; never lower it.
+TRAFFICCHART_OPTMEM_MIN=65536
+
+trafficchart_ensure_optmem() {
+    local cur
+    cur=$(cat /proc/sys/net/core/optmem_max 2>/dev/null) || return 0
+    case "$cur" in ''|*[!0-9]*) return 0 ;; esac
+    [ "$cur" -ge "$TRAFFICCHART_OPTMEM_MIN" ] && return 0
+    if echo "$TRAFFICCHART_OPTMEM_MIN" > /proc/sys/net/core/optmem_max 2>/dev/null; then
+        logger -t trafficchart "raised net.core.optmem_max from $cur to $TRAFFICCHART_OPTMEM_MIN (needed for the packet filter)"
+    else
+        logger -t trafficchart "cannot raise net.core.optmem_max ($cur); packet filter may fall back to IP-only capture (high CPU)"
+    fi
+}
+
+start_service() {
+    local enabled apps dns_names rdns_names domain_auto_update domain_update_days service_plan
+    if [ ! -x /usr/bin/trafficchartd ]; then
+        logger -t trafficchart "Go backend /usr/bin/trafficchartd is missing; refusing to start without the Go backend"
+        return 1
+    fi
+    # Go atomically creates a missing default config, reads UCI, and prepares
+    # runtime state. rc.common consumes only the validated procd start plan.
+    service_plan=$(/usr/bin/trafficchartd service-startup) || {
+        logger -t trafficchart "Go backend startup preparation failed"
+        return 1
+    }
+    set -- $service_plan
+    [ "$#" -eq 6 ] || {
+        logger -t trafficchart "Go backend returned an invalid startup plan"
+        return 1
+    }
+    enabled=$1
+    apps=$2
+    dns_names=$3
+    rdns_names=$4
+    domain_auto_update=$5
+    domain_update_days=$6
+    [ "$enabled" = "1" ] || return 0
+
+    trafficchart_ensure_optmem
+
+    # One backend process owns conntrack aggregation and native packet capture.
+    # Capture runs as a supervised goroutine inside trafficchartd, sharing its
+    # Go runtime, process-wide memory guard, and graceful shutdown. Versioned
+    # Capture publishes typed immutable snapshots directly to the in-process
+    # aggregator. Versioned map files are legacy-compatible external exports,
+    # not an internal producer/consumer handoff.
+    procd_open_instance backend
+    procd_set_param command /usr/bin/trafficchartd
+    procd_set_param nice 10
+    procd_set_param respawn 3600 5 0
+    # SIGTERM is handled by the Go daemon: it closes partial history buckets
+    # and flushes persistent targets before exiting. Keep enough time for slow
+    # network-backed storage targets.
+    procd_set_param term_timeout 30
+    procd_set_param stdout 1
+    procd_set_param stderr 1
+    procd_close_instance
+
+    # The V2Fly database supplies both DNS/domain names and native Go app
+    # labels. Keep it available whenever either feature is enabled. Scheduled
+    # refreshes use one supervised --watch process; manual-only mode bootstraps
+    # once when the RAM cache is missing.
+    if [ "$apps" -eq 1 ] || [ "$dns_names" -eq 1 ]; then
+        umask 077
+        if mkdir -p /var/run/trafficchart 2>/dev/null && chmod 700 /var/run/trafficchart 2>/dev/null; then
+            if [ "$domain_auto_update" -eq 1 ]; then
+                procd_open_instance domain-update
+                procd_set_param command /bin/sh -c 'exec "$1" --watch "$2" >> "$3" 2>&1' sh /usr/libexec/trafficchart-domains-update "$domain_update_days" /var/run/trafficchart/domains-update.log
+                procd_set_param nice 10
+                procd_set_param respawn 3600 5 0
+                procd_close_instance
+            elif [ ! -s /tmp/trafficchart-db/domains ] || [ ! -s /tmp/trafficchart-db/groups ]; then
+                procd_open_instance domain-bootstrap
+                procd_set_param command /bin/sh -c 'exec "$1" >> "$2" 2>&1' sh /usr/libexec/trafficchart-domains-update /var/run/trafficchart/domains-update.log
+                procd_set_param nice 10
+                procd_close_instance
+            fi
+        else
+            logger -t trafficchart "domain-list updater not started: cannot prepare runtime directory"
+        fi
+    fi
+
+    # Reverse DNS (PTR) lookups for remote addresses nothing else could name.
+    if [ "$rdns_names" -eq 1 ]; then
+        procd_open_instance rdns
+        procd_set_param command /usr/bin/trafficchartd rdns
+        procd_set_param nice 10
+        procd_set_param respawn
+        procd_set_param stdout 1
+        procd_set_param stderr 1
+        procd_close_instance
+    fi
+
+}
+
+reload_service() {
+    stop
+    start
+}
+
+service_triggers() {
+    # The daemon reads its own UCI settings, the logical LAN device/prefixes,
+    # and (when enabled) dnsmasq DHCP resolver options at startup. Reload it
+    # after any of these UCI files changes so client classification and DNS
+    # attribution cannot keep using stale configuration.
+    procd_add_reload_trigger trafficchart network dhcp
+}

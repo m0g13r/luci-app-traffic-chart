@@ -1,0 +1,38 @@
+nss-trafficchart.qos is an SQM ABI adapter for the native trafficchartd backend.
+It requires Qualcomm NSS hardware support for nsstbl + nssfq_codel.
+
+Select the queue discipline "fq_codel" and this script. Only fq_codel is
+supported. Only ONE SQM instance is supported (shared nssifb / nft table).
+
+Only the low byte (0xff) of the packet/conntrack mark is used; other mark bits
+are preserved.
+
+The shell file only implements the sqm-scripts ABI entry points sqm_start() and
+sqm_stop(). Go owns WAN/PPPoE lookup, module/IFB lifecycle, nftables policy generation,
+conntrack accounting/mark reset, MTU and queue-limit calculation, and NSS SQM
+start/stop. The daemon submits its generated nftables batch to nft(8) and
+installs nsstbl/nssfq_codel with tc(8), matching the kernel-facing tools used
+by the original plugin. Link creation and state changes remain in Go via
+rtnetlink.
+
+Options in /etc/config/trafficchart (section global) or LuCI "Traffic Chart Settings":
+  option bulk_bytes '314572800'      TCP/UDP flows of class WEB/P2P/BE above this size
+                                     (default 300 MiB) become BULK
+  option reset_ct_marks '1'          zero conntrack marks on (re)start so every flow is
+                                     classified again; use 0 with mwan3
+  option dns_redirect '0'            1 = redirect DNS from all non-WAN interfaces
+  option dns_redirect_exclude 'wg0'  interfaces left out of that redirect
+  option ttl_fix '0'                 1 = rewrite TTL / hop limit 63,127 -> 64
+
+DNS redirect and TTL fix are off by default. Restart SQM after changing options.
+DNS redirect requires both the nftables FIB and REDIRECT expressions in the running
+kernel (OpenWrt packages: kmod-nft-fib and kmod-nft-nat). Install the matching
+packages for the exact running kernel build; installing only one is insufficient.
+
+Script options (SQM "Advanced" page):
+  ETARGET / ITARGET          CoDel target (default 5ms)
+  ELIMIT / ILIMIT            queue limit in packets (default: calculated, 100ms)
+  EQDISC_OPTS / IQDISC_OPTS  extra nssfq_codel options (interval, quantum, flows)
+
+NSS uses a shared nssifb interface and nftables table; multi-WAN/multiple SQM
+instances are not supported by this plugin.

@@ -1,0 +1,10 @@
+# Conntrack byte/packet counters must exist from the very first packet of a flow. A flow created while accounting is
+# off never gets counters, and its traffic can only show up as "Not attributed (N/C) - flows w/o counters" in the
+# traffic chart (long-lived connections such as push/keep-alive on tcp/5228 stay that way for days).
+# Applied early at boot, before the network comes up.
+net.netfilter.nf_conntrack_acct=1
+
+# The packet-capture BPF filter is charged against optmem_max. The 32-bit kernel default (10240) is too small, so
+# the filter attach fails with ENOMEM and capture falls back to the IP-only filter (all packets reach userspace,
+# about double CPU). The init script also raises this at service start if it is still lower.
+net.core.optmem_max=65536

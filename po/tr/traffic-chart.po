@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 13:48+0000\n"
+"Language-Team: Türkçe (tr)\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " kullanılabilir V2Fly grubu. Seçici yenilendi."
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "“%s” bu dönemin en büyük girdileri arasında olmadığından burada kendi serisi yok. "
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "“%s” bu dönemde ayrı olarak listelenmiyor (çok küçük veya “(other)” içinde birleştirilmiş)."
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "“auto” veya bir bayt sayısı (0-99)."
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f gün"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f sa"
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "%.2f düşürme/sn, %.2f ECN işareti/sn (%s)"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "Henüz yazılmamış bucket sayısı: %d"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "Sayaçsız akış sayısı: %d"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "%d saatlik bucket"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d dk"
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "%d örnek"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s (%d etkin)"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s (henüz) kullanılamıyor - geri geldiği anda kaçırdığı her şeyi alacak%s."
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "%s / %s Mbit/sn (yapılandırılan)"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* Not: Hızlar, trafficchartd arka plan programının kendi saatiyle ölçtüğü son %d sn'nin ortalamasıdır (uygulama, cihaz ve hedef başına bayt sayıları yerel conntrack netlink tablosundan, uygulama adları Traffic Chart'ın yerel DPI / DNS / SNI tespitinden alınır). Bağlantı hızı, aynı anda okunan tc qdisc sayaçlarından gelir. “Atanmamış”, shaper'ın taşıdığı ancak conntrack'in saymadığı trafiktir (bağlantı katmanı başlığı çıkarıldıktan sonra): örn. yönlendirici hizmetlerine giden trafik, düşürülen gelen paketler, çoklu yayın."
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1 saat (varsayılan)"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15 dakika"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24 saat"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5 dk"
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5 dakika"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "5 dakikalık bucket sayısı"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "5 dakikalık bucket süresi"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "Saklanan 5 dakikalık bucket'lar"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6 saat"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "Sürenin %95'inde hız bu değere eşit veya bu değerin altındaydı (zaman ağırlıklı)"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "95. yüzdelik"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "0 ile 1 arasında bir kesir (örn. 0.6)."
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "0'dan büyük ve 1'den küçük bir kesir (örn. 0.25)."
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "Bir işlem, başlangıcından sonraki kullanımından bu kadar MB fazla kullandığında yeniden başlatılır. Her işleme ayrı ayrı uygulanır. Varsayılan: 48. Daha düşük = daha sık yeniden başlatma, daha yüksek = yeniden başlatmadan önce daha fazla bellek kullanılabilir."
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "Yerel DNS/TLS/DPI yakalamasının yeniden başlatılması birikmiş trafiği kaybettirmez; eşlemeler yeniden yüklenir ve uygulama adları, akışlar yeniden görüldükçe tekrar çözümlenir. Toplayıcının yeniden başlatılması birikmiş toplamları yeniden başlatır; geçmiş korunur."
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "Bir yönlendirici uygulamasının atama adayı olabilmesi için toplam yönlendirici WAN hacminin en az bu kesrini oluşturması gerekir (arka plan trafiğinin yanlış sayılmasını önler). Varsayılan: 0.25 (%25)."
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "Bir hizmet veritabanı güncellemesi zaten izleniyor."
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "Erişim zaman aşımı"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "erişim zaman aşımı"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "Birikmiş kapsam: %s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "etkin akışlar"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "Konum ekle"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "Ek DNS çözümleyiciler"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "Gelişmiş"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "Eşleşen tüm %d gün (ortalama/toplam)"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "Tüm girdiler"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "aşağıdaki altyapı portları hariç tümü"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "Uygulama"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "Uygulama"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "Uygulama adları"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "Uygulama adları, DNS kaydı kapalı olsa bile SNI'yi ve V2Fly veritabanını kullanabilir. Bir istemci için birden çok canlı ada sahip ortak bir CDN IP'sinde bağlantıları ayırt etmek için tam SNI veya akışa özgü başka bir DPI gözlemi gerekir."
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "Uygulamalar"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "Ayrı ayrı saklanan uygulamalar; kalanlar “(other)” olarak toplanır. Varsayılan: 400."
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "Atama penceresi"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "atama penceresi"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "Otomatik"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "Otomatik, nssifb aygıtı varsa ve nss_ifb modülü yüklüyse NSS donanım yük boşaltmasını, aksi halde genel okuyucuyu seçer."
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "Otomatik hizmet listesi güncellemesi"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "Ortalama"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "Saat başına ortalama"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "Haftanın gününe ve günün saatine göre ortalama hız"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "Sütun başına ortalama hız (%s), %s - %s."
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "%s sayfasına dön"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "Isı haritasına dön"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "Canlı görünüme dön"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "Canlı görünüme dön"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "Bu girdiye dön"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "backlog"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "Her ikisi"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "Eşleştirme denenmeden önce hem yönlendirici uygulama havuzu hem de cihaz havuzu en az bu kadar bayt içermelidir. Küçük arka plan akışlarının yanlış atanmasını önler. Varsayılan: 262144 (256 KiB)."
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "Bulk eşiği (bayt)"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "En yoğun akışlar (yumuşatılmış hız, ilk 25)"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "En yoğun dilim: %s %s:00, ortalama %s."
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "Shaper'ın saydığı ancak conntrack'in saymadığı paket başına bayt sayısı (“Atanmamış” için kullanılır). “auto” bunu ölçer; veya sabit bir sayı: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = düzeltme yok."
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "Ortalama hızın, aynı uzunluktaki bir önceki döneme göre değişimi"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "Değiştirildi: "
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "Tüm birikmiş toplamlar ve geçmiş temizlensin mi? Bu işlem buradan geri alınamaz (varsa bir depolama yoluna önceden kaydedilmiş bucket'lar korunur)."
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "Geçmişi temizle"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "Bir ada tıklayarak oraya atlayın veya sağdaki küçük bağlantıları kullanın."
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "ayrıntılar için tıklayın"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "Ayrıntılar için tıklayın"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "Hacim'deki bağlantılı ayrıntılar için tıklayın"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "Gizlemek veya göstermek için tıklayın"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "Yolu kapat"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "DNS paketlerinin ve/veya TLS ClientHello SNI'nın izlendiği, virgülle ayrılmış arayüzler. Genellikle br-lan; örneğin br-lan,br-guest. Yapılandırılan her arayüz, kendi Linux paket soketi ile doğrudan yakalanır. Bu ayar, DNS adı kaydı kapalıyken yerel uygulama adları için kullanılan SNI yakalamasını da denetler. Mümkünse çakışan köprü ve üye arayüzlerini listelemeyin. Yönlendiricinin kendisinde çalışan hizmetlerin DNS/SNI sorgularını da görmek için lo ekleyin."
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "Karşılaştır"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "Saklanan bucket'lardan (her biri %s) hesaplanır; bu nedenle bir bucket içindeki kısa ani artışlar ortalamaya katılarak yumuşar."
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "Saklanan bucket'lardan (her biri %s) hesaplanır; her bucket'ın en yoğun girdileri korunur, kalanı “(other)” olarak toplanır. Ayrıntılar için bir satıra tıklayın."
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "yapılandırılmış SQM bant genişliği bulunamadı"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "Geçmiş temizlenemedi: "
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "Güncelleme durumu okunamadı: "
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "Güncelleme durumu okunamadı; yeniden deneniyor: "
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "Özel"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "Günlük"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "günlük bucket sayısı"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "Saklanan günlük bucket'lar"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "En koyu hücre = %s; boş hücrelerde saklanan veri yoktur. Saatler yerel saatinizdir."
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "Kesikli çizgi: gösterilen dönemden önceki aynı uzunlukta süre"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "Tarihler"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "Gün:"
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "gün"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "Varsayılan: 288 × 300 sn = 24 sa."
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "Hedef"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "Hedefler"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "Tek tek tutulan hedefler; tablo dolu kalırsa önce boşta olanlar “(other)” içinde birleştirilir, ardından en uzun süredir güncellenmeyen kayıtlar. En az: 20. Varsayılan: 512."
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "Ayrıntılı ipuçları"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "Çözümleyicileri DHCP'den algıla"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "Cihaz"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "Cihazlar"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "Canlı verilerde ayrı ayrı listelenen cihazlar ve hedefler (en etkin olanlar); kalanı “(other)” olarak toplanır. 0 = her şeyi listele. Varsayılan: 40."
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "Toplayıcıyı tamamen durdurmak için devre dışı bırakın."
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "DNS / SNI yakalama arayüzleri"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "DNS yanıtları TTL süresi dolduktan sonra bu kadar süre tutulur ve yalnızca güncel bir yanıt yoksa kullanılır. TTL'den uzun süren (internet radyosu, IRC, push, QUIC) veya hizmet yeniden başlatıldığında zaten çalışmakta olan bağlantıları adlandırmak için gereklidir. 0 = kapalı. Varsayılan: 48."
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS alan adları"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "DoH/DoT yükleri çözülmez. QUIC/HTTP3 uygulama adları, kimliği doğrulanmış bir QUIC Initial mevcut olduğunda yerel olarak tespit edilir; aksi halde bir DNS gözlemi gerekebilir."
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "İndirme"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "Güncel v2fly/domain-list-community sürümünü şimdi indirip /tmp/trafficchart-db RAM önbelleğine derle. Canlı DNS izleyici, yeni dosya tamamlanana kadar önceki listeyi kullanmaya devam eder."
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "indirme shaper'ı"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "İndirme shaper'ı"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "Güncel v2fly domain-list-community veritabanını indirip yerel hizmet aramasını yeniden oluşturur. Veritabanı /tmp/trafficchart-db içindeki bir RAM önbelleğidir ve her yeniden başlatmadan sonra yeniden indirilir. Periyodik güncellemeler kapalıysa eksik önbellek yine de başlangıçta bir kez indirilir."
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "düşürmeler"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "Düşürmeler, yük altında codel'in normal davranışıdır. “Sınır aşımları” > 0 ise kuyruk sınırının aşıldığı anlamına gelir (sınır, bağlantı hızı için çok küçük)."
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "Her arayüz 1–15 karakter olmalıdır: A-Z, 0-9, nokta, alt çizgi veya kısa çizgi; arayüzleri virgülle ayırın."
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN işaretleri"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN işaretleri"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "Boş = otomatik algılama (şekillendirilmiş cihazlar çekirdekte bulunur: bir ifb'ye ingress yönlendirmesi veya NSS nsstbl; aksi halde varsayılan rota cihazı). Geçersiz kılmak için cihaz adlarını (örn. eth1 pppoe-wan) veya mantıksal arayüzleri (wan) boşlukla ayırarak belirtin."
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "Etkinleştir"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "Bellek korumasını etkinleştir"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "Bir yol girin."
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "%s için bir tam sayı girin."
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "%d ile %d arasında bir tam sayı girin (%s için)."
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "En az %d olan bir tam sayı girin (%s için)."
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "Tam sayı olarak gün sayısı girin (en az 1)."
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "0 ile 720 arasında tam sayı olarak saat girin."
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "Her satıra bir yol girin."
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "%s girdileri"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "Girdiler: "
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "Girdi"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "HATA: "
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "Hata: %s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Hata: Veri alınamadı. trafficchart hizmeti çalışıyor mu (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Hata: trafficchart RPC'den yanıt yok. trafficchart hizmeti çalışıyor mu (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "CSV olarak dışa aktar"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "JSON olarak dışa aktar"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "Geçerli verileri CSV olarak dışa aktar"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "Geçerli verileri JSON olarak dışa aktar"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "Gösterilen geçmiş aralığını (tüm bucket'lar, uygulamalar, cihazlar ve hedefler) CSV olarak dışa aktar"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "Gösterilen geçmiş aralığını (tüm bucket'lar, uygulamalar, cihazlar ve hedefler) JSON olarak dışa aktar"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "Gösterilen dönemin hacim tablosunu CSV olarak dışa aktar"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "Gösterilen dönemin hacim tablosunu JSON olarak dışa aktar"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "Filtre toplamı (%d)"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "Filtrele..."
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "Atama algoritması için ince ayar. Varsayılanlar tipik akış proxy'leri için iyi çalışır. Yalnızca yukarıda “Yönlendirici proxy trafiği ataması” etkinse geçerlidir."
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "Akışlar"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "Başlangıç"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "Genel"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "Genel (cake / htb+fq_codel / diğer herhangi bir qdisc)"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "Isı haritası"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "Bu girdinin ısı haritası"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "Dönemdeki en yüksek bucket ortalaması"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "Bir yoklamada görülen en yüksek anlık kuyruk backlog'u; parantez içinde shaper'ın bunu yapılandırılmış hızda boşaltması için gereken süre"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "Geç."
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "Geçmiş"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "Geçmiş ve kalıcı depolama"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "Geçmiş yüklenemedi (toplayıcıya yapılan istek başarısız oldu). Otomatik olarak yeniden deneniyor."
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "Geçmiş depolama konumları"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "Geçmiş ipucu ayrıntıları"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "Saatlik"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "saatlik bucket sayısı"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "Saklanan saatlik bucket'lar"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "Saatlik geçmiş, seçilen dönemin başlangıcına kadar uzanmıyor."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "Bu günün saatlik örnekleri: %d"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "Otomatik v2fly listesi yenilemesine ne sıklıkla izin verileceği. Elle güncelleme her zaman mümkündür. Varsayılan: 7 gün."
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "%s bağlantı başlığı dahil"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "Gelen (indirme)"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "GELEN PAYI"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "Tüm TCP/UDP bağlantı noktalarında uygulama trafiğini incele"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "Yönlendirmenin dışında tutulan arayüzler"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "Dahili flash yalnızca günlük geçmişi destekler. Bu konum için 5 dk ve Saatlik seçeneklerini kapatın."
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "Atamadan sonra uygulama adlarını koru"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "Süresi dolmuş DNS yanıtlarını tut (saat)"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "Son deneme: "
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "Son çare: Yerel DPI, DNS ve TLS SNI'nın adlandıramadığı uzak adresler için PTR kaydı (ters DNS) sorgulanır. dig, drill veya nslookup gerekir. Adlar önbelleğe alınır (24 sa, hatalar 30 dk) ve daha iyi bir ad bilindiği anda değiştirilir. PTR adları çoğunlukla sağlayıcı adlarıdır (ör. ec2-....amazonaws.com) ve kayıt edilebilir alan adları olarak gösterilir. Not: Sorgulanan adresler çözümleyicinize gönderilir."
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "Geçen ay"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "Son başarılı güncelleme: "
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "Eski uyarı anahtar sözcükleri"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "sınır"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "sınır aşımları"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "Bağlantı başlığı boyutu"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "Bağlantı hızı kullanılamıyor (tc sayaçları yok)"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "Canlı"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "Yüklendi: "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "Ayrıntılar yükleniyor..."
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "Yükleniyor..."
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "Canlı görünümdeki “en çok kullanılan hedefler / cihazlar / uygulamalar” ipuçlarını besleyen uygulama × hedef, hedef × cihaz ve cihaz × uygulama tablolarını tutar. Hesaba katılan her akış farkında CPU harcar. Devre dışı bırakmak ipuçlarını boş bırakır; toplamlar ve Geçmiş sekmesi etkilenmez."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "Eşleşen saatlik örnekler: %d (%d gün genelinde)"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "En fazla uygulama"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "En fazla aday uygulama"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "En fazla aday cihaz"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "En fazla hedef"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "en fazla %s (her %s sütun için)"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "Bir yönlendirici uygulaması ile bir cihaz havuzunun eşleşmesi için izin verilen en yüksek kesirli hacim farkı (0 – 1). Daha düşük = daha katı eşleştirme. Varsayılan: 0.6 (%60)."
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "Yoklama başına atama için değerlendirilen en fazla LAN cihazı sayısı (önce en büyük havuz). 0 = sınırsız. Varsayılan: 64."
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "Yoklama başına atama için değerlendirilen en fazla yönlendirici uygulaması sayısı (önce en büyükler). 0 = sınırsız. Varsayılan: 64."
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "Gerçek arayüz verimi ölçülüyor..."
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "bellek büyüme sınırı"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "Bellek büyüme sınırı (MB)"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "Bellek koruması"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "Eşleştirme için en az bayt"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "En düşük yönlendirici uygulama payı"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "Ay"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "Hiçbir zaman"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "yeni"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "Hayır"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "Etkin akış yok"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "veri yok"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "veri yok (toplayıcı çalışmıyordu)"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "Bu aralık için henüz veri yok - saatlik bucket'lar tam saatte, günlük bucket'lar gece yarısı (ve hizmet durdurulduğunda) kapatılır."
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "Bu dönem için saklanan veri yok."
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "Bu girdi için ayrıntı verisi saklanmıyor (“Geçmiş ipucu ayrıntıları” ve “Ayrıntılı ipuçları” gerekir; yalnızca yeni bucket'lar için geçerlidir)."
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "Bu zaman dilimi için girdi ayrıntıları saklanmıyor."
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "20 dakika sonra nihai güncelleme durumu alınamadı. Son durum hatası: "
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "20 dakika sonra nihai güncelleme durumu alınamadı. Güncelleyici hâlâ çalışıyor olabilir; durumunu kontrol etmek için bu sayfayı yeniden yükleyin."
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "Henüz geçmiş yok - ilk bucket, toplayıcı başladıktan 5 dakika sonra yazılır."
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "Gösterilen dönem için saatlik veri yok."
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "Henüz saatlik veri yok - saatlik bucket'lar tam saatte kapatılır."
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "Henüz yeni bir güncelleme durumu görünmedi. Durum denetimleri sürecek; güncelleyici başlıyor veya zaten çalışıyor olabilir."
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "kaydedilmiş trafik yok"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "Uyarı grubu yok — grup uyarılarını devre dışı bırakır"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "TTL / hop limitini normalleştir"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "Atanmamış (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "Atanmamış (eşitleme jitter'ı)"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "henüz değil"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS donanım yük boşaltması"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "NSS donanım yük boşaltması, hızlandırılmış akışlar için nftables'ı atlar; conntrack bayt sayaçları yük boşaltma altında da ilerlemeye devam eder, bu yüzden onlar kullanılır."
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "Yapılandırılan LAN arayüzlerinde şifrelenmemiş DNS'i yerel Go paket soketleriyle izler. DNS kaydı, istemci başına alan adı eşlemelerini ve V2Fly uyarı gruplarını sağlar."
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "yalnızca"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "bu dönemin yalnızca %%%d kadarı saklanıyor"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "Yalnızca ilk %d eşleşme listeleniyor."
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "Yalnızca yukarıdaki alan boşsa kullanılır: asla “yönlendirici bu cihaza hizmet veriyor” sayılmayan portlar (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "Hacim'de aç"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "Etkinleştirmek için ayarları açın"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "İsteğe bağlı uygulama adı eşleşmeleri. Düz terimler her yerde eşleşir (büyük/küçük harfe duyarsız); herhangi bir metin için * ve tek bir karakter için ? kullanın. Birden fazla terim boşluk veya virgülle ayrılabilir. V2Fly grup uyarıları yukarıda yapılandırılır."
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "İsteğe bağlı genişletilmiş DPI kapsamı. Etkinleştirildiğinde her TCP/UDP paketi Go DPI motoruna gönderilir ve yoğun yönlendiricilerde CPU kullanımını önemli ölçüde artırabilir. Varsayılan olarak kapalıdır: yaygın hizmet bağlantı noktaları, DNS, TLS/SNI ve yerleşik aday bağlantı noktası imzaları denetlenmeye devam eder. Yalnızca rastgele veya standart dışı bağlantı noktalarında tespit gerektiğinde ve ek CPU yükünü kabul edebiliyorsanız etkinleştirin."
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "PTR sorguları için kullanılan çözümleyicinin isteğe bağlı IP adresi. Boş = sistem çözümleyicisi."
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "nss-trafficchart.qos nftables sınıflandırıcısının seçenekleri (grafik tarafından kullanılmaz). DNS yönlendirme ve TTL yeniden yazma varsayılan olarak kapalıdır. Değiştirdikten sonra SQM'yi yeniden başlatın."
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "Diğer (%d uygulama)"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "Diğer (%d hedef)"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "Diğer (%d cihaz)"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "Diğer (%d)"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "Giden (yükleme)"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "GİDEN PAYI"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "paket"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "Yol"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "Tepe"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "Tepe backlog"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "tepe backlog %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "Yüzdeler, yapılandırılmış SQM hızına göredir."
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "Kalıcılık kapalı: geçmiş yalnızca RAM'de tutulur ve yeniden başlatmada kaybolur. Ağ - Traffic Chart Ayarları altında bir depolama yolu belirleyin."
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "Yoklama aralığı"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "yoklama aralığı"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "Pornografi — yedek; kullanılabilir grupları yüklemek için veritabanını güncelleyin"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "Port"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "Yönlendiricinin kendisinde çalışan bir akış proxy'sinin portları, boşlukla ayrılmış. Bu portlar üzerinden LAN cihazlarına sunulan trafik, genel “Yönlendirici” trafiği olarak görünmek yerine cihaza yazılır. Aşağıdaki altyapı portları dışındaki tüm portları kullanmak için boş bırakın."
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "%s içindeki portlar 1 ile 65535 arasında olmalıdır."
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "CPU portunda PPE indirme shaper'ı"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "Önceki dönem"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "Önceki dönem (kısmi, %%%d kapsam)"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "önceki dönem: %s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "Önceki dönem: henüz saklanan veri yok"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "önceki dönem: henüz saklanan veri yok"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "önceki dönem: yalnızca %%%d saklanıyor (%s)"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "conntrack, ubus üzerinden sorgulanıyor..."
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "Hız ortalama penceresi"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "hız ortalama penceresi"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "Yönlendiricinin istemcilerine dağıttığı DNS sunucularını (DHCP seçeneği 6, IPv6 RDNSS) okur ve bunları merkezi çözümleyiciler olarak ele alır: bunların internete yönelik sorguları her istemci için kullanılır. İstemciler çözümleyiciyle anahtarın içinde konuşuyorsa gereklidir."
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "Son düşürme oranı (kırmızı) / ECN oranı (kehribar), yaklaşık son %d yoklama."
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "DNS'i yönlendiriciye yönlendir"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "WAN olmayan her arayüzden gelen DNS'i (port 53, UDP ve TCP) yönlendiricinin kendi çözümleyicisine yönlendirir. VPN arayüzlerini ve kendi çözümleyicisini kullanan istemcileri de etkiler - istenmiyorsa aşağıdaki hariç tutma listesini kullanın."
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "Son yoklamadan beri tek bir bayt bile hareket etmemiş conntrack girdilerini hatırlar ve bunları çözümlemeden yeniden kabul eder. Çoğu bağlantının boşta olduğu normal bir ağda toplayıcının CPU yükünü azaltır. Hatırlanan her bağlantı için biraz RAM (en fazla 20000) ve her bağlantı yoğunsa biraz daha fazla CPU harcar. Sonuçlar her iki durumda da aynıdır; karşılaştırmak için veya RAM kısıtlıysa kapatın."
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "SQM başlarken bağlantı işaretlerini sıfırla"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "Hizmeti yeniden başlatmadan birikmiş uygulama/cihaz/hedef toplamlarını ve saklanan geçmişi sıfırlar. Bir depolama yoluna (yapılandırılmışsa) önceden yazılmış bucket'lar korunur."
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "Uygulama adlarını Traffic Chart içinde yerel Go DPI motoru, DNS/SNI gözlemleri ve yerel V2Fly alan adı veritabanı ile çözümler. Netifyd işlemi veya soketi kullanılmaz. Bu özellik, aşağıdaki DNS alan adı kaydı kapalı olsa bile, ilgili paket veya TLS ana makine adı görünür olduğu sürece çalışır."
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "DHCP ile duyurulmayan çözümleyiciler (statik istemci ayarları). DHCP seçeneği 6 veya IPv6 RDNSS ile dağıtılan Pi-hole / AdGuard çözümleyicileri otomatik olarak bulunur. Boşlukla ayrılmış adresler; istemciler onlarla anahtarın içinde konuşuyorsa ve yakalama arayüzüne yalnızca çözümleyicilerin internete yönelik kendi sorguları ulaşıyorsa bunu kullanın: bu yanıtlar o zaman her istemci için sayılır."
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "Kalan"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "Hizmeti yeniden başlat"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "Yeniden başlatılıyor..."
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "Bellek kullanımı artmaya devam eden bir arka plan işlemini yeniden başlatır. Koruma, trafficchartd işlemlerini (toplayıcı, DNS/TLS yakalama, uygulama adı okuyucusu) izler ve başlangıçtan beri belleği aşağıdaki sınırdan fazla artan birini düzgünce sonlandırır; init sistemi daha sonra onu yeniden başlatır."
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "Adsız hedefler için ters DNS"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "Ters DNS çözümleyicisi"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "TTL/hop limiti 63 veya 127 olan paketleri 64 olarak yeniden yazar."
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "Yönlendirici altyapı portları"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "yönlendirici altyapı portları"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "Yönlendirici proxy trafiği ataması"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "Yönlendirici proxy trafiği ataması – eşikler"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "Yönlendirici proxy portları"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "yönlendirici proxy portları"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "Ayrı ayrı listelenen satırlar"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "%s konumuna kaydedildi (son yazma: %s%s)."
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "Bir hedefe erişimin vazgeçilmeden önce sürebileceği saniye sayısı (3-120). Ağ paylaşımları için “soft” bağlama seçeneğini kullanın."
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "conntrack geçişleri arasındaki saniye sayısı (varsayılan 4; yük altında otomatik olarak uzar)."
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "Depolamaya yapılan iki yazma arasındaki saniye sayısı (en az 60). Temiz bir durdurma, yeniden başlatma veya yeniden açılış her zaman her şeyi yazar."
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "Canlı hızların ortalamasının alındığı saniye sayısı (varsayılan 20, en az 2 × yoklama aralığı). Daha kısa = ekran yük değişimlerini daha hızlı izler, ancak daha dalgalıdır. En hızlı ekran için yoklama aralığı 2 ve 4-6'lık bir pencere kullanın."
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "En ince çözünürlüğün (24 saat görünümü) bucket başına saniye sayısı. Varsayılan: 300."
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "Saniye: biriken baytların eşleştirme havuzunda ne kadar kalacağı. Bu pencere içinde eşleşen bir cihaz havuzu bulamayan yönlendirici WAN baytları Yönlendirici cihazında kalır. Varsayılan: 60 sn."
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "Genel Hacim ayrıntılarını ve ilgili bağlantıları açmak için bir girdi seçin."
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "Kurulu v2fly veritabanından bir veya daha fazla grup seçin. Bir alan adı seçilen gruplardan herhangi birine aitse kırmızı bir uyarı gösterilir. Bu uyarıları devre dışı bırakmak için “Uyarı grubu yok” seçeneğini seçin (tüm grup seçimlerini geçersiz kılar). Bu listeyi yenilemek için aşağıdaki hizmet veritabanını güncelleyin."
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "Hizmet veritabanı"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "Hizmet listesi yenileme aralığı (gün)"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "Traffic Chart Go arka ucu için ayarlar. Kaydetmek toplayıcıyı yeniden başlatır (birikmiş toplamlar sıfırlanır, geçmiş korunur)."
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "Shaper arka ucu"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "Shaper düşürmeleri"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "Shaper düşürmeleri"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "Shaper düşürmeleri (şerit opaklığı = gösterilen en kötü sütuna göre yoğunluk)"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "Pay"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "Tümünü göster"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "%d öğenin tümünü göster"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "Daha az göster"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "Geçmiş'te göster"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "Canlı sekmesinde göster"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "Yalnızca bu girdiyi göster (tekrar tıklayın: tümünü göster)"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "Ortalama hızın, aynı uzunluktaki bir önceki döneme göre değişimini göster"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "%s tarihinden beri"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "başlangıçtan beri"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "Değişmeyen bağlantıları atla"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "DNS'ine dokunulmayacak, boşlukla ayrılmış cihaz adları (örn. wg0 tun0)."
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM sınıflandırıcısı (nss-trafficchart.qos)"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "Hizmet veritabanı güncellemesi başlatılıyor…"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "Gösterilen dönemin istatistikleri"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "Geçmiş bucket'ı başına, her uygulamanın en çok kullandığı hedefleri, her cihazın en çok kullandığı uygulamaları ve her hedefin en çok kullanan cihazlarını saklar; böylece Geçmiş ipuçları canlı olanlarla aynı şeyi gösterir. Geçmiş dosyalarını ve RAM yansımalarını birkaç kat büyütür; devre dışı bırakmak (veya ayrıntılı ipuçlarını devre dışı bırakmak) Geçmiş ipuçlarında aynı boyutun düz listesini bırakır. Yalnızca yeni bucket'lar için geçerlidir."
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "Bucket başına en üst listelerin toplamı (bucket başına en fazla 5); bu yüzden küçük girdiler eksik olabilir."
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "Tablo"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "target"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "Zaten WEB, P2P veya best-effort olarak sınıflandırılmış TCP/UDP akışları, bu conntrack bayt sayısından sonra BULK'a taşınır. Varsayılan: 300 MiB."
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "Değişim ortalama hızları karşılaştırır, bu nedenle kısmen saklanmış bir dönem onu bozmaz."
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "Ayrıntılar yüklenemedi."
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "Grup listesi henüz kullanılamıyor. v2fly veritabanını indirmek ve bu seçiciyi doldurmak için aşağıdaki “Şimdi güncelle” düğmesini çalıştırın."
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "Geçmiş sekmesi 5 dakikalık bucket'ları (24 saat), saatlik bucket'ları (hafta, ay) ve günlük bucket'ları (yıl) tutar. Depolama yolu olmadan yalnızca RAM'de yaşarlar ve yeniden başlatmada kaybolurlar."
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Son yenileme başarısız oldu - en son yüklenen veriler gösteriliyor ve güncel olmayabilir. Otomatik olarak yeniden deneniyor."
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Bu geçmişin son yenilemesi başarısız oldu - en son yüklenen veriler gösteriliyor ve güncel olmayabilir. Otomatik olarak yeniden deneniyor."
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "Önceki dönem karşılaştırması tam olarak yenilenemedi; daha eski veya eksik veriler kullanıyor olabilir."
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "Paylaşılan yakalama, uygulama adları veya DNS adları etkin olduğunda yaygın HTTPS bağlantı noktalarında TLS SNI'yı da okur: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 ile posta/IRC/MQTT TLS bağlantı noktaları 465, 587, 993, 995, 143, 6697 ve 8883. DNS TTL değerlerine uyulur; canlı bir akışla eşleşen adlar akış kapanana kadar kalır."
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "Traffic Chart hizmeti ayarlarda devre dışı bırakıldığı için veri toplanmıyor."
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "Güncelleme 120 saniyeden uzun sürüyor. Durum denetimleri sürecek; güncelleyici hâlâ çalışıyor olabilir."
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "Güncelleme başarılı oldu, ancak grup listesi yüklenemedi. Seçiciyi yenilemek için bu sayfayı yeniden yükleyin."
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "Bu konum zaten başka bir satırda listelenmiş."
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "Bu ay"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "Bu, trafik hacimlerini eşleştirir; proxy meta verileri olmadan proxy'nin ayrı giden akışından cihaz başına hedefler veya uygulamalar belirlenemez."
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "Bitiş"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "En çok kullanan uygulamalar"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "En çok kullanılan hedefler"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "En çok kullanan cihazlar"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "Toplam"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "toplam"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "Toplam %s - %s paket (%s)"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "Dönemdeki toplam"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "Toplam: %s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "Traffic Chart devre dışı."
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic Chart Ayarları"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "Yönlendiricinin kendi WAN trafiğini (örn. bir akış proxy'si) genel olarak “Yönlendirici” şeklinde göstermek yerine hizmet verdiği LAN cihazına atamaya çalışır."
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "Başka bir döneme geçmeyi deneyin: "
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "bilinmeyen hata"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "Şimdi güncelle"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "Yükleme"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "yükleme shaper'ı"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "Yükleme shaper'ı"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "Zaman içindeki kullanım"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "/etc/trafficchart-data (dahili flash) veya /mnt, /media ya da /tmp/mnt altındaki dizinleri kullanın; yollar boşlukla ayrılır."
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "Virgülle ayrılmış bir arayüz adı listesi kullanın (en fazla 255 karakter)."
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "1 ile 3650 gün arasında bir yenileme aralığı kullanın."
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "Geçerli bir IPv4 veya IPv6 adresi kullanın."
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "Bir IPv4 veya IPv6 adresi kullanın."
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "Yalnızca A-Z, 0-9, nokta, alt çizgi, @ ve kısa çizgi içeren cihaz veya mantıksal arayüz adları kullanın."
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "Diğer cihazlar için görülen adları kullan"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "%s için boşluk veya virgülle ayrılmış sayısal bağlantı noktaları kullanın."
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "En fazla 15 karakterlik, boşlukla ayrılmış arayüz adları kullanın."
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly uyarı grupları"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "Tek bir girdinin değerleri, saklanan saatlik bucket'lardan toplanır; listelenemeyecek kadar küçük olduğu saatler 0 sayılır."
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "üzerinden"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "yönlendirici hizmetleri üzerinden (proxy, DNS, LuCI ...) - LAN tarafı, WAN değil"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "Hacim"
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "Hacim"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "Hacmin, toplayıcının çalıştığı süreye bölünmesi"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "Hacim toleransı"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "Hacim görünümü hatası: "
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "önceki döneme göre"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN cihazı"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "Uyarı: bu bucket'ta yapılandırılmış uyarı anahtar sözcüğü bulundu"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "Uyarı: yapılandırılmış bir uyarı kuralıyla eşleşiyor"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "Hafta"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "Hafta ve ay görünümü. Varsayılan: 744 = 31 gün."
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "Bir cihazın kendisi için hiçbir şey bilinmiyorsa, DNS yakalamasının aynı hedef adresi için gördüğü adı kullanır - yeter ki o adres için tam olarak bir ad bilinsin. Cihazlar anahtarın içindeki merkezi bir çözümleyiciyle (Pi-hole) konuştuğunda ve yalnızca çözümleyicinin kendi sorguları görünür olduğunda adların görünmesini sağlar. Birden çok adı olan paylaşımlı bir CDN adresi adsız bırakılır."
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "Yönlendirici proxy trafiği bir LAN cihazına atandığında, ipucu dökümlerinde “Proxy-Stream (via Router)” olarak gruplamak yerine gerçek uygulama etiketini korur. Bu yalnızca ipucu ayrıntısını etkiler, cihaz/uygulama toplamlarını etkilemez."
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "Geçmişin kaydedildiği ve yeniden başlatmadan sonra geri yüklendiği yer; satır yok = yalnızca RAM. Her konum için hangi çözünürlüklerin yazılacağını seçin: 5 dk (24 saat görünümü), saatlik (Hafta / Ay) ve günlük (Yıl, ayrıca bağlantı başlığı kalibrasyonu). Yollar: /mnt/..., /media/..., /tmp/mnt/... (SD kart, USB, ağ paylaşımı) veya /etc/trafficchart-data (dahili flash, otomatik oluşturulur). Flash ipucu: orada yalnızca “Günlük” seçeneğini işaretleyin (günde yaklaşık bir yazma); 5 dk / saatlik veriler yazma aralığı başına bir kez yazılır. Kullanılabilir tüm konumlara yazılır (yansılar); eksik olan, geri geldiğinde yetiştirilir. Bir bağlama noktasının (bağlı veya fstab'da listelenmiş) altındaki bir konum yalnızca o bağlama noktası bağlıyken kullanılır. Yönlendirici kendi başına hiçbir şey bağlamaz."
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "Yazma aralığı"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "yazma aralığı"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "%s konumuna yazma başarısız oldu - yeniden deneniyor%s."
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "Her %d dakikada bir, kullanılabilir tüm hedeflere yazılır; bu arada geçmiş RAM'de kalır."
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "Yıl"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "Yıl görünümü. Varsayılan: 400 gün."
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "Evet"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "SQM başladığında conntrack işaretinin tamamını sıfırlar. mwan3 (veya başka bir şey) durumu yüksek işaret bitlerinde tutuyorsa kapatın."
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ %d sn boyunca güncelleme yok (son başarılı okuma: %s) - otomatik olarak yeniden deneniyor..."

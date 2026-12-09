@@ -1,0 +1,17 @@
+Command:
+GOTOOLCHAIN=local GOPROXY=off GOSUMDB=off GOMAXPROCS=4 go test -run '^$' -bench '^BenchmarkConntrackSnapshotStableCacheRetention$' -benchtime=500ms -count=3 -benchmem ./internal/traffic
+
+Go: go1.23.2 linux/amd64
+CPU: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz
+
+BenchmarkConntrackSnapshotStableCacheRetention/retain-double-generation-4          100  5193412 ns/op  0.96 MB/s  3751280 retained-array-B  1562 B/op  11 allocs/op
+BenchmarkConntrackSnapshotStableCacheRetention/retain-double-generation-4          100  5798461 ns/op  0.86 MB/s  3751280 retained-array-B  1596 B/op  11 allocs/op
+BenchmarkConntrackSnapshotStableCacheRetention/retain-double-generation-4          100  6034128 ns/op  0.83 MB/s  3751280 retained-array-B  1550 B/op  11 allocs/op
+BenchmarkConntrackSnapshotStableCacheRetention/discard-spare-after-commit-4        100 15302582 ns/op  0.33 MB/s  2416184 retained-array-B 5088229 B/op  31 allocs/op
+BenchmarkConntrackSnapshotStableCacheRetention/discard-spare-after-commit-4         93 13519046 ns/op  0.37 MB/s  2416184 retained-array-B 5088138 B/op  31 allocs/op
+BenchmarkConntrackSnapshotStableCacheRetention/discard-spare-after-commit-4         73 16577404 ns/op  0.30 MB/s  2416184 retained-array-B 5088163 B/op  31 allocs/op
+
+PASS
+ok  traffic-chart-go/internal/traffic  7.463s
+
+Note: retained-array-B excludes map buckets and is not process RSS or router RAM.

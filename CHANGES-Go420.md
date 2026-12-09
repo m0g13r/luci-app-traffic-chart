@@ -1,0 +1,13 @@
+# Änderungen Go420 – nDPI-TLS-ALPN/SNI-Mismatch-Parität
+
+Go420 ergänzt die tatsächliche Setzlogik für `NDPI_TLS_ALPN_SNI_MISMATCH`. Das Risikobit war bereits im Go-Risikokatalog mit der nDPI-Schwere `medium` und einem Score von 50 abgebildet, wurde im ClientHello-Pfad zuvor aber nicht erzeugt.
+
+Die Prüfung findet am Ende der ClientHello-Auswertung statt. Die Missing-SNI-Bedingung folgt jetzt dem aktuellen nDPI-Dev-Prädikat „kein sichtbarer Hostname“: eine legacy-ESNI-Extension ohne SNI unterdrückt `TLS_MISSING_SNI` nicht mehr. Wenn diese Bedingung greift, wird die von nDPI aufgebaute comma-getrennte ALPN-Zeichenfolge der ersten ALPN-Extension geprüft. nDPI sammelt diese Zeichenfolge in einem 256-Byte-Puffer und bricht die Erfassung ab, sobald der nächste Token nicht mehr in die 255-Byte-Grenze passt. Ein Komma innerhalb eines ALPN-Tokens wirkt bei der späteren `strtok_r`-Aufteilung ebenfalls als Trenner. Sobald ein so entstehender Token mit einem kleinen `h` beginnt, wird zusätzlich `TLS_ALPN_SNI_MISMATCH` gesetzt. Beispiele sind `h2`, `http/1.1` und `h3`. Die Regel verwendet bewusst keine vollständige ALPN-Allowlist und ist case-sensitive: `H2` erfüllt die Upstream-Bedingung `item[0] == 'h'` nicht. Ein vorhandenes SNI unterdrückt die zusätzliche Kennung; TLS 1.0 löst die Missing-SNI-Regel nicht aus. Mehrere ALPN-Tokens werden innerhalb der Sammelgrenze geprüft, und es gilt die nDPI-Semantik der ersten ALPN-Extension.
+
+Eine zusätzliche Parsergrenze ist jetzt ebenfalls nDPI-getreu: `TLS_NOT_CARRYING_HTTPS` wird nur gesetzt, wenn die ALPN-Extension vollständig fehlt. Eine vorhandene, aber leere ALPN-Extension zählt als angekündigte Extension und unterdrückt dieses Risiko; sie kann weiterhin `TLS_UNCOMMON_ALPN` auslösen. Damit werden „keine ALPN-Extension“ und „leere ALPN-Extension“ nicht mehr gleichgesetzt.
+
+Die bestehende Risk-Bitmap-/Score-Zuordnung bleibt erhalten. Für diese nDPI-Risikokennung wird keine Netify-Risk-ID erfunden; der Netify-Identifier bleibt `None`. Die Flow-Integration veröffentlicht den resultierenden Bit-Satz weiterhin in beiden Tuple-Richtungen.
+
+Gezielte Tests umfassen: `h2` ohne SNI, HTTP-artiger Token an späterer ALPN-Position, Komma als Token-Trenner, ALPN-Buffergrenze, SNI vorhanden, legacy ESNI ohne sichtbares SNI, nicht-HTTP-ALPN, großgeschriebenes `H`, keine ALPN-Extension gegenüber leerer ALPN-Extension, TLS 1.0 sowie Integration in beide Flow-Richtungen.
+
+Go420 baut auf Go419 auf. Die TLS-1.3-`NON_PQC_FLOW`-Prüfung mit ServerHello-Key-Share, Flow-gebundenem ClientHello, RFC-10024-ML-KEM-Ausnahmen und HelloRetryRequest-Behandlung bleibt unverändert enthalten.

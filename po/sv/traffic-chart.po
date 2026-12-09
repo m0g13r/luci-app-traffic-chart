@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 13:48+0000\n"
+"Language-Team: Svenska (sv)\n"
+"Language: sv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " tillgängliga V2Fly-grupper. Väljaren har uppdaterats."
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "”%s” hör inte till de största posterna under denna period och har därför ingen egen serie här. "
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "”%s” visas inte separat under denna period (för liten, eller sammanslagen under ”(other)”)."
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "”auto” eller ett antal byte (0-99)."
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f dagar"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f tim"
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "%.2f drops/s, %.2f ECN-markeringar/s (%s)"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "%d buckets har inte skrivits ännu"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "%d flöden utan räknare"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "%d timbuckets"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d min"
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "%d sampel"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s (%d aktiva)"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s är inte tillgänglig (ännu) - den får allt den missat så snart den är tillbaka%s."
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "%s av %s Mbit/s konfigurerat"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* Observera: hastigheterna är medelvärdet av de senaste %d s, mätt av demonen trafficchartd med dess egen klocka (byte per applikation, enhet och mål från den inbyggda conntrack-netlink-tabellen, applikationsnamn från Traffic Charts inbyggda DPI / DNS / SNI). Länkhastigheten kommer från tc qdisc-räknarna som läses av i samma ögonblick. ”Ej tilldelat” är det som shapern bär men som conntrack inte räknar (efter avdrag för länklagrets header): t.ex. trafik till routertjänster, släppta inkommande paket, multicast."
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1 timme (standard)"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15 minuter"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24 timmar"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5 min"
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5 minuter"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "antal 5-minutersbuckets"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "Längd på 5-minutersbucket"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "Sparade 5-minutersbuckets"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6 timmar"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "Under 95 % av tiden låg hastigheten på eller under detta värde (tidsviktat)"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "95:e percentilen"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "Ett bråk mellan 0 och 1 (t.ex. 0.6)."
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "Ett bråk större än 0 och mindre än 1 (t.ex. 0.25)."
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "En process startas om när den använder så här många MB mer än den gjorde efter sin start. Gäller varje process för sig. Standard: 48. Lägre = startar om oftare, högre = mer minne kan användas före omstarten."
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "En omstart av den inbyggda DNS/TLS/DPI-infångningen förlorar ingen ackumulerad trafik; tabeller läses in igen och applikationsnamn löses upp på nytt när flöden ses igen. En omstart av aggregatorn börjar de ackumulerade summorna om; historiken bevaras."
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "En routerapplikation måste stå för minst denna andel av routerns totala WAN-volym för att vara kandidat för tilldelning (förhindrar att bakgrundstrafik krediteras fel). Standard: 0.25 (25 %)."
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "En uppdatering av tjänstdatabasen övervakas redan."
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "Tidsgräns för åtkomst"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "tidsgräns för åtkomst"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "Ackumulerad täckning: %s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "aktiva flöden"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "Lägg till plats"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "Ytterligare DNS-resolvers"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "Avancerat"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "Alla %d matchande dagar (medelvärde/summa)"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "Alla poster"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "alla utom infrastrukturportarna nedan"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "App"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "Applikation"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "Applikationsnamn"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "Applikationsnamn kan använda SNI och V2Fly-databasen även när DNS-registreringen är avstängd. För en delad CDN-IP med flera aktiva namn för en klient krävs exakt SNI eller en annan flödesspecifik DPI-observation för att särskilja anslutningar."
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "Applikationer"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "Applikationer som sparas var för sig; övriga summeras som ”(other)”. Standard: 400."
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "Tilldelningsfönster"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "tilldelningsfönster"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "Automatiskt"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "Automatiskt väljer NSS-hårdvaruavlastning om enheten nssifb finns och modulen nss_ifb är inläst, annars den generiska läsaren."
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "Automatisk uppdatering av tjänstlistan"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "Medelvärde"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "Medelvärde per timme"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "Genomsnittlig hastighet per veckodag och timme på dygnet"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "Genomsnittlig hastighet per kolumn (%s), %s - %s."
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "Tillbaka till %s"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "Tillbaka till värmekartan"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "Tillbaka till Live"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "Tillbaka till livevyn"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "Tillbaka till denna post"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "backlog"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "Båda"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "Både routerapplikationspoolen och enhetspoolen måste innehålla minst så här många byte innan en parning försöks. Förhindrar att små bakgrundsflöden tilldelas fel. Standard: 262144 (256 KiB)."
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "Bulk-tröskel (byte)"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "Mest aktiva flöden (utjämnad hastighet, topp 25)"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "Mest aktiva tidslucka: %s %s:00 med ett medelvärde på %s."
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "Byte per paket som shapern räknar men conntrack inte räknar (används för ”Ej tilldelat”). ”auto” mäter det; eller ett fast tal: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = ingen korrigering."
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "Förändring av medelhastigheten jämfört med föregående period av samma längd"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "Ändrat: "
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "Rensa alla kumulativa summor och all historik? Detta kan inte ångras härifrån (buckets som redan sparats på en lagringssökväg, om sådan finns, behålls)."
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "Rensa historik"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "Klicka på ett namn för att hoppa dit, eller använd de små länkarna till höger."
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "klicka för detaljer"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "Klicka för detaljer"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "Klicka för länkade detaljer i Volym"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "Klicka för att dölja eller visa"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "Stäng sökvägen"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "Kommaseparerade gränssnitt där DNS-paket och/eller TLS ClientHello-SNI observeras. Vanligtvis br-lan; till exempel br-lan,br-guest. Varje konfigurerat gränssnitt fångas direkt via en egen Linux-paketsocket. Detta styr också SNI-infångningen som används för inbyggda applikationsnamn när registreringen av DNS-namn är avstängd. Undvik om möjligt att ange överlappande brygg- och medlemsgränssnitt. Lägg till lo för att även se DNS/SNI-uppslag från tjänster som körs på själva routern."
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "Jämför"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "Beräknat från de lagrade buckets (%s vardera), så korta toppar inom en bucket jämnas ut."
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "Beräknat från de lagrade buckets (%s vardera); de mest aktiva posterna i varje bucket behålls, resten summeras som ”(other)”. Klicka på en rad för detaljer."
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "konfigurerad SQM-bandbredd hittades inte"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "Kunde inte rensa historiken: "
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "Kunde inte läsa uppdateringsstatus: "
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "Kunde inte läsa uppdateringsstatus; försöker igen: "
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "Anpassad"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "Dagligen"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "antal dagsbuckets"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "Sparade dagsbuckets"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "Mörkaste cell = %s; tomma celler saknar lagrad data. Tiderna anges i din lokala tid."
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "Streckad linje: samma tidslängd före den visade perioden"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "Datum"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "Dag:"
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "dagar"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "Standard: 288 × 300 s = 24 tim."
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "Mål"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "Mål"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "Mål som sparas individuellt; inaktiva slås först ihop under ”(other)”, därefter de poster som uppdaterats längst sedan om tabellen förblir full. Minimum: 20. Standard: 512."
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "Detaljerade verktygstips"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "Identifiera resolvers via DHCP"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "Enhet"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "Enheter"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "Enheter och mål som listas var för sig i livedata (de mest aktiva); resten summeras som ”(other)”. 0 = lista allt. Standard: 40."
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "Inaktivera för att stoppa aggregatorn helt."
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "Gränssnitt för DNS-/SNI-infångning"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "DNS-svar sparas så här länge efter att deras TTL gått ut och används bara när inget aktuellt svar finns. Behövs för att namnge anslutningar som varar längre än TTL (internetradio, IRC, push, QUIC) eller som redan pågick när tjänsten startades om. 0 = av. Standard: 48."
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS-domännamn"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "DoH/DoT-nyttolaster avkodas inte. QUIC/HTTP3-applikationsnamn identifieras inbyggt när en autentiserad QUIC Initial finns tillgänglig; annars kan en DNS-observation behövas."
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "Nedladdning"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "Hämta och kompilera den aktuella versionen av v2fly/domain-list-community nu till RAM-cachen /tmp/trafficchart-db. Den levande DNS-bevakningen fortsätter använda den tidigare listan tills den nya filen är klar."
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "nedladdningsshaper"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "Nedladdningsshaper"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "Hämta den aktuella v2fly domain-list-community-databasen och bygg om det lokala tjänsteuppslaget. Databasen är en RAM-cache i /tmp/trafficchart-db och hämtas på nytt efter varje omstart. Om periodiska uppdateringar är avstängda hämtas en saknad cache ändå en gång vid start."
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "drops"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "Drops är normalt beteende hos codel under belastning. ”Gränsträffar” > 0 betyder att köns gräns har överskridits (gränsen är för liten för länkhastigheten)."
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "Varje gränssnitt måste vara 1–15 tecken: A-Z, 0-9, punkt, understreck eller bindestreck; separera gränssnitt med kommatecken."
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN-markeringar"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN-markeringar"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "Tomt = automatisk identifiering (shapade enheter hittas i kärnan: ingress-omdirigering till en ifb, eller NSS nsstbl; annars standardruttens enhet). Ange enhetsnamn (t.ex. eth1 pppoe-wan) eller logiska gränssnitt (wan), mellanslagsseparerade, för att åsidosätta."
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "Aktivera"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "Aktivera minnesskydd"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "Ange en sökväg."
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "Ange ett heltal för %s."
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "Ange ett heltal från %d till %d för %s."
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "Ange ett heltal på minst %d för %s."
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "Ange ett heltal för antal dagar (minst 1)."
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "Ange ett heltal för antal timmar från 0 till 720."
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "Ange en sökväg per rad."
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "Poster för %s"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "Poster: "
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "Post"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "FEL: "
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "Fel: %s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Fel: Ingen data mottogs. Körs tjänsten trafficchart (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Fel: Inget svar från trafficchart-RPC. Körs tjänsten trafficchart (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "Exportera CSV"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "Exportera JSON"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "Exportera aktuella data som CSV"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "Exportera aktuella data som JSON"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "Exportera det visade historikintervallet (alla buckets, applikationer, enheter och mål) som CSV"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "Exportera det visade historikintervallet (alla buckets, applikationer, enheter och mål) som JSON"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "Exportera volymtabellen för den visade perioden som CSV"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "Exportera volymtabellen för den visade perioden som JSON"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "Filtersumma (%d)"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "Filtrera..."
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "Finjustering av tilldelningsalgoritmen. Standardvärdena fungerar bra för typiska strömningsproxyer. Relevant endast när ”Tilldelning av routerns proxytrafik” är aktiverad ovan."
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "Flöden"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "Från"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "Allmänt"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "Generisk (cake / htb+fq_codel / valfri annan qdisc)"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "Värmekarta"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "Värmekarta för denna post"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "Högsta bucketmedelvärde under perioden"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "Högsta momentana köbacklog som setts vid en avläsning; inom parentes den tid shapern behöver för att tömma den med den konfigurerade hastigheten"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "Hist."
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "Historik"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "Historik och beständig lagring"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "Historiken kunde inte läsas in (begäran till aggregatorn misslyckades). Försöker igen automatiskt."
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "Lagringsplatser för historik"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "Detaljer i historikens verktygstips"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "Varje timme"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "antal timbuckets"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "Sparade timbuckets"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "Timhistoriken sträcker sig inte tillbaka till början av den valda perioden."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "Timsampel för denna dag: %d"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "Hur ofta den automatiska uppdateringen av v2fly-listan är tillåten. En manuell uppdatering är alltid möjlig. Standard: 7 dagar."
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "inkl. %s länkhuvud"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "Inkommande (nedladdning)"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "ANDEL INKOMMANDE"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "Inspektera applikationstrafik på alla TCP/UDP-portar"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "Gränssnitt som undantas från omdirigeringen"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "Internt flashminne stöder endast daglig historik. Stäng av 5 min och Varje timme för den här platsen."
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "Behåll applikationsnamn efter tilldelning"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "Behåll utgångna DNS-svar (timmar)"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "Senaste försök: "
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "Sista utväg: för fjärradresser som inbyggd DPI, DNS och TLS SNI inte kunde namnge slås PTR-posten (omvänd DNS) upp. Kräver dig, drill eller nslookup. Namn cachas (24 h, misslyckanden 30 min) och ersätts så snart ett bättre namn är känt. PTR-namn är ofta leverantörsnamn (t.ex. ec2-....amazonaws.com) och visas som sin registrerbara domän. Observera: de uppslagna adresserna skickas till din resolver."
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "Förra månaden"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "Senaste lyckade uppdatering: "
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "Äldre varningsnyckelord"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "gräns"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "gränsträffar"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "Storlek på länkheader"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "Länkhastighet saknas (inga tc-räknare)"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "Live"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "Inläst: "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "Läser in detaljer..."
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "Läser in..."
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "Läser in…"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "Upprätthåller tabellerna applikation × mål, mål × enhet och enhet × applikation som matar verktygstipsen ”topmål / -enheter / -applikationer” i livevyn. Kostar CPU vid varje redovisad flödesändring. Om det inaktiveras blir verktygstipsen tomma; summor och fliken Historik påverkas inte."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "Matchande timsampel: %d fördelat på %d dag(ar)"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "Max antal applikationer"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "Max antal kandidatapplikationer"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "Max antal kandidatenheter"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "Max antal mål"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "max. %s per kolumn på %s"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "Största relativa volymskillnad mellan en routerapplikation och en enhetspool för att räknas som matchning (0 – 1). Lägre = striktare matchning. Standard: 0.6 (60 %)."
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "Högsta antal LAN-enheter som beaktas för tilldelning per avläsning (största poolen först). 0 = obegränsat. Standard: 64."
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "Högsta antal routerapplikationer som beaktas för tilldelning per avläsning (de största först). 0 = obegränsat. Standard: 64."
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "Mäter gränssnittets verkliga genomströmning..."
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "gräns för minnestillväxt"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "Gräns för minnestillväxt (MB)"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "Minnesskydd"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "Minsta antal byte för parning"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "Minsta andel för routerapplikation"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "Månad"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "Aldrig"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "ny"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "Nej"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "Inga aktiva flöden"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "ingen data"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "ingen data (aggregatorn kördes inte)"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "Ännu ingen data för detta intervall - timbuckets stängs på hel timme, dagsbuckets vid midnatt (och när tjänsten stoppas)."
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "Ingen data lagrad för denna period."
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "Ingen detaljdata är lagrad för denna post (kräver ”Detaljer i historikens verktygstips” och ”Detaljerade verktygstips”; gäller endast nya buckets)."
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "Inga postdetaljer är lagrade för denna tidslucka."
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "Ingen slutlig uppdateringsstatus mottogs efter 20 minuter. Senaste statusfel: "
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "Ingen slutlig uppdateringsstatus mottogs efter 20 minuter. Uppdateraren kanske fortfarande körs; ladda om sidan för att kontrollera dess status."
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "Ingen historik ännu - den första bucketen skrivs 5 minuter efter att aggregatorn startat."
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "Ingen timdata för den visade perioden."
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "Ingen timdata ännu - timbuckets stängs på hel timme."
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "Ingen ny uppdateringsstatus har dykt upp ännu. Statuskontrollerna fortsätter; uppdateraren kanske håller på att starta eller körs redan."
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "ingen trafik registrerad"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "Inga varningsgrupper — inaktiverar gruppvarningar"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "Normalisera TTL / hop limit"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "Ej tilldelat (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "Ej tilldelat (synkjitter)"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "inte ännu"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS-hårdvaruavlastning"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "NSS-hårdvaruavlastning förbigår nftables för accelererade flöden; conntracks byteräknare fortsätter räkna upp även under avlastning, och därför används de."
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "Observera okrypterad DNS på de konfigurerade LAN-gränssnitten med inbyggda Go-paketsocketar. DNS-registreringen ger domänkopplingar per klient och V2Fly-varningsgrupper."
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "endast"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "endast %d %% av denna period är lagrad"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "Endast de första %d träffarna visas."
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "Används bara när fältet ovan är tomt: portar som aldrig räknas som ”routern betjänar den här enheten” (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "Öppna i Volym"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "Öppna inställningarna för att aktivera den"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "Valfria matchningar av applikationsnamn. Vanliga termer matchar var som helst (skiftlägesokänsligt); använd * för valfri text och ? för ett tecken. Flera termer kan separeras med mellanslag eller kommatecken. Varningar för V2Fly-grupper konfigureras ovan."
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "Valfri utökad DPI-täckning. När den aktiveras skickas varje TCP/UDP-paket till Go-DPI-motorn, vilket kan öka CPU-användningen avsevärt på hårt belastade routrar. Avstängd som standard: vanliga tjänsteportar, DNS, TLS/SNI och de inbyggda signaturerna för kandidatportar inspekteras fortfarande. Aktivera bara om du behöver identifiering på slumpmässiga eller ickestandardportar och kan acceptera den extra CPU-belastningen."
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "Valfri IP-adress till den resolver som används för PTR-uppslag. Tomt = systemets resolver."
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "Alternativ för nftables-klassificeraren nss-trafficchart.qos (används inte av diagrammet). DNS-omdirigering och TTL-omskrivning är avstängda som standard. Starta om SQM efter ändring."
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "Övriga (%d applikationer)"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "Övriga (%d mål)"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "Övriga (%d enheter)"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "Övriga (%d)"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "Utgående (uppladdning)"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "ANDEL UTGÅENDE"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "paket"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "Sökväg"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "Topp"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "Toppbacklog"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "toppbacklog %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "Procentsatserna avser den konfigurerade SQM-hastigheten."
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "Beständig lagring är avstängd: historiken finns bara i RAM och går förlorad vid omstart. Ange en lagringssökväg under Nätverk - Traffic Chart-inställningar."
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "Pollningsintervall"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "pollningsintervall"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "Pornografi — reservalternativ; uppdatera databasen för att läsa in tillgängliga grupper"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "Port"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "Port(ar) för en strömningsproxy som körs på själva routern, mellanslagsseparerade. Trafik som levereras till LAN-enheter via dessa portar krediteras enheten i stället för att visas som allmän ”Router”-trafik. Lämna tomt för att använda alla portar utom infrastrukturportarna nedan."
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "Portar i %s måste vara mellan 1 och 65535."
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "PPE-nedladdningsshaper på CPU-porten"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "Föregående period"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "Föregående period (delvis, %d%% täckning)"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "föregående period: %s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "Föregående period: ingen data lagrad ännu"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "föregående period: ingen data lagrad ännu"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "föregående period: endast %d %% lagrad (%s)"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "Frågar conntrack via ubus..."
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "Fönster för hastighetsmedelvärde"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "fönster för hastighetsmedelvärde"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "Läser de DNS-servrar som routern delar ut till sina klienter (DHCP-alternativ 6, IPv6 RDNSS) och behandlar dem som centrala resolvers: deras uppslagningar mot internet används för varje klient. Behövs när klienterna pratar med resolvern inne i switchen."
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "Senaste drop-frekvens (röd) / ECN-frekvens (bärnsten), ungefär de senaste %d avläsningarna."
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "Omdirigera DNS till routern"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "Omdirigerar DNS (port 53, UDP och TCP) från alla icke-WAN-gränssnitt till routerns egen resolver. Påverkar även VPN-gränssnitt och klienter som använder sin egen resolver - använd undantagslistan nedan om det inte är önskvärt."
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "Kommer ihåg conntrack-poster som inte har flyttat en enda byte sedan senaste avläsningen och accepterar dem igen utan att avkoda dem. Minskar aggregatorns CPU-belastning i ett normalt nätverk där de flesta anslutningar är inaktiva. Kostar lite RAM per ihågkommen anslutning (högst 20000) och något mer CPU om varje anslutning är aktiv. Resultaten är identiska i båda fallen; stäng av för att jämföra eller om RAM är knappt."
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "Nollställ anslutningsmarkeringar vid SQM-start"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "Nollställer de kumulativa summorna för applikationer/enheter/mål och den lagrade historiken, utan att starta om tjänsten. Buckets som redan skrivits till en lagringssökväg (om sådan är konfigurerad) behålls."
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "Löser upp applikationsnamn inuti Traffic Chart med dess inbyggda Go-DPI-motor, DNS/SNI-observationer och den lokala V2Fly-domändatabasen. Ingen Netifyd-process eller socket används. Funktionen fungerar även när registreringen av DNS-domännamn nedan är avstängd, så länge det aktuella paketet eller TLS-värdnamnet är synligt."
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "Resolvers som inte annonseras via DHCP (statiska klientinställningar). Pi-hole- / AdGuard-resolvers som delas ut via DHCP-alternativ 6 eller IPv6 RDNSS hittas automatiskt. Mellanslagsseparerade adresser; använd detta när klienter pratar med dem inne i switchen, så att bara resolvernas egna uppslagningar mot internet når infångningsgränssnittet: de svaren räknas då för varje klient."
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "Resten"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "Starta om tjänsten"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "Startar om..."
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "Startar om en bakgrundsprocess när dess minnesanvändning fortsätter att växa. Skyddet övervakar trafficchartd-processerna (aggregator, DNS/TLS-infångning, applikationsnamnsläsare) och avslutar en av dem ordnat när dess minne vuxit mer än gränsen nedan sedan start; init-systemet startar sedan om den."
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "Omvänd DNS för namnlösa mål"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "Resolver för omvänd DNS"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "Skriver om paket med TTL/hop limit 63 eller 127 till 64."
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "Routerns infrastrukturportar"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "routerns infrastrukturportar"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "Tilldelning av routerns proxytrafik"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "Tilldelning av routerns proxytrafik – trösklar"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "Routerns proxyport(ar)"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "routerns proxyportar"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "Rader som listas var för sig"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "Sparat till %s (senaste skrivning: %s%s)."
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "Antal sekunder en åtkomst till ett mål får ta innan den ges upp (3-120). Använd monteringsalternativet ”soft” för nätverksresurser."
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "Sekunder mellan conntrack-genomgångar (standard 4; förlängs automatiskt under belastning)."
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "Sekunder mellan två skrivningar till lagringen (minst 60). Ett rent stopp, en omstart eller en ombootning skriver alltid allt."
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "Antal sekunder över vilka livehastigheterna medelvärdesbildas (standard 20, minst 2 × pollningsintervall). Kortare = visningen följer belastningsändringar snabbare men blir mer ryckig. För den snabbaste visningen, använd pollningsintervall 2 och ett fönster på 4-6."
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "Sekunder per bucket i den finaste upplösningen (24-timmarsvyn). Standard: 300."
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "Sekunder: hur länge ackumulerade byte stannar i paringspoolen. Routerns WAN-byte som inte hittar någon matchande enhetspool inom detta fönster stannar på enheten Router. Standard: 60 s."
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "Välj en post för att öppna dess övergripande Volym-detaljer och relaterade länkar."
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "Välj en eller flera grupper från den installerade v2fly-databasen. En röd varning visas när en domän tillhör någon vald grupp. Välj ”Inga varningsgrupper” för att inaktivera dessa varningar (det åsidosätter alla gruppval). Uppdatera tjänstdatabasen nedan för att uppdatera listan."
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "Tjänstdatabas"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "Uppdateringsintervall för tjänstlistan (dagar)"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "Inställningar"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "Inställningar för Traffic Charts Go-backend. Sparning startar om aggregatorn (ackumulerade summor nollställs, historiken bevaras)."
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "Shaper-backend"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "Shaper-drops"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "Shaper-drops"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "Shaper-drops (remsans opacitet = intensitet i förhållande till den sämsta visade kolumnen)"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "Andel"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "Visa alla"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "Visa alla %d"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "Visa färre"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "Visa i Historik"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "Visa på fliken Live"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "Visa bara denna post (klicka igen: visa alla)"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "Visa förändringen av medelhastigheten jämfört med föregående period av samma längd"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "sedan %s"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "sedan start"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "Hoppa över oförändrade anslutningar"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "Mellanslagsseparerade enhetsnamn (t.ex. wg0 tun0) vars DNS lämnas orörd."
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM-klassificerare (nss-trafficchart.qos)"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "Startar uppdatering av tjänstdatabasen…"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "Statistik för den visade perioden"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "Lagrar, per historikbucket, de främsta målen för varje applikation, de främsta applikationerna för varje enhet och de främsta enheterna för varje mål, så att historikens verktygstips visar samma sak som livevyns. Gör historikfilerna och deras RAM-spegel flera gånger större; om det inaktiveras (eller om detaljerade verktygstips inaktiveras) visar historikens verktygstips den enkla listan av samma dimension. Gäller endast nya buckets."
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "Summan av topplistorna per bucket (högst 5 per bucket), så små poster kan saknas."
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "Tabell"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "target"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "TCP/UDP-flöden som redan klassificerats som WEB, P2P eller best-effort flyttas till BULK efter detta antal conntrack-byte. Standard: 300 MiB."
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "Förändringen jämför medelhastigheter, så en delvis lagrad period förvränger den inte."
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "Detaljerna kunde inte läsas in."
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "Grupplistan är inte tillgänglig ännu. Kör ”Uppdatera nu” nedan för att ladda ned v2fly-databasen och fylla denna väljare."
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "Fliken Historik behåller 5-minutersbuckets (24 timmar), timbuckets (vecka, månad) och dagsbuckets (år). Utan lagringssökväg finns de bara i RAM och går förlorade vid omstart."
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Den senaste uppdateringen misslyckades - visar de senast inlästa data, som kan vara inaktuella. Försöker igen automatiskt."
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Den senaste uppdateringen av denna historik misslyckades - visar de senast inlästa data, som kan vara inaktuella. Försöker igen automatiskt."
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "Jämförelsen med föregående period kunde inte uppdateras helt; den kan använda äldre eller ofullständiga data."
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "Den delade infångningen läser även TLS-SNI på vanliga HTTPS-portar när applikationsnamn eller DNS-namn är aktiverade: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 samt TLS-portarna för e-post/IRC/MQTT 465, 587, 993, 995, 143, 6697 och 8883. DNS-TTL respekteras; namn som matchats mot ett aktivt flöde finns kvar tills det stängs."
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "Tjänsten Traffic Chart är inaktiverad i inställningarna, så ingen data samlas in."
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "Uppdateringen tar mer än 120 sekunder. Statuskontrollerna fortsätter; uppdateraren kanske fortfarande körs."
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "Uppdateringen lyckades, men grupplistan kunde inte läsas in. Ladda om sidan för att uppdatera väljaren."
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "Den här platsen finns redan i en annan rad."
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "Denna månad"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "Detta matchar trafikvolymer; utan proxymetadata går det inte att få fram enskilda enheters mål eller appar från proxyns separata utgående flöde."
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "till"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "Toppapplikationer"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "Topmål"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "Topenheter"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "Totalt"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "totalt"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "Totalt %s - %s paket (%s)"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "Totalt under perioden"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "Totalt: %s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "Traffic Chart är inaktiverat."
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic Chart-inställningar"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "Försöker tilldela routerns egen WAN-trafik (t.ex. en strömningsproxy) till den LAN-enhet den betjänade, i stället för att visa den allmänt som ”Router”."
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "Prova att byta till en annan period: "
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "okänt fel"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "Uppdatera nu"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "Uppladdning"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "uppladdningsshaper"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "Uppladdningsshaper"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "Användning över tid"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "Använd /etc/trafficchart-data (internt flashminne) eller kataloger under /mnt, /media eller /tmp/mnt; sökvägar separeras med mellanslag."
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "Använd en kommaseparerad lista med gränssnittsnamn (högst 255 tecken)."
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "Använd ett uppdateringsintervall mellan 1 och 3650 dagar."
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "Använd en giltig IPv4- eller IPv6-adress."
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "Använd en IPv4- eller IPv6-adress."
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "Använd enhets- eller logiska gränssnittsnamn som endast innehåller A-Z, 0-9, punkt, understreck, @ och bindestreck."
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "Använd namn som setts för andra enheter"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "Använd numeriska portar åtskilda av mellanslag eller kommatecken för %s."
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "Använd mellanslagsseparerade gränssnittsnamn på högst 15 tecken."
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly-varningsgrupper"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "Värden för en enskild post summeras från de lagrade timbucketsen; timmar då den var för liten för att listas räknas som 0."
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "via"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "via routertjänster (proxy, DNS, LuCI ...) - LAN-sidan, inte WAN"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "Vol."
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "Volym"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "Volym delad med den tid aggregatorn har körts"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "Volymtolerans"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "Fel i volymvyn: "
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "jämfört med föregående period"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN-enhet"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "Varning: konfigurerat larmnyckelord hittades i denna bucket"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "Varning: matchar en konfigurerad larmregel"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "Vecka"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "Vecko- och månadsvy. Standard: 744 = 31 dagar."
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "När inget är känt för själva enheten används det namn som DNS-infångningen såg för samma måladress - så länge exakt ett namn är känt för den. Gör att namn visas när enheterna pratar med en central resolver (Pi-hole) inne i switchen och bara resolverns egna uppslagningar syns. En delad CDN-adress med flera namn lämnas utan namn."
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "När routerns proxytrafik tilldelas en LAN-enhet behålls den verkliga applikationsetiketten i verktygstipsens uppdelning i stället för att grupperas som ”Proxy-Stream (via Router)”. Detta påverkar bara verktygstipsens detaljer, inte summorna per enhet/applikation."
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "Var historiken sparas och läses in igen efter en omstart; ingen rad = endast RAM. Välj per plats vilka upplösningar som skrivs: 5 min (24-timmarsvyn), varje timme (Vecka / Månad) och dagligen (År, plus kalibreringen av länkheadern). Sökvägar: /mnt/..., /media/..., /tmp/mnt/... (SD-kort, USB, nätverksresurs) eller /etc/trafficchart-data (internt flashminne, skapas automatiskt). Flashtips: kryssa bara i ”Dagligen” där (ungefär en skrivning per dag); 5 min / varje timme skrivs en gång per skrivintervall. Alla tillgängliga platser skrivs (speglar); en saknad plats hämtas ikapp när den är tillbaka. En plats under en monteringspunkt (monterad eller listad i fstab) används bara medan den monteringspunkten är monterad. Routern monterar ingenting själv."
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "Skrivintervall"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "skrivintervall"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "Skrivning till %s misslyckades - försöker igen%s."
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "Skrivs var %d:e minut till varje tillgängligt mål; under tiden finns historiken kvar i RAM."
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "År"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "Årsvy. Standard: 400 dagar."
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "Ja"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "Nollställer hela conntrack-markeringen när SQM startar. Stäng av om mwan3 (eller något annat) lagrar tillstånd i de högre markeringsbitarna."
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ Ingen uppdatering på %ds (senaste lyckade avläsning: %s) - försöker igen automatiskt..."

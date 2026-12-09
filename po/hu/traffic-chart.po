@@ -1,0 +1,1673 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: luci-app-traffic-chart\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-02 00:00+0000\n"
+"PO-Revision-Date: 2026-12-06 13:47+0000\n"
+"Language-Team: Magyar (hu)\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: trafficchart_config.js:346
+msgid " available V2Fly groups. The selector has been refreshed."
+msgstr " elérhető V2Fly-csoport. A választó frissítve lett."
+
+#: traffic_chart.js:1646
+#, javascript-format
+msgid "\"%s\" is not among the biggest entries of this period, so it has no series of its own here. "
+msgstr "„%s” nem tartozik ennek az időszaknak a legnagyobb bejegyzései közé, ezért itt nincs saját adatsora. "
+
+#: traffic_chart.js:2857
+#, javascript-format
+msgid "\"%s\" is not listed individually in this period (too small, or folded into \"(other)\")."
+msgstr "„%s” ebben az időszakban nem szerepel külön (túl kicsi, vagy a „(other)” közé van olvasztva)."
+
+#: trafficchart_config.js:512
+msgid "\"auto\" or a number of bytes (0-99)."
+msgstr "„auto” vagy bájtok száma (0-99)."
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f days"
+msgstr "%.1f nap"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%.1f h"
+msgstr "%.1f ó"
+
+#: traffic_chart.js:1759
+#, javascript-format
+msgid "%.2f drops/s, %.2f ECN marks/s (%s)"
+msgstr "%.2f eldobás/mp, %.2f ECN-jelölés/mp (%s)"
+
+#: traffic_chart.js:1336
+#, javascript-format
+msgid "%d buckets not written yet"
+msgstr "Még nem kiírt bucketek száma: %d"
+
+#: traffic_chart.js:1007
+#, javascript-format
+msgid "%d flows w/o counters"
+msgstr "Számláló nélküli folyamok: %d"
+
+#: traffic_chart.js:3276
+#, javascript-format
+msgid "%d hourly buckets"
+msgstr "%d órás bucket"
+
+#: traffic_chart.js:1393 traffic_chart.js:2268 traffic_chart.js:2473
+#, javascript-format
+msgid "%d min"
+msgstr "%d perc"
+
+#: traffic_chart.js:3235
+#, javascript-format
+msgid "%d samples"
+msgstr "%d minta"
+
+#: traffic_chart.js:761
+#, javascript-format
+msgid "%s (%d active)"
+msgstr "%s (%d aktív)"
+
+#: traffic_chart.js:1343
+#, javascript-format
+msgid "%s is not available (yet) - it gets everything it missed as soon as it is back%s."
+msgstr "%s (még) nem érhető el - amint visszatér, megkapja mindazt, amit elmulasztott%s."
+
+#: traffic_chart.js:787
+#, javascript-format
+msgid "%s of %s Mbit/s configured"
+msgstr "%s / %s Mbit/s beállítva"
+
+#: traffic_chart.js:3857
+#, javascript-format
+msgid "* Note: rates are the mean of the last %d s, measured by the trafficchartd daemon on its own clock (bytes per application, device and destination from the native conntrack netlink table, application names from Traffic Chart native DPI / DNS / SNI). The link rate comes from the tc qdisc counters read in the same instant. \"Not attributed\" is what the shaper carries but conntrack does not count (after subtracting the link layer header): e.g. traffic to router services, dropped inbound packets, multicast."
+msgstr "* Megjegyzés: a sebességek az utolsó %d mp átlagai, amelyeket a trafficchartd démon a saját órája szerint mér (alkalmazásonkénti, eszközönkénti és célonkénti bájtok a natív conntrack netlink táblából, alkalmazásnevek a Traffic Chart natív DPI / DNS / SNI felismeréséből). A kapcsolat sebessége ugyanabban a pillanatban kiolvasott tc qdisc számlálókból származik. A „Nem hozzárendelt” az a forgalom, amelyet a shaper szállít, de a conntrack nem számol (a kapcsolati réteg fejlécének levonása után): pl. az útválasztó szolgáltatásai felé irányuló forgalom, eldobott bejövő csomagok, multicast."
+
+#: trafficchart_config.js:707
+msgid "1 hour (default)"
+msgstr "1 óra (alapértelmezett)"
+
+#: trafficchart_config.js:706
+msgid "15 minutes"
+msgstr "15 perc"
+
+#: traffic_chart.js:1142
+msgid "24 hours"
+msgstr "24 óra"
+
+#: trafficchart_config.js:623
+msgid "5 min"
+msgstr "5 perc"
+
+#: trafficchart_config.js:705
+msgid "5 minutes"
+msgstr "5 perc"
+
+#: trafficchart_config.js:730
+msgid "5-minute bucket count"
+msgstr "5 perces bucketek száma"
+
+#: trafficchart_config.js:723 trafficchart_config.js:725
+msgid "5-minute bucket length"
+msgstr "5 perces bucket hossza"
+
+#: trafficchart_config.js:728
+msgid "5-minute buckets kept"
+msgstr "Megőrzött 5 perces bucketek"
+
+#: trafficchart_config.js:708
+msgid "6 hours"
+msgstr "6 óra"
+
+#: traffic_chart.js:1438
+msgid "95% of the time the rate was at or below this value (time-weighted)"
+msgstr "Az idő 95%-ában a sebesség ezen az értéken vagy alatta volt (idővel súlyozva)"
+
+#: traffic_chart.js:1438
+msgid "95th percentile"
+msgstr "95. percentilis"
+
+#: trafficchart_config.js:560
+msgid "A fraction between 0 and 1 (e.g. 0.6)."
+msgstr "0 és 1 közötti tört (pl. 0.6)."
+
+#: trafficchart_config.js:579
+msgid "A fraction greater than 0 and less than 1 (e.g. 0.25)."
+msgstr "0-nál nagyobb és 1-nél kisebb tört (pl. 0.25)."
+
+#: trafficchart_config.js:812
+msgid "A process is restarted when it uses this many MB more than it did after its start-up. Applies to each process on its own. Default: 48. Lower = restarts more often, higher = more memory may be used before the restart."
+msgstr "Egy folyamat újraindul, ha ennyi MB-tal többet használ, mint az indulása után. Minden folyamatra külön érvényes. Alapértelmezett: 48. Alacsonyabb = gyakrabban indul újra, magasabb = az újraindítás előtt több memória használható."
+
+#: trafficchart_config.js:807
+msgid "A restart of the native DNS/TLS/DPI capture loses no cumulative traffic; maps are reloaded and application labels are resolved again as flows are seen. A restart of the aggregator starts the cumulative totals again; the history is kept."
+msgstr "A natív DNS/TLS/DPI-rögzítés újraindítása nem veszít el halmozott forgalmat; a leképezések újratöltődnek, az alkalmazásnevek pedig újra feloldódnak, amint a folyamatok ismét láthatók. Az aggregátor újraindításakor a halmozott összegek újrakezdődnek; az előzmények megmaradnak."
+
+#: trafficchart_config.js:573
+msgid "A router application must account for at least this fraction of total router WAN volume to be a candidate for attribution (prevents background traffic from being mis-credited). Default: 0.25 (25 %)."
+msgstr "Egy útválasztó-alkalmazásnak az útválasztó teljes WAN-mennyiségének legalább ekkora törtrészét kell kitennie ahhoz, hogy hozzárendelési jelölt legyen (megakadályozza a háttérforgalom téves jóváírását). Alapértelmezett: 0.25 (25 %)."
+
+#: trafficchart_config.js:197
+msgid "A service database update is already being monitored."
+msgstr "Egy szolgáltatásadatbázis-frissítés figyelése már folyamatban van."
+
+#: trafficchart_config.js:718
+msgid "Access timeout"
+msgstr "Hozzáférési időkorlát"
+
+#: trafficchart_config.js:720
+msgid "access timeout"
+msgstr "hozzáférési időkorlát"
+
+#: traffic_chart.js:3146
+#, javascript-format
+msgid "Accumulated coverage: %s"
+msgstr "Halmozott lefedettség: %s"
+
+#: traffic_chart.js:3588
+msgid "active flows"
+msgstr "aktív folyamok"
+
+#: trafficchart_config.js:609
+msgid "Add location"
+msgstr "Hely hozzáadása"
+
+#: trafficchart_config.js:436
+msgid "Additional DNS resolvers"
+msgstr "További DNS-feloldók"
+
+#: trafficchart_config.js:774
+msgid "Advanced"
+msgstr "Speciális"
+
+#: traffic_chart.js:3117
+#, javascript-format
+msgid "All %d matching days (average/sum)"
+msgstr "Mind a(z) %d egyező nap (átlag/összeg)"
+
+#: traffic_chart.js:3269
+msgid "All entries"
+msgstr "Minden bejegyzés"
+
+#: trafficchart_config.js:524
+msgid "all except the infrastructure ports below"
+msgstr "mind, kivéve az alábbi infrastruktúra-portokat"
+
+#: traffic_chart.js:2679
+msgid "App"
+msgstr "Alkalmazás"
+
+#: traffic_chart.js:1058
+msgid "Application"
+msgstr "Alkalmazás"
+
+#: trafficchart_config.js:131
+msgid "Application names"
+msgstr "Alkalmazásnevek"
+
+#: trafficchart_config.js:144
+msgid "Application names can use SNI and the V2Fly database even when DNS recording is disabled. A shared CDN IP with multiple live names for one client needs exact SNI or another flow-specific DPI observation to disambiguate connections."
+msgstr "Az alkalmazásnevek akkor is használhatják az SNI-t és a V2Fly adatbázist, ha a DNS-rögzítés ki van kapcsolva. Egy ügyfél több élő nevével rendelkező megosztott CDN-IP esetén pontos SNI vagy más, folyamatspecifikus DPI-megfigyelés szükséges a kapcsolatok megkülönböztetéséhez."
+
+#: traffic_chart.js:1021 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Applications"
+msgstr "Alkalmazások"
+
+#: trafficchart_config.js:777
+msgid "Applications kept individually; further ones are summed as \"(other)\". Default: 400."
+msgstr "Külön megőrzött alkalmazások; a többi „(other)” néven összegződik. Alapértelmezett: 400."
+
+#: trafficchart_config.js:546
+msgid "Attribution window"
+msgstr "Hozzárendelési ablak"
+
+#: trafficchart_config.js:549
+msgid "attribution window"
+msgstr "hozzárendelési ablak"
+
+#: trafficchart_config.js:467
+msgid "Auto"
+msgstr "Automatikus"
+
+#: trafficchart_config.js:466
+msgid "Auto selects NSS hardware offload if the nssifb device exists and the nss_ifb module is loaded, otherwise the generic reader."
+msgstr "Az automatikus mód az NSS hardveres tehermentesítést választja, ha létezik az nssifb eszköz és be van töltve az nss_ifb modul, különben az általános olvasót."
+
+#: trafficchart_config.js:174
+msgid "Automatic service-list update"
+msgstr "Automatikus szolgáltatáslista-frissítés"
+
+#: traffic_chart.js:1437
+msgid "Average"
+msgstr "Átlag"
+
+#: traffic_chart.js:3238
+msgid "Average per hour"
+msgstr "Óránkénti átlag"
+
+#: traffic_chart.js:3267
+msgid "Average rate by weekday and hour of day"
+msgstr "Átlagos sebesség a hét napja és a napszak szerint"
+
+#: traffic_chart.js:2270
+#, javascript-format
+msgid "Average rate per column (%s), %s - %s."
+msgstr "Átlagos sebesség oszloponként (%s), %s - %s."
+
+#: traffic_chart.js:302 traffic_chart.js:1656 traffic_chart.js:1657
+#, javascript-format
+msgid "Back to %s"
+msgstr "Vissza ide: %s"
+
+#: traffic_chart.js:2688 traffic_chart.js:3105
+msgid "Back to heatmap"
+msgstr "Vissza a hőtérképhez"
+
+#: traffic_chart.js:2863
+msgid "Back to Live"
+msgstr "Vissza az Élő nézethez"
+
+#: traffic_chart.js:2688
+msgid "Back to live view"
+msgstr "Vissza az élő nézethez"
+
+#: traffic_chart.js:2688
+msgid "Back to this entry"
+msgstr "Vissza ehhez a bejegyzéshez"
+
+#: traffic_chart.js:3584
+msgid "backlog"
+msgstr "backlog"
+
+#: traffic_chart.js:1231
+msgid "Both"
+msgstr "Mindkettő"
+
+#: trafficchart_config.js:566
+msgid "Both the router application pool and the device pool must hold at least this many bytes before a pair is attempted. Prevents tiny background flows from being mis-attributed. Default: 262144 (256 KiB)."
+msgstr "Mind az útválasztó-alkalmazáskészletnek, mind az eszközkészletnek legalább ennyi bájtot kell tartalmaznia, mielőtt párosítást kísérelnek meg. Megakadályozza, hogy apró háttérfolyamokat tévesen rendeljenek hozzá. Alapértelmezett: 262144 (256 KiB)."
+
+#: trafficchart_config.js:758
+msgid "Bulk threshold (bytes)"
+msgstr "Bulk küszöb (bájt)"
+
+#: traffic_chart.js:1063
+msgid "Busiest flows (smoothed rate, top 25)"
+msgstr "Legforgalmasabb folyamok (simított sebesség, első 25)"
+
+#: traffic_chart.js:3280
+#, javascript-format
+msgid "Busiest slot: %s %s:00 with an average of %s."
+msgstr "Legforgalmasabb időszelet: %s %s:00, átlagosan %s."
+
+#: trafficchart_config.js:507
+msgid "Bytes per packet the shaper counts but conntrack does not (used for \"Not attributed\"). \"auto\" measures it; or a fixed number: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = no correction."
+msgstr "Csomagonkénti bájtok, amelyeket a shaper számol, de a conntrack nem („Nem hozzárendelt” számításához). Az „auto” megméri; vagy fix érték: 14 Ethernet, 18 +VLAN, 22 +PPPoE, 26 +PPPoE+VLAN, 0 = nincs korrekció."
+
+#: traffic_chart.js:2962
+msgid "Change of the average rate compared with the preceding period of the same length"
+msgstr "Az átlagos sebesség változása az azonos hosszúságú megelőző időszakhoz képest"
+
+#: trafficchart_config.js:381
+msgid "Changed: "
+msgstr "Módosítva: "
+
+#: traffic_chart.js:1262
+msgid "Clear all cumulative totals and history? This cannot be undone from here (buckets already saved to a storage path, if any, are kept)."
+msgstr "Törli az összes halmozott összesítést és az előzményeket? Ez innen nem vonható vissza (a tárolási útvonalra már elmentett bucketek, ha vannak, megmaradnak)."
+
+#: traffic_chart.js:1257
+msgid "Clear history"
+msgstr "Előzmények törlése"
+
+#: traffic_chart.js:324
+msgid "Click a name to jump to it, or use the small links on the right."
+msgstr "Kattintson egy névre az odaugráshoz, vagy használja a jobb oldali kis hivatkozásokat."
+
+#: traffic_chart.js:2897
+msgid "click for details"
+msgstr "kattintson a részletekért"
+
+#: traffic_chart.js:2984
+msgid "Click for details"
+msgstr "Kattintson a részletekért"
+
+#: traffic_chart.js:3154
+msgid "Click for linked details in Volume"
+msgstr "Kattintson a Mennyiség nézetben található kapcsolódó részletekért"
+
+#: traffic_chart.js:2227
+msgid "Click to hide or show"
+msgstr "Kattintson az elrejtéshez vagy megjelenítéshez"
+
+#: traffic_chart.js:2708
+msgid "Close the path"
+msgstr "Útvonal lezárása"
+
+#: trafficchart_config.js:395
+msgid "Comma-separated interfaces on which DNS packets and/or TLS ClientHello SNI are observed. Usually br-lan; for example, br-lan,br-guest. Each configured interface is captured directly by its own Linux packet socket. This also controls the SNI capture used for native app names when DNS name recording is disabled. Avoid listing overlapping bridge and member interfaces when possible. Add lo to see DNS/SNI lookups from services running on the router itself."
+msgstr "Vesszővel elválasztott interfészek, amelyeken a DNS-csomagokat és/vagy a TLS ClientHello SNI-t megfigyeli. Általában br-lan; például br-lan,br-guest. Minden beállított interfészt közvetlenül egy saját Linux csomag-socket rögzít. Ez vezérli a natív alkalmazásnevekhez használt SNI-rögzítést is, ha a DNS-nevek rögzítése ki van kapcsolva. Lehetőleg ne adjon meg egymást átfedő híd- és tagfelületeket. Az lo hozzáadásával magán az útválasztón futó szolgáltatások DNS/SNI-lekérdezései is láthatók."
+
+#: traffic_chart.js:1233 traffic_chart.js:2569
+msgid "Compare"
+msgstr "Összehasonlítás"
+
+#: traffic_chart.js:1471
+#, javascript-format
+msgid "Computed from the stored buckets (%s each), so short bursts inside a bucket are averaged out."
+msgstr "A tárolt bucketekből (egyenként %s) számítva, így a bucketen belüli rövid csúcsok kiátlagolódnak."
+
+#: traffic_chart.js:2923
+#, javascript-format
+msgid "Computed from the stored buckets (%s each); the busiest entries of each bucket are kept, the rest is summed as \"(other)\". Click a row for details."
+msgstr "A tárolt bucketekből (egyenként %s) számítva; minden bucket legforgalmasabb bejegyzései megmaradnak, a többi „(other)” néven összegződik. Kattintson egy sorra a részletekért."
+
+#: traffic_chart.js:788
+msgid "configured SQM bandwidth not found"
+msgstr "a beállított SQM-sávszélesség nem található"
+
+#: traffic_chart.js:1533
+msgid "Could not clear history: "
+msgstr "Az előzmények törlése nem sikerült: "
+
+#: trafficchart_config.js:390
+msgid "Could not read update status: "
+msgstr "A frissítés állapota nem olvasható: "
+
+#: trafficchart_config.js:282
+msgid "Could not read update status; retrying: "
+msgstr "A frissítés állapota nem olvasható; újrapróbálkozás: "
+
+#: traffic_chart.js:2413
+msgid "Custom"
+msgstr "Egyéni"
+
+#: trafficchart_config.js:623
+msgid "Daily"
+msgstr "Naponta"
+
+#: trafficchart_config.js:740
+msgid "daily bucket count"
+msgstr "napi bucketek száma"
+
+#: trafficchart_config.js:738
+msgid "Daily buckets kept"
+msgstr "Megőrzött napi bucketek"
+
+#: traffic_chart.js:3281
+#, javascript-format
+msgid "Darkest cell = %s; empty cells have no stored data. Times are in your local time."
+msgstr "Legsötétebb cella = %s; az üres celláknál nincs tárolt adat. Az idők helyi időben vannak megadva."
+
+#: traffic_chart.js:1236
+msgid "Dashed line: the same length of time before the shown period"
+msgstr "Szaggatott vonal: ugyanennyi idő a megjelenített időszak előtt"
+
+#: traffic_chart.js:3234
+msgid "Dates"
+msgstr "Dátumok"
+
+#: traffic_chart.js:3138
+msgid "Day:"
+msgstr "Nap:"
+
+#: traffic_chart.js:2860 traffic_chart.js:2861
+msgid "days"
+msgstr "nap"
+
+#: trafficchart_config.js:729
+msgid "Default: 288 × 300 s = 24 h."
+msgstr "Alapértelmezett: 288 × 300 mp = 24 óra."
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Destination"
+msgstr "Cél"
+
+#: traffic_chart.js:1042 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3755
+msgid "Destinations"
+msgstr "Célok"
+
+#: trafficchart_config.js:782
+msgid "Destinations kept individually; idle ones are folded into \"(other)\" first, then the least-recently updated entries if the table stays full. Minimum: 20. Default: 512."
+msgstr "Egyenként megtartott célok; az inaktívak először a „(other)” közé olvadnak, majd a legrégebben frissített bejegyzések, ha a tábla továbbra is tele marad. Minimum: 20. Alapértelmezés: 512."
+
+#: trafficchart_config.js:493
+msgid "Detailed tooltips"
+msgstr "Részletes buboréksúgók"
+
+#: trafficchart_config.js:422
+msgid "Detect resolvers from DHCP"
+msgstr "Feloldók felismerése DHCP-ből"
+
+#: traffic_chart.js:1058 traffic_chart.js:2679
+msgid "Device"
+msgstr "Eszköz"
+
+#: traffic_chart.js:1025 traffic_chart.js:1230 traffic_chart.js:2407 traffic_chart.js:3754
+msgid "Devices"
+msgstr "Eszközök"
+
+#: trafficchart_config.js:788
+msgid "Devices and destinations listed individually in the live data (the most active ones); the rest is summed as \"(other)\". 0 = list everything. Default: 40."
+msgstr "Az élő adatokban külön listázott eszközök és célok (a legaktívabbak); a többi „(other)” néven összegződik. 0 = mindent listáz. Alapértelmezett: 40."
+
+#: trafficchart_config.js:127
+msgid "Disable to stop the aggregator entirely."
+msgstr "Tiltsa le az aggregátor teljes leállításához."
+
+#: trafficchart_config.js:395
+msgid "DNS / SNI capture interfaces"
+msgstr "DNS / SNI rögzítési interfészek"
+
+#: trafficchart_config.js:412
+msgid "DNS answers are kept this long after their TTL ran out and are used only when no current answer exists. Needed to name connections that live longer than the TTL (internet radio, IRC, push, QUIC) or that were already running when the service was restarted. 0 = off. Default: 48."
+msgstr "A DNS-válaszok a TTL lejárta után ennyi ideig megmaradnak, és csak akkor használatosak, ha nincs aktuális válasz. Szükséges a TTL-nél tovább élő kapcsolatok (internetrádió, IRC, push, QUIC) vagy a szolgáltatás újraindításakor már futó kapcsolatok elnevezéséhez. 0 = ki. Alapértelmezés: 48."
+
+#: trafficchart_config.js:141
+msgid "DNS domain names"
+msgstr "DNS-tartománynevek"
+
+#: trafficchart_config.js:145
+msgid "DoH/DoT payloads are not decoded. QUIC/HTTP3 application names are detected natively when an authenticated QUIC Initial is available; otherwise a DNS observation may be needed."
+msgstr "A DoH/DoT adatforgalom tartalmát nem dekódolja. A QUIC/HTTP3 alkalmazásnevek natívan felismerhetők, ha hitelesített QUIC Initial áll rendelkezésre; egyébként DNS-megfigyelésre lehet szükség."
+
+#: traffic_chart.js:270 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2774 traffic_chart.js:2961 traffic_chart.js:3150
+msgid "Download"
+msgstr "Letöltés"
+
+#: trafficchart_config.js:192
+msgid "Download and compile the current v2fly/domain-list-community release now into the RAM cache /tmp/trafficchart-db. The live DNS watcher continues using the previous list until the new file is complete."
+msgstr "A v2fly/domain-list-community aktuális kiadásának letöltése és fordítása most a /tmp/trafficchart-db RAM-gyorsítótárba. Az élő DNS-figyelő az előző listát használja tovább, amíg az új fájl el nem készül."
+
+#: traffic_chart.js:1759
+msgid "download shaper"
+msgstr "letöltési shaper"
+
+#: traffic_chart.js:3465 traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Download shaper"
+msgstr "Letöltési shaper"
+
+#: trafficchart_config.js:175
+msgid "Download the current v2fly domain-list-community database and rebuild the local service lookup. The database is a RAM cache in /tmp/trafficchart-db and is downloaded again after every reboot. If periodic updates are disabled, a missing cache is still downloaded once at startup."
+msgstr "A v2fly domain-list-community aktuális adatbázisának letöltése és a helyi szolgáltatás-keresés újraépítése. Az adatbázis RAM-gyorsítótár a /tmp/trafficchart-db könyvtárban, és minden újraindítás után újra letöltődik. Ha az időszakos frissítés ki van kapcsolva, a hiányzó gyorsítótár indításkor egyszer mégis letöltődik."
+
+#: traffic_chart.js:2166 traffic_chart.js:3572
+msgid "drops"
+msgstr "eldobások"
+
+#: traffic_chart.js:3605
+msgid "Drops are normal codel behaviour under load. \"Limit hits\" > 0 mean the queue limit was exceeded (limit too small for the link speed)."
+msgstr "Az eldobások a codel normális viselkedése terhelés alatt. A „Korlát-találatok” > 0 azt jelenti, hogy a sorkorlát túllépésre került (a korlát túl kicsi a kapcsolat sebességéhez)."
+
+#: trafficchart_config.js:406
+msgid "Each interface must be 1–15 characters: A-Z, 0-9, dot, underscore or hyphen; separate interfaces with commas."
+msgstr "Minden interfész neve 1–15 karakter lehet: A-Z, 0-9, pont, aláhúzás vagy kötőjel; az interfészeket vesszővel válassza el."
+
+#: traffic_chart.js:1446
+msgid "ECN marks"
+msgstr "ECN-jelölések"
+
+#: traffic_chart.js:3512
+msgid "ECN Marks"
+msgstr "ECN-jelölések"
+
+#: trafficchart_config.js:477
+msgid "Empty = auto-detect (shaped devices are found in the kernel: ingress redirect to an ifb, or NSS nsstbl; otherwise the default route device). Set device names (e.g. eth1 pppoe-wan) or logical interfaces (wan), space separated, to override."
+msgstr "Üres = automatikus felismerés (a shapelt eszközöket a kernelben találja meg: ingress-átirányítás egy ifb-re, vagy NSS nsstbl; egyébként az alapértelmezett útvonal eszköze). A felülbíráláshoz adjon meg eszközneveket (pl. eth1 pppoe-wan) vagy logikai interfészeket (wan), szóközzel elválasztva."
+
+#: trafficchart_config.js:127
+msgid "Enable"
+msgstr "Engedélyezés"
+
+#: trafficchart_config.js:806
+msgid "Enable memory guard"
+msgstr "Memóriavédelem engedélyezése"
+
+#: trafficchart_config.js:615
+msgid "Enter a path."
+msgstr "Adjon meg egy útvonalat."
+
+#: trafficchart_config.js:647
+#, javascript-format
+msgid "Enter a whole number for %s."
+msgstr "Adjon meg egy egész számot ehhez: %s."
+
+#: trafficchart_config.js:652
+#, javascript-format
+msgid "Enter a whole number from %d to %d for %s."
+msgstr "Adjon meg %d és %d közötti egész számot (mező: %s)."
+
+#: trafficchart_config.js:653
+#, javascript-format
+msgid "Enter a whole number of at least %d for %s."
+msgstr "Adjon meg legalább %d értékű egész számot (mező: %s)."
+
+#: trafficchart_config.js:185
+msgid "Enter a whole number of days (at least 1)."
+msgstr "Adja meg a napok számát egész számként (legalább 1)."
+
+#: trafficchart_config.js:417
+msgid "Enter a whole number of hours from 0 to 720."
+msgstr "Adjon meg egy egész óraszámot 0 és 720 között."
+
+#: trafficchart_config.js:616
+msgid "Enter one path per row."
+msgstr "Soronként egy útvonalat adjon meg."
+
+#: traffic_chart.js:3113
+#, javascript-format
+msgid "Entries for %s"
+msgstr "Bejegyzések: %s"
+
+#: trafficchart_config.js:380
+msgid "Entries: "
+msgstr "Bejegyzések: "
+
+#: traffic_chart.js:3150
+msgid "Entry"
+msgstr "Bejegyzés"
+
+#: trafficchart_config.js:297
+msgid "ERROR: "
+msgstr "HIBA: "
+
+#: traffic_chart.js:3890 traffic_chart.js:3985
+#, javascript-format
+msgid "Error: %s"
+msgstr "Hiba: %s"
+
+#: traffic_chart.js:3986
+msgid "Error: No data received. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Hiba: Nem érkezett adat. Fut a trafficchart szolgáltatás (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3891
+msgid "Error: No response from trafficchart RPC. Is the trafficchart service running (/etc/init.d/trafficchart start)?"
+msgstr "Hiba: A trafficchart RPC nem válaszolt. Fut a trafficchart szolgáltatás (/etc/init.d/trafficchart start)?"
+
+#: traffic_chart.js:3842
+msgid "Export CSV"
+msgstr "CSV exportálása"
+
+#: traffic_chart.js:3841
+msgid "Export JSON"
+msgstr "JSON exportálása"
+
+#: traffic_chart.js:3808
+msgid "Export the current data as CSV"
+msgstr "Az aktuális adatok exportálása CSV-ként"
+
+#: traffic_chart.js:3807
+msgid "Export the current data as JSON"
+msgstr "Az aktuális adatok exportálása JSON-ként"
+
+#: traffic_chart.js:3808
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as CSV"
+msgstr "A megjelenített előzménytartomány (minden bucket, alkalmazás, eszköz és cél) exportálása CSV-ként"
+
+#: traffic_chart.js:3807
+msgid "Export the shown history range (all buckets, applications, devices and destinations) as JSON"
+msgstr "A megjelenített előzménytartomány (minden bucket, alkalmazás, eszköz és cél) exportálása JSON-ként"
+
+#: traffic_chart.js:3803
+msgid "Export the volume table of the shown period as CSV"
+msgstr "A megjelenített időszak mennyiségi táblázatának exportálása CSV-ként"
+
+#: traffic_chart.js:3802
+msgid "Export the volume table of the shown period as JSON"
+msgstr "A megjelenített időszak mennyiségi táblázatának exportálása JSON-ként"
+
+#: traffic_chart.js:3022
+#, javascript-format
+msgid "Filter total (%d)"
+msgstr "Szűrő összesen (%d)"
+
+#: traffic_chart.js:2597
+msgid "Filter..."
+msgstr "Szűrés..."
+
+#: trafficchart_config.js:543
+msgid "Fine-tuning for the attribution algorithm. The defaults work well for typical stream proxies. Only relevant when \"Router proxy attribution\" is enabled above."
+msgstr "A hozzárendelési algoritmus finomhangolása. Az alapértelmezések jól működnek tipikus streamproxyknál. Csak akkor van jelentősége, ha fent engedélyezve van az „Az útválasztó proxyforgalmának hozzárendelése”."
+
+#: traffic_chart.js:3755
+msgid "Flows"
+msgstr "Folyamok"
+
+#: traffic_chart.js:2596
+msgid "From"
+msgstr "Ettől"
+
+#: trafficchart_config.js:125
+msgid "General"
+msgstr "Általános"
+
+#: trafficchart_config.js:469
+msgid "Generic (cake / htb+fq_codel / any other qdisc)"
+msgstr "Általános (cake / htb+fq_codel / bármely más qdisc)"
+
+#: traffic_chart.js:430 traffic_chart.js:2408 traffic_chart.js:2684 traffic_chart.js:3162
+msgid "Heatmap"
+msgstr "Hőtérkép"
+
+#: traffic_chart.js:2968
+msgid "Heatmap of this entry"
+msgstr "Ennek a bejegyzésnek a hőtérképe"
+
+#: traffic_chart.js:1439
+msgid "Highest bucket average in the period"
+msgstr "A legmagasabb bucket-átlag az időszakban"
+
+#: traffic_chart.js:1447
+msgid "Highest momentary queue backlog seen at a poll; in brackets the time the shaper needs to drain it at the configured rate"
+msgstr "A lekérdezéskor látott legmagasabb pillanatnyi sor-backlog; zárójelben az az idő, amely alatt a shaper a beállított sebességgel kiüríti"
+
+#: traffic_chart.js:455
+msgid "Hist."
+msgstr "Előz."
+
+#: traffic_chart.js:455 traffic_chart.js:3755
+msgid "History"
+msgstr "Előzmények"
+
+#: trafficchart_config.js:636
+msgid "History and persistent storage"
+msgstr "Előzmények és tartós tárolás"
+
+#: traffic_chart.js:1541 traffic_chart.js:3302
+msgid "History could not be loaded (request to the aggregator failed). Retrying automatically."
+msgstr "Az előzmények nem tölthetők be (az aggregátornak küldött kérés sikertelen). Automatikus újrapróbálkozás."
+
+#: trafficchart_config.js:599
+msgid "History storage locations"
+msgstr "Az előzmények tárolási helyei"
+
+#: trafficchart_config.js:499
+msgid "History tooltip details"
+msgstr "Előzmények buboréksúgóinak részletei"
+
+#: trafficchart_config.js:623
+msgid "Hourly"
+msgstr "Óránként"
+
+#: trafficchart_config.js:735
+msgid "hourly bucket count"
+msgstr "órás bucketek száma"
+
+#: trafficchart_config.js:733
+msgid "Hourly buckets kept"
+msgstr "Megőrzött órás bucketek"
+
+#: traffic_chart.js:3277
+msgid "Hourly history does not reach the beginning of the selected period."
+msgstr "Az óránkénti előzmények nem nyúlnak vissza a kiválasztott időszak kezdetéig."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Hourly samples for this day: %d"
+msgstr "Erre a napra eső órás minták: %d"
+
+#: trafficchart_config.js:180
+msgid "How often the automatic v2fly list refresh is allowed. A manual update is always possible. Default: 7 days."
+msgstr "Milyen gyakran engedélyezett az automatikus v2fly-listafrissítés. A kézi frissítés mindig lehetséges. Alapértelmezett: 7 nap."
+
+#: traffic_chart.js:772
+#, javascript-format
+msgid "incl. %s link header"
+msgstr "beleértve a(z) %s kapcsolati fejlécet"
+
+#: traffic_chart.js:68
+msgid "Incoming (Download)"
+msgstr "Bejövő (letöltés)"
+
+#: traffic_chart.js:68
+msgid "INCOMING SHARE"
+msgstr "BEJÖVŐ ARÁNY"
+
+#: trafficchart_config.js:135
+msgid "Inspect application traffic on all TCP/UDP ports"
+msgstr "Alkalmazásforgalom vizsgálata minden TCP/UDP porton"
+
+#: trafficchart_config.js:752
+msgid "Interfaces excluded from the redirect"
+msgstr "Az átirányításból kizárt interfészek"
+
+#: trafficchart_config.js:631
+msgid "Internal flash supports daily history only. Disable 5 min and Hourly for this location."
+msgstr "A belső flash csak napi előzményeket támogat. Kapcsolja ki az 5 perc és az Óránként lehetőséget ehhez a helyhez."
+
+#: trafficchart_config.js:536
+msgid "Keep application names after attribution"
+msgstr "Alkalmazásnevek megtartása a hozzárendelés után"
+
+#: trafficchart_config.js:411
+msgid "Keep expired DNS answers (hours)"
+msgstr "Lejárt DNS-válaszok megtartása (óra)"
+
+#: trafficchart_config.js:383
+msgid "Last attempt: "
+msgstr "Utolsó próbálkozás: "
+
+#: trafficchart_config.js:448
+msgid "Last fallback: for remote addresses that native DPI, DNS and TLS SNI could not name, look up the PTR record (reverse DNS). Needs dig, drill or nslookup. Names are cached (24 h, failures 30 min) and replaced as soon as a better name is known. PTR names are often provider names (e.g. ec2-....amazonaws.com) and are shown as their registrable domain. Note: the looked-up addresses are sent to your resolver."
+msgstr "Utolsó tartalék: azokhoz a távoli címekhez, amelyeket a natív DPI, a DNS és a TLS SNI nem tudott megnevezni, a PTR-rekordot (fordított DNS) kéri le. dig, drill vagy nslookup szükséges. A nevek gyorsítótárba kerülnek (24 óra, hibák 30 perc), és lecserélődnek, amint jobb név válik ismertté. A PTR-nevek gyakran szolgáltatónevek (pl. ec2-....amazonaws.com), és regisztrálható domainjükként jelennek meg. Megjegyzés: a lekérdezett címek a feloldóhoz kerülnek."
+
+#: traffic_chart.js:2412
+msgid "Last month"
+msgstr "Előző hónap"
+
+#: trafficchart_config.js:382
+msgid "Last successful update: "
+msgstr "Utolsó sikeres frissítés: "
+
+#: trafficchart_config.js:168
+msgid "Legacy warning keywords"
+msgstr "Régi figyelmeztető kulcsszavak"
+
+#: traffic_chart.js:3565
+msgid "limit"
+msgstr "korlát"
+
+#: traffic_chart.js:3586
+msgid "limit hits"
+msgstr "korlát-találatok"
+
+#: trafficchart_config.js:506
+msgid "Link header size"
+msgstr "Kapcsolati fejléc mérete"
+
+#: traffic_chart.js:774
+msgid "Link rate not available (no tc counters)"
+msgstr "A kapcsolat sebessége nem elérhető (nincsenek tc számlálók)"
+
+#: traffic_chart.js:454 traffic_chart.js:454 traffic_chart.js:2684
+msgid "Live"
+msgstr "Élő"
+
+#: trafficchart_config.js:346
+msgid "Loaded "
+msgstr "Betöltve: "
+
+#: traffic_chart.js:2786
+msgid "Loading details..."
+msgstr "Részletek betöltése..."
+
+#: traffic_chart.js:1543 traffic_chart.js:2830 traffic_chart.js:3176 traffic_chart.js:3303
+msgid "Loading..."
+msgstr "Betöltés..."
+
+#: trafficchart_config.js:309
+msgid "Loading…"
+msgstr "Betöltés…"
+
+#: trafficchart_config.js:494
+msgid "Maintains the application x destination, destination x device and device x application tables that feed the \"top destinations / devices / applications\" tooltips of the live view. Costs CPU on every accounted flow delta. Disabling leaves the tooltips empty; totals and the History tab are not affected."
+msgstr "Fenntartja az alkalmazás × cél, cél × eszköz és eszköz × alkalmazás táblákat, amelyek az élő nézet „legnépszerűbb célok / eszközök / alkalmazások” buboréksúgóit táplálják. Minden elszámolt folyamváltozásnál CPU-t fogyaszt. Letiltásakor a buboréksúgók üresek maradnak; az összesítéseket és az Előzmények lapot nem érinti."
+
+#: traffic_chart.js:3145
+#, javascript-format
+msgid "Matching hourly samples: %d across %d day(s)"
+msgstr "Egyező órás minták: %d (%d napon át)"
+
+#: trafficchart_config.js:776
+msgid "Max applications"
+msgstr "Alkalmazások max. száma"
+
+#: trafficchart_config.js:584
+msgid "Max candidate applications"
+msgstr "Jelölt alkalmazások max. száma"
+
+#: trafficchart_config.js:591
+msgid "Max candidate devices"
+msgstr "Jelölt eszközök max. száma"
+
+#: trafficchart_config.js:781 trafficchart_config.js:784
+msgid "Max destinations"
+msgstr "Célok max. száma"
+
+#: traffic_chart.js:2764
+#, javascript-format
+msgid "max. %s per column of %s"
+msgstr "max. %s oszloponként (%s)"
+
+#: trafficchart_config.js:554
+msgid "Maximum fractional volume difference between a router application and a device pool for a match (0 – 1). Lower = stricter matching. Default: 0.6 (60 %)."
+msgstr "Az útválasztó-alkalmazás és egy eszközkészlet közötti legnagyobb törtrészes mennyiségi eltérés az egyezéshez (0 – 1). Alacsonyabb = szigorúbb párosítás. Alapértelmezett: 0.6 (60 %)."
+
+#: trafficchart_config.js:592
+msgid "Maximum number of LAN devices considered for attribution per poll (largest pool first). 0 = unlimited. Default: 64."
+msgstr "A lekérdezésenként hozzárendelésre figyelembe vett LAN-eszközök legnagyobb száma (a legnagyobb készlet előre). 0 = korlátlan. Alapértelmezett: 64."
+
+#: trafficchart_config.js:585
+msgid "Maximum number of router applications considered for attribution per poll (largest first). 0 = unlimited. Default: 64."
+msgstr "A lekérdezésenként hozzárendelésre figyelembe vett útválasztó-alkalmazások legnagyobb száma (a legnagyobbak előre). 0 = korlátlan. Alapértelmezett: 64."
+
+#: traffic_chart.js:697
+msgid "Measuring real interface throughput..."
+msgstr "A tényleges interfész-átbocsátóképesség mérése..."
+
+#: trafficchart_config.js:815
+msgid "memory growth limit"
+msgstr "memórianövekedési korlát"
+
+#: trafficchart_config.js:811
+msgid "Memory growth limit (MB)"
+msgstr "Memórianövekedési korlát (MB)"
+
+#: trafficchart_config.js:801
+msgid "Memory guard"
+msgstr "Memóriavédelem"
+
+#: trafficchart_config.js:565
+msgid "Minimum bytes for pairing"
+msgstr "Minimális bájtszám a párosításhoz"
+
+#: trafficchart_config.js:572
+msgid "Minimum router application share"
+msgstr "Az útválasztó-alkalmazás minimális aránya"
+
+#: traffic_chart.js:1144
+msgid "Month"
+msgstr "Hónap"
+
+#: trafficchart_config.js:317
+msgid "Never"
+msgstr "Soha"
+
+#: traffic_chart.js:2554
+msgid "new"
+msgstr "új"
+
+#: trafficchart_config.js:372
+msgid "No"
+msgstr "Nem"
+
+#: traffic_chart.js:1086
+msgid "No active flows"
+msgstr "Nincsenek aktív folyamok"
+
+#: traffic_chart.js:3241
+msgid "no data"
+msgstr "nincs adat"
+
+#: traffic_chart.js:2071
+msgid "no data (aggregator was not running)"
+msgstr "nincs adat (az aggregátor nem futott)"
+
+#: traffic_chart.js:1556
+msgid "No data for this range yet - hourly buckets are closed at the full hour, daily buckets at midnight (and when the service is stopped)."
+msgstr "Ehhez a tartományhoz még nincs adat - az órás bucketek egész órakor, a napi bucketek éjfélkor (és a szolgáltatás leállításakor) záródnak le."
+
+#: traffic_chart.js:2833
+msgid "No data stored for this period."
+msgstr "Ehhez az időszakhoz nincs tárolt adat."
+
+#: traffic_chart.js:2807
+msgid "No detail data is stored for this entry (needs \"History tooltip details\" and \"Detailed tooltips\"; applies to new buckets only)."
+msgstr "Ehhez a bejegyzéshez nincs tárolt részletadat (szükséges hozzá az „Előzmények buboréksúgóinak részletei” és a „Részletes buboréksúgók”; csak új bucketekre vonatkozik)."
+
+#: traffic_chart.js:3147
+msgid "No entry details are stored for this time slot."
+msgstr "Ehhez az időszelethez nincsenek tárolt bejegyzésrészletek."
+
+#: trafficchart_config.js:280
+msgid "No final update status was received after 20 minutes. Last status error: "
+msgstr "20 perc elteltével sem érkezett végleges frissítési állapot. Az utolsó állapothiba: "
+
+#: trafficchart_config.js:269
+msgid "No final update status was received after 20 minutes. The updater may still be running; reload this page to check its status."
+msgstr "20 perc elteltével sem érkezett végleges frissítési állapot. A frissítő még futhat; az állapot ellenőrzéséhez töltse újra az oldalt."
+
+#: traffic_chart.js:1555 traffic_chart.js:2831
+msgid "No history yet - the first bucket is written 5 minutes after the aggregator started."
+msgstr "Még nincsenek előzmények - az első bucket az aggregátor indítása után 5 perccel íródik ki."
+
+#: traffic_chart.js:3197
+msgid "No hourly data for the shown period."
+msgstr "A megjelenített időszakra nincs óránkénti adat."
+
+#: traffic_chart.js:3180
+msgid "No hourly data yet - hourly buckets are closed at the full hour."
+msgstr "Még nincs óránkénti adat - az órás bucketek egész órakor záródnak le."
+
+#: trafficchart_config.js:260
+msgid "No new update state appeared yet. Status checks will continue; the updater may be starting or already running."
+msgstr "Még nem jelent meg új frissítési állapot. Az állapotellenőrzés folytatódik; a frissítő éppen indulhat vagy már futhat."
+
+#: traffic_chart.js:1762
+msgid "no traffic recorded"
+msgstr "nincs rögzített forgalom"
+
+#: trafficchart_config.js:166 trafficchart_config.js:339
+msgid "No warning groups — disable group warnings"
+msgstr "Nincsenek figyelmeztetési csoportok — letiltja a csoportfigyelmeztetéseket"
+
+#: trafficchart_config.js:764
+msgid "Normalise TTL / hop limit"
+msgstr "TTL / hop limit normalizálása"
+
+#: traffic_chart.js:1003
+msgid "Not attrib. (N/C)"
+msgstr "Nem hozzárend. (N/C)"
+
+#: traffic_chart.js:1002
+msgid "Not attrib. (sync jitter)"
+msgstr "Nem hozzárend. (szinkron-jitter)"
+
+#: traffic_chart.js:1339
+msgid "not yet"
+msgstr "még nem"
+
+#: trafficchart_config.js:468
+msgid "NSS hardware offload"
+msgstr "NSS hardveres tehermentesítés"
+
+#: traffic_chart.js:3859
+msgid "NSS hardware offload bypasses nftables for accelerated flows; conntrack byte counters keep advancing under offload, which is why they are used."
+msgstr "Az NSS hardveres tehermentesítés a gyorsított folyamoknál megkerüli az nftablest; a conntrack bájtszámlálói tehermentesítés alatt is tovább növekednek, ezért ezeket használjuk."
+
+#: trafficchart_config.js:142
+msgid "Observe clear-text DNS on the configured LAN interfaces with native Go packet sockets. DNS recording supplies per-client domain mappings and V2Fly warning groups."
+msgstr "A titkosítatlan DNS megfigyelése a beállított LAN-interfészeken natív Go csomag-socketekkel. A DNS-rögzítés ügyfelenkénti domain-hozzárendeléseket és V2Fly figyelmeztető csoportokat szolgáltat."
+
+#: traffic_chart.js:2241
+msgid "only"
+msgstr "csak"
+
+#: traffic_chart.js:2885
+#, javascript-format
+msgid "only %d %% of this period is stored"
+msgstr "az időszaknak csak %d %%-a van eltárolva"
+
+#: traffic_chart.js:3045
+#, javascript-format
+msgid "Only the first %d matches are listed."
+msgstr "Csak az első %d találat látható."
+
+#: trafficchart_config.js:530
+msgid "Only used when the field above is empty: ports that never count as \"router is serving this device\" (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+msgstr "Csak akkor használatos, ha a fenti mező üres: olyan portok, amelyek soha nem számítanak „az útválasztó ezt az eszközt szolgálja ki” esetnek (SSH, DNS, DHCP, NTP, DoT, mDNS, LuCI ...)."
+
+#: traffic_chart.js:453 traffic_chart.js:1650 traffic_chart.js:1651 traffic_chart.js:2674
+msgid "Open in Volume"
+msgstr "Megnyitás a Mennyiség nézetben"
+
+#: traffic_chart.js:3717
+msgid "Open settings to enable it"
+msgstr "Az engedélyezéshez nyissa meg a beállításokat"
+
+#: trafficchart_config.js:169
+msgid "Optional application-name matches. Plain terms match anywhere (case-insensitive); use * for any text and ? for one character. Multiple terms can be separated by spaces or commas. V2Fly group warnings are configured above."
+msgstr "Opcionális alkalmazásnév-egyezések. Az egyszerű kifejezések bárhol egyeznek (kis- és nagybetűre érzéketlenül); a * tetszőleges szöveget, a ? egy karaktert jelent. Több kifejezés szóközzel vagy vesszővel választható el. A V2Fly-csoportfigyelmeztetések fent állíthatók be."
+
+#: trafficchart_config.js:136
+msgid "Optional expanded DPI coverage. Enabling this sends every TCP/UDP packet to the Go DPI engine and can substantially increase CPU use on busy routers. Disabled by default: common service ports, DNS, TLS/SNI and the built-in candidate-port signatures remain inspected. Enable only when you need detection on random or non-standard ports and can accept the additional CPU load."
+msgstr "Opcionális kiterjesztett DPI-lefedettség. Bekapcsolva minden TCP/UDP csomag a Go DPI-motorhoz kerül, ami erősen terhelt útválasztókon jelentősen növelheti a CPU-használatot. Alapértelmezés szerint ki van kapcsolva: a gyakori szolgáltatásportok, a DNS, a TLS/SNI és a beépített jelölt-port aláírások továbbra is vizsgálva vannak. Csak akkor kapcsolja be, ha véletlenszerű vagy nem szabványos portokon is felismerésre van szüksége, és elfogadja a többlet CPU-terhelést."
+
+#: trafficchart_config.js:457
+msgid "Optional IP address of the resolver used for PTR lookups. Empty = system resolver."
+msgstr "A PTR-lekérdezésekhez használt feloldó opcionális IP-címe. Üres = rendszerfeloldó."
+
+#: trafficchart_config.js:744
+msgid "Options of the nss-trafficchart.qos nftables classifier (not used by the chart). DNS redirect and TTL rewrite are off by default. Restart SQM after changing them."
+msgstr "Az nss-trafficchart.qos nftables-osztályozó beállításai (a diagram nem használja). A DNS-átirányítás és a TTL-átírás alapértelmezetten ki van kapcsolva. Módosításuk után indítsa újra az SQM-et."
+
+#: traffic_chart.js:1023
+#, javascript-format
+msgid "Other (%d applications)"
+msgstr "Egyéb (%d alkalmazás)"
+
+#: traffic_chart.js:1043 traffic_chart.js:1044
+#, javascript-format
+msgid "Other (%d destinations)"
+msgstr "Egyéb (%d cél)"
+
+#: traffic_chart.js:1027 traffic_chart.js:1032
+#, javascript-format
+msgid "Other (%d devices)"
+msgstr "Egyéb (%d eszköz)"
+
+#: traffic_chart.js:1795 traffic_chart.js:2249
+#, javascript-format
+msgid "Other (%d)"
+msgstr "Egyéb (%d)"
+
+#: traffic_chart.js:69
+msgid "Outgoing (Upload)"
+msgstr "Kimenő (feltöltés)"
+
+#: traffic_chart.js:69
+msgid "OUTGOING SHARE"
+msgstr "KIMENŐ ARÁNY"
+
+#: traffic_chart.js:598
+msgid "packets"
+msgstr "csomag"
+
+#: trafficchart_config.js:610
+msgid "Path"
+msgstr "Útvonal"
+
+#: traffic_chart.js:1439
+msgid "Peak"
+msgstr "Csúcs"
+
+#: traffic_chart.js:1447
+msgid "Peak backlog"
+msgstr "Csúcs-backlog"
+
+#: traffic_chart.js:1760
+#, javascript-format
+msgid "peak backlog %s"
+msgstr "csúcs-backlog %s"
+
+#: traffic_chart.js:1472
+msgid "Percentages refer to the configured SQM rate."
+msgstr "A százalékok a beállított SQM-sebességre vonatkoznak."
+
+#: traffic_chart.js:1334
+msgid "Persistence is off: the history is kept in RAM only and is lost on reboot. Set a storage path under Network - Traffic Chart Settings."
+msgstr "A tartós tárolás ki van kapcsolva: az előzmények csak a RAM-ban vannak, és újraindításkor elvesznek. Adjon meg tárolási útvonalat a Hálózat - Traffic Chart beállításai alatt."
+
+#: trafficchart_config.js:472
+msgid "Poll interval"
+msgstr "Lekérdezési időköz"
+
+#: trafficchart_config.js:473
+msgid "poll interval"
+msgstr "lekérdezési időköz"
+
+#: trafficchart_config.js:163
+msgid "Pornography — fallback; update database to load available groups"
+msgstr "Pornográfia — tartalék; frissítse az adatbázist az elérhető csoportok betöltéséhez"
+
+#: traffic_chart.js:1058
+msgid "Port"
+msgstr "Port"
+
+#: trafficchart_config.js:521
+msgid "Port(s) of a stream proxy running on the router itself, space separated. Traffic served to LAN devices through these ports is credited to the device instead of showing up as generic \"Router\" traffic. Leave empty to use every port except the infrastructure ports below."
+msgstr "Az útválasztón magán futó streamproxy portjai, szóközzel elválasztva. A LAN-eszközöknek ezeken a portokon át szolgáltatott forgalom az eszköz javára íródik, ahelyett hogy általános „Útválasztó”-forgalomként jelenne meg. Hagyja üresen, ha az alábbi infrastruktúra-portok kivételével minden portot használni szeretne."
+
+#: trafficchart_config.js:675
+#, javascript-format
+msgid "Ports in %s must be between 1 and 65535."
+msgstr "A(z) %s mezőben a portoknak 1 és 65535 között kell lenniük."
+
+#: traffic_chart.js:3481
+msgid "PPE CPU-port download shaper"
+msgstr "PPE letöltési shaper a CPU-porton"
+
+#: traffic_chart.js:2260
+msgid "Previous period"
+msgstr "Előző időszak"
+
+#: traffic_chart.js:2259
+#, javascript-format
+msgid "Previous period (partial, %d%% coverage)"
+msgstr "Előző időszak (részleges, %d%% lefedettség)"
+
+#: traffic_chart.js:2990
+#, javascript-format
+msgid "previous period: %s"
+msgstr "előző időszak: %s"
+
+#: traffic_chart.js:2256
+msgid "Previous period: no data stored yet"
+msgstr "Előző időszak: még nincs tárolt adat"
+
+#: traffic_chart.js:2886
+msgid "previous period: no data stored yet"
+msgstr "előző időszak: még nincs tárolt adat"
+
+#: traffic_chart.js:2887
+#, javascript-format
+msgid "previous period: only %d %% stored (%s)"
+msgstr "előző időszak: csak %d %% van eltárolva (%s)"
+
+#: traffic_chart.js:3680
+msgid "Querying conntrack via ubus..."
+msgstr "A conntrack lekérdezése ubuson keresztül..."
+
+#: trafficchart_config.js:487
+msgid "Rate averaging window"
+msgstr "Sebességátlagoló ablak"
+
+#: trafficchart_config.js:490
+msgid "rate averaging window"
+msgstr "sebességátlagoló ablak"
+
+#: trafficchart_config.js:423
+msgid "Reads the DNS servers the router hands out to its clients (DHCP option 6, IPv6 RDNSS) and treats them as central resolvers: their lookups towards the internet are used for every client. Needed when the clients talk to the resolver inside the switch."
+msgstr "Beolvassa azokat a DNS-kiszolgálókat, amelyeket az útválasztó a klienseinek kioszt (DHCP 6-os opció, IPv6 RDNSS), és központi feloldóként kezeli őket: az internet felé irányuló lekérdezéseiket minden kliensnél felhasználja. Akkor szükséges, ha a kliensek a kapcsolón belül kommunikálnak a feloldóval."
+
+#: traffic_chart.js:3596
+#, javascript-format
+msgid "Recent drop rate (red) / ECN rate (amber), roughly the last %d polls."
+msgstr "Legutóbbi eldobási arány (piros) / ECN-arány (borostyán), nagyjából az utolsó %d lekérdezés."
+
+#: trafficchart_config.js:746
+msgid "Redirect DNS to the router"
+msgstr "DNS átirányítása az útválasztóra"
+
+#: trafficchart_config.js:747
+msgid "Redirects DNS (port 53, UDP and TCP) coming from every non-WAN interface to the router's own resolver. Also hits VPN interfaces and clients that use their own resolver - use the exclusion list below if that is not wanted."
+msgstr "Minden nem WAN-interfészről érkező DNS-t (53-as port, UDP és TCP) az útválasztó saját feloldójára irányít át. Érinti a VPN-interfészeket és a saját feloldót használó klienseket is - ha ez nem kívánatos, használja az alábbi kizárási listát."
+
+#: trafficchart_config.js:794
+msgid "Remembers conntrack entries that did not move a byte since the last poll and accepts them again without decoding them. Reduces the CPU load of the aggregator on a normal network, where most connections are idle. Costs some RAM per remembered connection (at most 20000) and a little more CPU if every connection is busy. The results are identical either way; switch it off to compare or if RAM is tight."
+msgstr "Megjegyzi azokat a conntrack-bejegyzéseket, amelyek az utolsó lekérdezés óta egyetlen bájtot sem mozdultak, és dekódolás nélkül újra elfogadja őket. Csökkenti az aggregátor CPU-terhelését egy átlagos hálózaton, ahol a legtöbb kapcsolat tétlen. Megjegyzett kapcsolatonként némi RAM-ot (legfeljebb 20000), és valamivel több CPU-t igényel, ha minden kapcsolat aktív. Az eredmények mindkét esetben azonosak; összehasonlításhoz vagy szűkös RAM esetén kapcsolja ki."
+
+#: trafficchart_config.js:769
+msgid "Reset connection marks on SQM start"
+msgstr "Kapcsolatjelölések nullázása az SQM indításakor"
+
+#: traffic_chart.js:1259
+msgid "Resets the cumulative application/device/destination totals and the stored history, without restarting the service. Buckets already written to a storage path (if configured) are kept."
+msgstr "Nullázza az alkalmazásonkénti/eszközönkénti/célonkénti halmozott összesítéseket és a tárolt előzményeket a szolgáltatás újraindítása nélkül. A tárolási útvonalra (ha van beállítva) már kiírt bucketek megmaradnak."
+
+#: trafficchart_config.js:131
+msgid "Resolve application names inside Traffic Chart using its native Go DPI engine, DNS/SNI observations and the local V2Fly domain database. No Netifyd process or socket is used. This feature also works when DNS domain-name recording below is disabled, as long as the relevant packet or TLS hostname is visible."
+msgstr "Az alkalmazásnevek feloldása a Traffic Charton belül a natív Go DPI-motorral, DNS/SNI-megfigyelésekkel és a helyi V2Fly domain-adatbázissal. Netifyd folyamatot vagy socketet nem használ. A funkció akkor is működik, ha az alábbi DNS-tartománynév-rögzítés ki van kapcsolva, feltéve hogy a megfelelő csomag vagy TLS-állomásnév látható."
+
+#: trafficchart_config.js:437
+msgid "Resolvers that are not announced by DHCP (static client settings). Pi-hole / AdGuard resolvers handed out by DHCP option 6 or IPv6 RDNSS are found automatically. Space separated addresses; use this when clients talk to them inside the switch, so only the resolvers' own lookups towards the internet reach the capture interface: those answers then count for every client."
+msgstr "Olyan feloldók, amelyeket a DHCP nem hirdet (statikus kliensbeállítások). A DHCP 6-os opcióval vagy IPv6 RDNSS-sel kiosztott Pi-hole / AdGuard feloldókat automatikusan megtalálja. Szóközzel elválasztott címek; akkor használja, ha a kliensek a kapcsolón belül kommunikálnak velük, így a rögzítési interfészre csak a feloldók saját, internet felé irányuló lekérdezései jutnak el: ezek a válaszok ilyenkor minden kliensnél számítanak."
+
+#: traffic_chart.js:2915
+msgid "Rest"
+msgstr "Maradék"
+
+#: traffic_chart.js:3686 traffic_chart.js:3697 traffic_chart.js:3702
+msgid "Restart service"
+msgstr "Szolgáltatás újraindítása"
+
+#: traffic_chart.js:3692
+msgid "Restarting..."
+msgstr "Újraindítás..."
+
+#: trafficchart_config.js:802
+msgid "Restarts a background process when its memory use keeps growing. The guard watches the trafficchartd processes (aggregator, DNS/TLS capture, application-name reader) and ends one of them gracefully when its memory grew by more than the limit below since it started; the init system then starts it again."
+msgstr "Újraindít egy háttérfolyamatot, ha a memóriahasználata folyamatosan nő. A védelem a trafficchartd folyamatait (aggregátor, DNS/TLS-rögzítés, alkalmazásnév-olvasó) figyeli, és rendezetten leállítja azt, amelynek memóriája az indulás óta jobban nőtt az alábbi határértéknél; az init rendszer ezután újraindítja."
+
+#: trafficchart_config.js:447
+msgid "Reverse DNS for unnamed destinations"
+msgstr "Fordított DNS név nélküli célokhoz"
+
+#: trafficchart_config.js:456
+msgid "Reverse DNS resolver"
+msgstr "Fordított DNS-feloldó"
+
+#: trafficchart_config.js:765
+msgid "Rewrites packets with TTL/hop limit 63 or 127 to 64."
+msgstr "A 63 vagy 127 TTL/hop limitű csomagokat 64-re írja át."
+
+#: trafficchart_config.js:529
+msgid "Router infrastructure ports"
+msgstr "Az útválasztó infrastruktúra-portjai"
+
+#: trafficchart_config.js:532
+msgid "router infrastructure ports"
+msgstr "az útválasztó infrastruktúra-portjai"
+
+#: trafficchart_config.js:515
+msgid "Router proxy attribution"
+msgstr "Az útválasztó proxyforgalmának hozzárendelése"
+
+#: trafficchart_config.js:542
+msgid "Router proxy attribution – thresholds"
+msgstr "Az útválasztó proxyforgalmának hozzárendelése – küszöbök"
+
+#: trafficchart_config.js:520
+msgid "Router proxy port(s)"
+msgstr "Az útválasztó proxyportjai"
+
+#: trafficchart_config.js:525
+msgid "router proxy ports"
+msgstr "az útválasztó proxyportjai"
+
+#: trafficchart_config.js:787
+msgid "Rows listed individually"
+msgstr "Külön listázott sorok"
+
+#: traffic_chart.js:1339
+#, javascript-format
+msgid "Saved to %s (last write: %s%s)."
+msgstr "Elmentve ide: %s (utolsó írás: %s%s)."
+
+#: trafficchart_config.js:719
+msgid "Seconds an access to a target may take before it is given up (3-120). Use the \"soft\" mount option for network shares."
+msgstr "Hány másodpercig tarthat egy célhoz való hozzáférés, mielőtt feladják (3-120). Hálózati megosztásokhoz használja a „soft” csatolási beállítást."
+
+#: trafficchart_config.js:472
+msgid "Seconds between conntrack passes (default 4; stretches automatically under load)."
+msgstr "A conntrack-átfutások közötti másodpercek száma (alapértelmezett 4; terhelés alatt automatikusan nyúlik)."
+
+#: trafficchart_config.js:704
+msgid "Seconds between two writes to the storage (minimum 60). A clean stop, restart or reboot always writes everything."
+msgstr "A tárolóra történő két írás közötti másodpercek száma (legalább 60). A tiszta leállítás, újraindítás vagy rendszerindítás mindig mindent kiír."
+
+#: trafficchart_config.js:488
+msgid "Seconds over which the live rates are averaged (default 20, minimum 2 x poll interval). Shorter = the display follows load changes faster, but is more jittery. For the fastest display use poll interval 2 and a window of 4-6."
+msgstr "Az a másodpercszám, amelyen az élő sebességek átlagolódnak (alapértelmezett 20, legalább 2 × lekérdezési időköz). Rövidebb = a kijelző gyorsabban követi a terhelésváltozásokat, de ingadozóbb. A leggyorsabb kijelzéshez használjon 2-es lekérdezési időközt és 4-6-os ablakot."
+
+#: trafficchart_config.js:724
+msgid "Seconds per bucket of the finest resolution (24 hours view). Default: 300."
+msgstr "A legfinomabb felbontású bucket másodpercben (24 órás nézet). Alapértelmezett: 300."
+
+#: trafficchart_config.js:547
+msgid "Seconds: how long accumulated bytes stay in the pairing pool. Router WAN bytes that find no matching device pool within this window stay on the Router device. Default: 60 s."
+msgstr "Másodperc: mennyi ideig maradnak a felgyülemlett bájtok a párosítási készletben. Az útválasztó azon WAN-bájtjai, amelyek ezen az ablakon belül nem találnak egyező eszközkészletet, az Útválasztó eszközön maradnak. Alapértelmezett: 60 mp."
+
+#: traffic_chart.js:3170
+msgid "Select an entry to open its overall Volume details and related links."
+msgstr "Válasszon egy bejegyzést az átfogó Mennyiség-részletek és a kapcsolódó hivatkozások megnyitásához."
+
+#: trafficchart_config.js:150
+msgid "Select one or more groups from the installed v2fly database. A red warning is shown when a domain belongs to any selected group. Select “No warning groups” to disable these warnings (it overrides any group selections). Update the service database below to refresh this list."
+msgstr "Válasszon egy vagy több csoportot a telepített v2fly-adatbázisból. Piros figyelmeztetés jelenik meg, ha egy tartomány bármely kiválasztott csoportba tartozik. A „Nincsenek figyelmeztetési csoportok” kiválasztása letiltja ezeket a figyelmeztetéseket (felülír minden csoportválasztást). A lista frissítéséhez frissítse lent a szolgáltatásadatbázist."
+
+#: trafficchart_config.js:191
+msgid "Service database"
+msgstr "Szolgáltatásadatbázis"
+
+#: trafficchart_config.js:179
+msgid "Service-list refresh interval (days)"
+msgstr "A szolgáltatáslista frissítési időköze (nap)"
+
+#: traffic_chart.js:3852 traffic_chart.js:3852
+msgid "Settings"
+msgstr "Beállítások"
+
+#: trafficchart_config.js:122
+msgid "Settings for the Traffic Chart Go backend. Saving restarts the aggregator (cumulative totals reset, the history survives)."
+msgstr "A Traffic Chart Go háttérrendszerének beállításai. A mentés újraindítja az aggregátort (a halmozott összegek nullázódnak, az előzmények megmaradnak)."
+
+#: trafficchart_config.js:465
+msgid "Shaper backend"
+msgstr "Shaper-háttérrendszer"
+
+#: traffic_chart.js:1445
+msgid "Shaper drops"
+msgstr "Shaper-eldobások"
+
+#: traffic_chart.js:3500
+msgid "Shaper Drops"
+msgstr "Shaper-eldobások"
+
+#: traffic_chart.js:2265
+msgid "Shaper drops (strip opacity = intensity relative to the worst column shown)"
+msgstr "Shaper-eldobások (a sáv átlátszatlansága = intenzitás a megjelenített legrosszabb oszlophoz képest)"
+
+#: traffic_chart.js:2963
+msgid "Share"
+msgstr "Arány"
+
+#: traffic_chart.js:2252
+msgid "Show all"
+msgstr "Összes megjelenítése"
+
+#: traffic_chart.js:3041
+#, javascript-format
+msgid "Show all %d"
+msgstr "Mind a(z) %d megjelenítése"
+
+#: traffic_chart.js:3041
+msgid "Show fewer"
+msgstr "Kevesebb megjelenítése"
+
+#: traffic_chart.js:455
+msgid "Show in History"
+msgstr "Megjelenítés az Előzményekben"
+
+#: traffic_chart.js:454
+msgid "Show in the live tab"
+msgstr "Megjelenítés az Élő lapon"
+
+#: traffic_chart.js:2240
+msgid "Show only this entry (click again: show all)"
+msgstr "Csak ez a bejegyzés látható (kattintson újra: összes megjelenítése)"
+
+#: traffic_chart.js:2572
+msgid "Show the change of the average rate against the preceding period of the same length"
+msgstr "Az átlagos sebesség változásának megjelenítése az azonos hosszúságú megelőző időszakhoz képest"
+
+#: traffic_chart.js:3920
+#, javascript-format
+msgid "since %s"
+msgstr "%s óta"
+
+#: traffic_chart.js:599 traffic_chart.js:816 traffic_chart.js:818 traffic_chart.js:3920
+msgid "since start"
+msgstr "az indítás óta"
+
+#: trafficchart_config.js:793
+msgid "Skip unchanged connections"
+msgstr "Változatlan kapcsolatok kihagyása"
+
+#: trafficchart_config.js:753
+msgid "Space separated device names (e.g. wg0 tun0) whose DNS is left alone."
+msgstr "Szóközzel elválasztott eszköznevek (pl. wg0 tun0), amelyek DNS-ét békén hagyja."
+
+#: trafficchart_config.js:743
+msgid "SQM classifier (nss-trafficchart.qos)"
+msgstr "SQM-osztályozó (nss-trafficchart.qos)"
+
+#: trafficchart_config.js:205
+msgid "Starting service database update…"
+msgstr "Szolgáltatásadatbázis-frissítés indítása…"
+
+#: traffic_chart.js:1468
+msgid "Statistics for the shown period"
+msgstr "A megjelenített időszak statisztikái"
+
+#: trafficchart_config.js:500
+msgid "Stores, per history bucket, the top destinations of each application, the top applications of each device and the top devices of each destination, so the History tooltips show the same as the live ones. Makes the history files and their RAM mirror several times larger; disabling it (or disabling detailed tooltips) leaves the History tooltips with the plain list of the same dimension. Applies to new buckets only."
+msgstr "Előzmény-bucketenként eltárolja az egyes alkalmazások legnépszerűbb céljait, az egyes eszközök legnépszerűbb alkalmazásait és az egyes célok legaktívabb eszközeit, így az Előzmények buboréksúgói ugyanazt mutatják, mint az élők. Az előzményfájlokat és RAM-tükrüket többszörösére növeli; ha kikapcsolja (vagy kikapcsolja a részletes buboréksúgókat), az Előzmények buboréksúgói az azonos dimenziójú egyszerű listát mutatják. Csak új bucketekre vonatkozik."
+
+#: traffic_chart.js:2823
+msgid "Sum of the per-bucket top lists (at most 5 per bucket), so small entries can be missing."
+msgstr "A bucketenkénti toplisták összege (bucketenként legfeljebb 5), ezért a kis bejegyzések hiányozhatnak."
+
+#: traffic_chart.js:2408
+msgid "Table"
+msgstr "Táblázat"
+
+#: traffic_chart.js:3564
+msgid "target"
+msgstr "target"
+
+#: trafficchart_config.js:759
+msgid "TCP/UDP flows already classified as WEB, P2P or best-effort are moved to BULK after this conntrack byte count. Default: 300 MiB."
+msgstr "A már WEB, P2P vagy best-effort besorolású TCP/UDP-folyamok ennyi conntrack-bájt után a BULK osztályba kerülnek. Alapértelmezett: 300 MiB."
+
+#: traffic_chart.js:2924
+msgid "The change compares average rates, so a partly stored period does not distort it."
+msgstr "A változás átlagos sebességeket hasonlít össze, így a csak részben tárolt időszak nem torzítja."
+
+#: traffic_chart.js:2787
+msgid "The details could not be loaded."
+msgstr "A részletek nem tölthetők be."
+
+#: trafficchart_config.js:164
+msgid "The group list is not available yet. Run “Update now” below to download the v2fly database and populate this selector."
+msgstr "A csoportlista még nem érhető el. Futtassa lent a „Frissítés most” gombot a v2fly-adatbázis letöltéséhez és a választó feltöltéséhez."
+
+#: trafficchart_config.js:637
+msgid "The History tab keeps 5 minute buckets (24 hours), hourly buckets (week, month) and daily buckets (year). Without a storage path they live in RAM only and are lost on reboot."
+msgstr "Az Előzmények lap 5 perces bucketeket (24 óra), órás bucketeket (hét, hónap) és napi bucketeket (év) őriz. Tárolási útvonal nélkül csak a RAM-ban élnek, és újraindításkor elvesznek."
+
+#: traffic_chart.js:2852 traffic_chart.js:3179
+msgid "The last refresh failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Az utolsó frissítés sikertelen volt - a legutóbb betöltött adatok láthatók, amelyek elavultak lehetnek. Automatikus újrapróbálkozás."
+
+#: traffic_chart.js:1550
+msgid "The last refresh of this history failed - showing the most recently loaded data, which may be outdated. Retrying automatically."
+msgstr "Ennek az előzménynek az utolsó frissítése sikertelen volt - a legutóbb betöltött adatok láthatók, amelyek elavultak lehetnek. Automatikus újrapróbálkozás."
+
+#: traffic_chart.js:1551
+msgid "The previous-period comparison could not be fully refreshed; it may use older or incomplete data."
+msgstr "Az előző időszakkal való összehasonlítás nem frissíthető teljesen; régebbi vagy hiányos adatokat használhat."
+
+#: trafficchart_config.js:143
+msgid "The shared capture also reads TLS SNI on common HTTPS ports when either application names or DNS names are enabled: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096 and mail/IRC/MQTT TLS ports 465, 587, 993, 995, 143, 6697 and 8883. DNS TTLs are honored; names matched to a live flow remain until it closes."
+msgstr "A közös rögzítés a gyakori HTTPS-portokon a TLS SNI-t is olvassa, ha az alkalmazásnevek vagy a DNS-nevek engedélyezve vannak: 443, 8443, 9443, 4443, 7443, 2053, 2083, 2087, 2096, valamint a levelezési/IRC/MQTT TLS-portokon: 465, 587, 993, 995, 143, 6697 és 8883. A DNS TTL-eket tiszteletben tartja; az élő folyamathoz rendelt nevek a lezárásáig megmaradnak."
+
+#: traffic_chart.js:3712
+msgid "The Traffic Chart service is disabled in the settings, so no data is collected."
+msgstr "A Traffic Chart szolgáltatás le van tiltva a beállításokban, ezért nem gyűjtődnek adatok."
+
+#: trafficchart_config.js:264
+msgid "The update is taking longer than 120 seconds. Status checks will continue; the updater may still be running."
+msgstr "A frissítés 120 másodpercnél tovább tart. Az állapotellenőrzés folytatódik; a frissítő még futhat."
+
+#: trafficchart_config.js:254
+msgid "The update succeeded, but the group list could not be loaded. Reload this page to refresh the selector."
+msgstr "A frissítés sikerült, de a csoportlista nem tölthető be. A választó frissítéséhez töltse újra az oldalt."
+
+#: trafficchart_config.js:620
+msgid "This location is already listed in another row."
+msgstr "Ez a hely már szerepel egy másik sorban."
+
+#: traffic_chart.js:2411
+msgid "This month"
+msgstr "Ez a hónap"
+
+#: trafficchart_config.js:523
+msgid "This pairs traffic volume; it cannot recover per-device destinations or applications from a proxy's separate outbound flow without proxy metadata."
+msgstr "Ez a forgalom mennyiségét párosítja; a proxy metaadatai nélkül annak külön kimenő kapcsolatából nem állapíthatók meg az eszközönkénti célok és alkalmazások."
+
+#: traffic_chart.js:2596
+msgid "to"
+msgstr "Eddig"
+
+#: traffic_chart.js:269 traffic_chart.js:1041 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top applications"
+msgstr "Legnépszerűbb alkalmazások"
+
+#: traffic_chart.js:1024 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top destinations"
+msgstr "Legnépszerűbb célok"
+
+#: traffic_chart.js:1045 traffic_chart.js:1767 traffic_chart.js:2783
+msgid "Top devices"
+msgstr "Legaktívabb eszközök"
+
+#: traffic_chart.js:602 traffic_chart.js:605 traffic_chart.js:2961 traffic_chart.js:3026 traffic_chart.js:3152
+msgid "Total"
+msgstr "Összesen"
+
+#: traffic_chart.js:3578
+msgid "total"
+msgstr "összesen"
+
+#: traffic_chart.js:817
+#, javascript-format
+msgid "Total %s - %s packets (%s)"
+msgstr "Összesen %s - %s csomag (%s)"
+
+#: traffic_chart.js:3239
+msgid "Total in the period"
+msgstr "Összesen az időszakban"
+
+#: traffic_chart.js:819
+#, javascript-format
+msgid "Total: %s%%"
+msgstr "Összesen: %s%%"
+
+#: traffic_chart.js:3738
+msgid "Traffic Chart"
+msgstr "Traffic Chart"
+
+#: traffic_chart.js:3723
+msgid "Traffic Chart is disabled."
+msgstr "A Traffic Chart le van tiltva."
+
+#: trafficchart_config.js:121
+msgid "Traffic Chart Settings"
+msgstr "Traffic Chart beállításai"
+
+#: trafficchart_config.js:516
+msgid "Tries to attribute the router's own WAN traffic (e.g. a stream proxy) to the LAN device it served, instead of showing it generically as \"Router\"."
+msgstr "Megpróbálja az útválasztó saját WAN-forgalmát (pl. egy streamproxyét) ahhoz a LAN-eszközhöz rendelni, amelyet kiszolgált, ahelyett hogy általánosan „Útválasztó” néven jelenítené meg."
+
+#: traffic_chart.js:2859
+msgid "Try switching to another period: "
+msgstr "Próbáljon másik időszakra váltani: "
+
+#: traffic_chart.js:1273
+msgid "unknown error"
+msgstr "ismeretlen hiba"
+
+#: trafficchart_config.js:193
+msgid "Update now"
+msgstr "Frissítés most"
+
+#: traffic_chart.js:271 traffic_chart.js:1059 traffic_chart.js:1231 traffic_chart.js:1449 traffic_chart.js:1829 traffic_chart.js:1869 traffic_chart.js:2409 traffic_chart.js:2775 traffic_chart.js:2961 traffic_chart.js:3151
+msgid "Upload"
+msgstr "Feltöltés"
+
+#: traffic_chart.js:1759
+msgid "upload shaper"
+msgstr "feltöltési shaper"
+
+#: traffic_chart.js:3467 traffic_chart.js:3473
+msgid "Upload shaper"
+msgstr "Feltöltési shaper"
+
+#: traffic_chart.js:2771
+msgid "Usage over time"
+msgstr "Használat az idő függvényében"
+
+#: trafficchart_config.js:700
+msgid "Use /etc/trafficchart-data (internal flash) or directories below /mnt, /media or /tmp/mnt; paths are separated by spaces."
+msgstr "Használja a /etc/trafficchart-data útvonalat (belső flash) vagy a /mnt, /media, illetve /tmp/mnt alatti könyvtárakat; az útvonalakat szóközzel válassza el."
+
+#: trafficchart_config.js:401
+msgid "Use a comma-separated list of interface names (maximum 255 characters)."
+msgstr "Vesszővel elválasztott interfészneveket adjon meg (legfeljebb 255 karakter)."
+
+#: trafficchart_config.js:186
+msgid "Use a refresh interval between 1 and 3650 days."
+msgstr "1 és 3650 nap közötti frissítési időközt adjon meg."
+
+#: trafficchart_config.js:462
+msgid "Use a valid IPv4 or IPv6 address."
+msgstr "Adjon meg érvényes IPv4- vagy IPv6-címet."
+
+#: trafficchart_config.js:444
+msgid "Use an IPv4 or IPv6 address."
+msgstr "Adjon meg IPv4- vagy IPv6-címet."
+
+#: trafficchart_config.js:484
+msgid "Use device or logical interface names containing only A-Z, 0-9, dot, underscore, @ and hyphen."
+msgstr "Csak A-Z, 0-9, pont, aláhúzás, @ és kötőjel karaktereket tartalmazó eszköz- vagy logikai interfészneveket használjon."
+
+#: trafficchart_config.js:429
+msgid "Use names seen for other devices"
+msgstr "Más eszközöknél látott nevek használata"
+
+#: trafficchart_config.js:672
+#, javascript-format
+msgid "Use numeric ports separated by spaces or commas for %s."
+msgstr "A(z) %s esetében szóközzel vagy vesszővel elválasztott számszerű portokat adjon meg."
+
+#: trafficchart_config.js:688
+msgid "Use space-separated interface names of at most 15 characters."
+msgstr "Szóközzel elválasztott, legfeljebb 15 karakteres interfészneveket adjon meg."
+
+#: trafficchart_config.js:149
+msgid "V2Fly warning groups"
+msgstr "V2Fly figyelmeztetési csoportok"
+
+#: traffic_chart.js:3282
+msgid "Values of a single entry are summed from the stored hourly buckets; hours in which it was too small to be listed count as 0."
+msgstr "Egyetlen bejegyzés értékeit a tárolt órás bucketekből összegzik; azok az órák, amikor túl kicsi volt a listázáshoz, 0-nak számítanak."
+
+#: traffic_chart.js:763 traffic_chart.js:791
+msgid "via"
+msgstr "keresztül:"
+
+#: traffic_chart.js:1036
+msgid "via router services (proxy, DNS, LuCI ...) - LAN side, not WAN"
+msgstr "az útválasztó szolgáltatásain keresztül (proxy, DNS, LuCI ...) - LAN-oldal, nem WAN"
+
+#: traffic_chart.js:453
+msgid "Vol."
+msgstr "Menny."
+
+#: traffic_chart.js:453 traffic_chart.js:1059 traffic_chart.js:1436 traffic_chart.js:3236 traffic_chart.js:3755
+msgid "Volume"
+msgstr "Mennyiség"
+
+#: traffic_chart.js:1437
+msgid "Volume divided by the time the aggregator was running"
+msgstr "A mennyiség osztva az aggregátor futási idejével"
+
+#: trafficchart_config.js:553
+msgid "Volume tolerance"
+msgstr "Mennyiségi tűrés"
+
+#: traffic_chart.js:3290
+msgid "Volume view error: "
+msgstr "Hiba a Mennyiség nézetben: "
+
+#: traffic_chart.js:2883
+msgid "vs. previous period"
+msgstr "az előző időszakhoz képest"
+
+#: trafficchart_config.js:476
+msgid "WAN device"
+msgstr "WAN-eszköz"
+
+#: traffic_chart.js:1911
+msgid "Warning: configured alert keyword found in this bucket"
+msgstr "Figyelmeztetés: ebben a bucketben megtalálható egy beállított riasztási kulcsszó"
+
+#: traffic_chart.js:723 traffic_chart.js:1122 traffic_chart.js:1123
+msgid "Warning: matches a configured alert rule"
+msgstr "Figyelmeztetés: egyezik egy beállított riasztási szabállyal"
+
+#: traffic_chart.js:1143
+msgid "Week"
+msgstr "Hét"
+
+#: trafficchart_config.js:734
+msgid "Week and month view. Default: 744 = 31 days."
+msgstr "Heti és havi nézet. Alapértelmezett: 744 = 31 nap."
+
+#: trafficchart_config.js:430
+msgid "When nothing is known for a device itself, take the name the DNS capture saw for the same destination address - as long as exactly one name is known for it. Makes names appear when the devices talk to a central resolver (Pi-hole) inside the switch and only the resolver's own lookups are visible. A shared CDN address with several names is left unnamed."
+msgstr "Ha magáról az eszközről semmi sem ismert, a DNS-rögzítés által ugyanahhoz a célcímhez látott nevet használja - feltéve, hogy pontosan egy név ismert hozzá. Akkor teszi láthatóvá a neveket, ha az eszközök a kapcsolón belül egy központi feloldóval (Pi-hole) kommunikálnak, és csak a feloldó saját lekérdezései látszanak. A több névvel rendelkező megosztott CDN-cím név nélkül marad."
+
+#: trafficchart_config.js:537
+msgid "When router proxy traffic is attributed to a LAN device, keep the real application label in tooltip breakdowns instead of grouping it as \"Proxy-Stream (via Router)\". This only affects tooltip detail, not the device/application totals."
+msgstr "Ha az útválasztó proxyforgalmát egy LAN-eszközhöz rendelik, a buboréksúgók bontásában a valódi alkalmazáscímkét tartja meg ahelyett, hogy „Proxy-Stream (via Router)” néven csoportosítaná. Ez csak a buboréksúgók részleteit érinti, az eszközönkénti/alkalmazásonkénti összesítéseket nem."
+
+#: trafficchart_config.js:600
+msgid "Where the history is saved and reloaded from after a reboot; no row = RAM only. Per location choose which resolutions are written: 5 min (24 hours view), hourly (Week / Month) and daily (Year, plus the link header calibration). Paths: /mnt/..., /media/..., /tmp/mnt/... (SD card, USB, network share) or /etc/trafficchart-data (internal flash, created automatically). Flash tip: tick only \"daily\" there (about one write per day); 5 min / hourly are written once per write interval. All available locations are written (mirrors); a missing one is caught up when it is back. A location below a mount point (mounted or listed in fstab) is only used while that mount point is mounted. The router mounts nothing itself."
+msgstr "Itt mentődnek az előzmények, és innen töltődnek be újraindítás után; nincs sor = csak RAM. Helyenként választható, mely felbontások íródnak ki: 5 perc (24 órás nézet), óránként (Hét / Hónap) és naponta (Év, plusz a kapcsolati fejléc kalibrációja). Útvonalak: /mnt/..., /media/..., /tmp/mnt/... (SD-kártya, USB, hálózati megosztás) vagy /etc/trafficchart-data (belső flash, automatikusan létrejön). Flash-tipp: ott csak a „Naponta” opciót jelölje be (naponta nagyjából egy írás); az 5 perces / óránkénti adatok írási időközönként egyszer íródnak ki. Minden elérhető helyre írás történik (tükrök); a hiányzó helyet pótolja, ha újra elérhető. A csatolási pont (csatolt vagy az fstabban felsorolt) alatti hely csak addig használatos, amíg az a csatolási pont csatolva van. Az útválasztó maga semmit sem csatol."
+
+#: trafficchart_config.js:703
+msgid "Write interval"
+msgstr "Írási időköz"
+
+#: trafficchart_config.js:714
+msgid "write interval"
+msgstr "írási időköz"
+
+#: traffic_chart.js:1341
+#, javascript-format
+msgid "Writing to %s failed - retrying%s."
+msgstr "Az írás ide sikertelen: %s - újrapróbálkozás%s."
+
+#: traffic_chart.js:1345
+#, javascript-format
+msgid "Written every %d min to every available target; the history stays in RAM meanwhile."
+msgstr "%d percenként íródik ki minden elérhető célra; közben az előzmények a RAM-ban maradnak."
+
+#: traffic_chart.js:1145
+msgid "Year"
+msgstr "Év"
+
+#: trafficchart_config.js:739
+msgid "Year view. Default: 400 days."
+msgstr "Éves nézet. Alapértelmezett: 400 nap."
+
+#: trafficchart_config.js:372
+msgid "Yes"
+msgstr "Igen"
+
+#: trafficchart_config.js:770
+msgid "Zeroes the whole conntrack mark when SQM starts. Turn it off if mwan3 (or anything else) keeps state in the higher mark bits."
+msgstr "Az SQM indításakor nullázza a teljes conntrack-jelölést. Kapcsolja ki, ha az mwan3 (vagy bármi más) a jelölés magasabb bitjeiben tárol állapotot."
+
+#: traffic_chart.js:3904
+#, javascript-format
+msgid "⚠ No update for %ds (last successful read: %s) - retrying automatically..."
+msgstr "⚠ %d mp óta nincs frissítés (utolsó sikeres olvasás: %s) - automatikus újrapróbálkozás..."
