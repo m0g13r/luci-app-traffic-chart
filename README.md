@@ -27,8 +27,8 @@ Die Funktionsdetails und aktuellen Grenzen sind in den Abschnitten [OpenWrt-Inte
 | `po/` | Übersetzungsvorlagen und Sprachkataloge für die LuCI-Oberfläche |
 | `build/` | erzeugte Sprachpaket-Artefakte |
 | `traffic-chart_original/` | Original-/Referenzdateien für Vergleiche und Portierungsarbeiten; nicht der Go-Runtime-Pfad |
-| `AUDIT_REPORT.txt` | fortgeschriebener Auditbericht |
-| `CHANGES-*.md`, `ABNAHME-*.md`, `PARITY-MATRIX*.md` | Änderungs-, Abnahme- und Paritätsdokumentation |
+| `docs/audit/AUDIT_REPORT.txt` | fortgeschriebener Auditbericht |
+| `docs/` | Entwicklungs-, Abnahme-, Audit-, Installations- und Paritätsdokumentation; Übersicht: [`docs/README.md`](docs/README.md) |
 
 Die LuCI-Oberfläche bleibt JavaScript. Der native Go-Daemon übernimmt Backend-Aufgaben. Die Dateien `openwrt/trafficchart` und `openwrt/nss-trafficchart.qos` sind dünne Integrationsadapter für procd beziehungsweise die SQM-Plugin-ABI; sie enthalten keine zweite vollständige Shell-Backend-Implementierung.
 
@@ -138,11 +138,11 @@ Das Repository enthält Go-Unit- und Regressionstests, LuCI-JavaScript-Tests, Pa
 - `make -C go test-openwrt-sdk-script`
 - `make -C go test-isolated`
 
-Ein erfolgreicher Mock- oder Cross-Compile-Test ersetzt keinen echten Build mit dem konkreten SDK und keine Live-Prüfung auf dem Zielrouter. Kernel-/nftables-Live-Tests, NSS-Offload und Hardware-Kompatibilität bleiben targetbezogene Release-Prüfungen. Die jeweils bekannten Ergebnisse und offenen Punkte stehen im [Auditbericht](AUDIT_REPORT.txt) und in den zugehörigen Test-/Abnahmedokumenten.
+Ein erfolgreicher Mock- oder Cross-Compile-Test ersetzt keinen echten Build mit dem konkreten SDK und keine Live-Prüfung auf dem Zielrouter. Kernel-/nftables-Live-Tests, NSS-Offload und Hardware-Kompatibilität bleiben targetbezogene Release-Prüfungen. Die jeweils bekannten Ergebnisse und offenen Punkte stehen im [Auditbericht](docs/audit/AUDIT_REPORT.txt) und in den zugehörigen Test-/Abnahmedokumenten.
 
 ## Version und Änderungsdokumentation
 
-Die Paketversion steht in [`VERSION`](VERSION) und wird in der OpenWrt-Paketdefinition festgelegt. Der Go-Backend-Stand und die jüngsten History-Änderungen sind in [`go/README.md`](go/README.md) beschrieben. Die fortlaufenden Änderungen sind in den `CHANGES-*.md`-Dateien dokumentiert.
+Die Paketversion steht in [`VERSION`](VERSION) und wird in der OpenWrt-Paketdefinition festgelegt. Der Go-Backend-Stand und die jüngsten History-Änderungen sind in [`go/README.md`](go/README.md) beschrieben. Die fortlaufenden Änderungen stehen unter [`docs/changelog/`](docs/changelog/); Abnahmen und Paritätsnachweise sind im [`Dokumentationsindex`](docs/README.md) verzeichnet.
 
 ## Lizenz- und Drittanbieterhinweise
 
